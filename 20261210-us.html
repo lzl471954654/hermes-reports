@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI产业链美股收盘与A股映射早报 · 2026-12-10</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0e14;color:#c9d1d9;font:15px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;padding:0 0 60px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(150deg,#141b28 0%,#0d1117 55%,#1b1426 100%);border-bottom:1px solid #22272e;padding:34px 0 26px;margin-bottom:26px}
+h1{font-size:26px;font-weight:700;letter-spacing:.4px;color:#e6edf3}
+h1 span{color:#58a6ff}
+.sub{color:#8b949e;font-size:13px;margin-top:8px;line-height:1.9}
+.badges{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.badge{background:#1c2230;border:1px solid #2d3648;color:#9fb3c8;font-size:12px;padding:4px 11px;border-radius:20px}
+.badge.hot{background:#2a1215;border-color:#5c2328;color:#f85149}
+.badge.good{background:#0f2018;border-color:#1f5136;color:#3fb950}
+.badge.warn{background:#2a2110;border-color:#5c4a23;color:#e3b341}
+.badge.info{background:#101c2e;border-color:#26405e;color:#79c0ff}
+.badge b{font-family:"SF Mono",Consolas,monospace}
+section{margin-bottom:30px}
+h2{font-size:17px;color:#e6edf3;margin-bottom:14px;padding-left:11px;border-left:3px solid #58a6ff;font-weight:600}
+h2 .h2note{font-size:12px;color:#6e7681;font-weight:400;margin-left:10px}
+.concl{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:20px 22px}
+.concl ol{padding-left:20px}
+.concl li{margin-bottom:12px;color:#b9c3ce}
+.concl li:last-child{margin-bottom:0}
+.concl b{color:#e6edf3}
+.hl{color:#f0883e;font-weight:600}
+.hlr{color:#2f9e44;font-weight:600}
+.hld{color:#f85149;font-weight:600}
+.hlb{color:#58a6ff;font-weight:600}
+.hly{color:#d2a8ff;font-weight:600}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:11px;margin-bottom:16px}
+.kpi-i{background:#0f141d;border:1px solid #22272e;border-radius:9px;padding:13px 15px}
+.kpi-l{font-size:11.5px;color:#7d8590}
+.kpi-v{font-size:22px;font-weight:700;font-family:"SF Mono",Consolas,monospace;margin:3px 0 1px}
+.kpi-s{font-size:11px;color:#5d6773;line-height:1.6}
+table.tb{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.tb th{background:#161c26;color:#8b949e;font-weight:500;text-align:left;padding:8px 7px;font-size:11.5px;border-bottom:1px solid #262c36;white-space:nowrap}
+.tb td{padding:6px 7px;border-bottom:1px solid #1a1f29}
+.tb tr:last-child td{border-bottom:none}
+.tb tr:hover td{background:#151b25}
+.num{text-align:right;font-family:"SF Mono",Consolas,monospace}
+.dim{color:#6e7681}
+.nm{color:#d5dde5;font-weight:500}
+.up{color:#f85149} .down{color:#2f9e44} .flat{color:#8b949e}
+.card{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:17px 19px;margin-bottom:14px}
+.card-hd{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:2px}
+.card-hd h3{font-size:15.5px;font-weight:600;color:#e6edf3}
+.avg{font-size:15px;font-weight:700;font-family:"SF Mono",Consolas,monospace}
+.cmt{font-size:13.5px;color:#a5b1bd;margin-top:10px;line-height:1.9}
+.cmt b{color:#e6edf3;background:#1c2330;padding:1px 4px;border-radius:3px}
+.cmt .hld,.cmt .hlr,.cmt .hlb,.cmt .hl,.cmt .hly{background:transparent;padding:0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+@media(max-width:940px){.cols{grid-template-columns:1fr}}
+.box{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:16px 18px}
+.box h4{font-size:14px;color:#e6edf3;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.box h4 em{font-style:normal;font-size:11px;color:#6e7681;margin-left:auto;font-family:Consolas,monospace}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #1a1f29;font-size:13px;gap:12px}
+.kv:last-child{border:none}
+.kv span{color:#8b949e}
+.kv b{font-family:"SF Mono",Consolas,monospace;text-align:right}
+.warn{background:#1c1414;border-left:3px solid #f85149;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.good{background:#0f1c14;border-left:3px solid #3fb950;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.neu{background:#161c26;border-left:3px solid #e3b341;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.warn b,.good b,.neu b{color:#e6edf3}
+.disc{background:#12161d;border:1px dashed #30363d;border-radius:10px;padding:15px;font-size:12.5px;color:#6e7681;margin-top:22px;line-height:1.9}
+footer{text-align:center;color:#484f58;font-size:11.5px;margin-top:36px;padding-top:20px;border-top:1px solid #1a1f29;line-height:1.9}
+.cx{background:linear-gradient(150deg,#1d1230 0%,#11161f 62%);border:1px solid #5a3d80;border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.cx h3{font-size:18px;color:#d2a8ff;margin-bottom:10px}
+.tag{display:inline-block;background:#1f6feb22;color:#58a6ff;border:1px solid #1f6feb55;border-radius:4px;padding:1px 7px;font-size:11px;margin-right:6px}
+.pill{display:inline-block;border-radius:4px;padding:1px 8px;font-size:11.5px;font-weight:600}
+.pill.up{background:#3d1518;color:#ff7b72;border:1px solid #6e2b2b}
+.pill.down{background:#0f2a16;color:#56d364;border:1px solid #1f5136}
+.pill.flat{background:#21262d;color:#8b949e;border:1px solid #30363d}
+.src{font-size:11.5px;color:#5d6773;margin-top:6px}
+.tbl-scroll{overflow-x:auto}
+</style></head><body>
+<header><div class="wrap">
+<h1>AI产业链美股收盘与<span>A股映射早报</span></h1>
+<div class="sub">报告日 2026-12-10（周四）· 覆盖美股交易日 <b>2026-12-09（周三）</b> 美股常规交易时段收盘（ET 12/9 16:00）＋盘后至 ET 20:00<br>
+数据源：新浪财经 hq（美股个股/ETF/指数，gb_ 前缀，含盘后价）· 腾讯财经 qt（美股指数与 A 股全链，逐只收盘）· Yahoo Finance v8（VIX／10Y 美债／美元指数／韩台股市，用于交叉校验）· 东方财富（美元指数、COMEX 金银）· 公开财经报道（事件面）<br>
+生成时间 2026-12-10 00:47（北京时间）｜本报告面向 AI 产业链研究与盘面复盘，<b>不构成投资建议</b></div>
+<div class="badges">
+<span class="badge hot">道琼斯 <b>50,735.17 <span class="down">-0.01%</span></b></span>
+<span class="badge hot">纳斯达克 <b>24,063.38 <span class="up">+0.16%</span></b></span>
+<span class="badge hot">标普500 <b>7,258.07 <span class="up">+0.01%</span></b></span>
+<span class="badge good">纳斯达克100 <b>26,852.44 <span class="up">+0.60%</span></b></span>
+<span class="badge good">费城半导体 <b>9,228.14 <span class="up">+3.29%</span></b></span>
+<span class="badge warn">VIX <b>20.73 <span class="down">-5.04%</span></b></span>
+<span class="badge info">美光 <b>739.08 <span class="up">+11.11%</span></b></span>
+<span class="badge info">英伟达 <b>132.82 <span class="up">+2.28%</span></b></span>
+<span class="badge info">10Y美债 <b>4.937%</b></span>
+<span class="badge good">美元指数 <b>104.58 <span class="down">-0.07%</span></b></span>
+<span class="badge warn">现货黄金 <b>3,845 <span class="up">+1.11%</span></b></span>
+<span class="badge warn">现货白银 <b>46.95 <span class="up">+2.31%</span></b></span>
+</div>
+</div></header><div class="wrap">
+<section>
+<h2>一、一句话结论 <span class="h2note">偏利多 · 结构性极强</span></h2>
+<div class="concl"><ol>
+<li><b>指数层面「假平静」，结构层面是彻头彻尾的 risk-on。</b>道指 <span class="down">-0.01%</span>、标普 <span class="up">+0.01%</span>、纳指 <span class="up">+0.16%</span>，三大指数几乎收平，
+但<b>费城半导体 <span class="up">+3.29%</span></b>、罗素2000 +0.68%、纳指100 <span class="up">+0.60%</span>——钱没有离开市场，只是从「软件应用」搬到了「AI 算力硬件」。</li>
+<li><b>主线极其清晰：存储是绝对第一主线。</b>美光单日 <span class="up">+11.11%</span>（350 亿美元回购授权 12/9 正式启动），
+西部数据 <span class="up">+5.56%</span>、希捷 <span class="up">+4.70%</span>、闪迪 <span class="up">+4.26%</span>；
+SK海力士 +3.66%、三星 +3.18% 同步确认亚洲映射。</li>
+<li><b>链条内部强烈分化：硬件全线走强，软件全线杀跌。</b>超微 +6.85%、AMD +4.51%、Arm +5.03%、Lumentum +4.56%；
+而微软 -3.98%、Adobe -5.66%、Okta -6.67%、CrowdStrike -4.22%，IGV <span class="down">-1.38%</span>、HACK <span class="down">-3.51%</span>。</li>
+<li><b>对 A 股：偏利多，但利好集中在「美股强、A股昨日跌」的缺口方向。</b>昨日 A 股 CPO 链 -2.54%、PCB/互联 -3.21%、MLCC -2.69%、创业板指 -1.35%，
+隔夜美股对应方向全线翻多，今日（12/10）开盘存在明确修复窗口；<b>唯一需要反向对待的是 AI 应用/软件端</b>。</li>
+<li><b>最大的不确定性不在 AI，在美联储。</b>议息决议于北京时间 12/11 凌晨 3:00 公布，市场定价加息 25bp（94.3%）。
+A 股周五（12/11）开盘将直接面对决议落地，今日高开后的承接强度，是判断修复成色的关键。</li>
+</ol></div>
+</section>
+<section>
+<h2>二、美股整体市场 <span class="h2note">指数收平，波动率回落，资金结构极端</span></h2>
+<div class="kpi">
+<div class="kpi-i"><div class="kpi-l">道琼斯</div><div class="kpi-v">50,735.17</div><div class="kpi-s"><span class="down">-0.01%</span> · -3.63点</div></div>
+<div class="kpi-i"><div class="kpi-l">纳斯达克综指</div><div class="kpi-v">24,063.38</div><div class="kpi-s"><span class="up">+0.16%</span> · 37.28点</div></div>
+<div class="kpi-i"><div class="kpi-l">标普500</div><div class="kpi-v">7,258.07</div><div class="kpi-s"><span class="up">+0.01%</span> · 0.99点</div></div>
+<div class="kpi-i"><div class="kpi-l">纳斯达克100</div><div class="kpi-v">26,852.44</div><div class="kpi-s"><span class="up">+0.60%</span> · 161.06点</div></div>
+<div class="kpi-i"><div class="kpi-l">费城半导体</div><div class="kpi-v">9,228.14</div><div class="kpi-s"><span class="up">+3.29%</span> · 294.32点</div></div>
+<div class="kpi-i"><div class="kpi-l">罗素2000</div><div class="kpi-v">2,734.85</div><div class="kpi-s">+0.68% · 小盘同步修复</div></div>
+<div class="kpi-i"><div class="kpi-l">VIX 波动率</div><div class="kpi-v">20.73</div><div class="kpi-s">-5.04% · 恐慌回落但仍高于20</div></div>
+<div class="kpi-i"><div class="kpi-l">10年期美债</div><div class="kpi-v">4.937%</div><div class="kpi-s">-6.7bp · 决议前回落</div></div>
+<div class="kpi-i"><div class="kpi-l">美元指数</div><div class="kpi-v">104.58</div><div class="kpi-s">-0.07% · 基本持平</div></div>
+<div class="kpi-i"><div class="kpi-l">比特币</div><div class="kpi-v">49,932</div><div class="kpi-s">-0.98% · 与币股背离</div></div>
+</div>
+<div class="cols">
+<div class="box"><h4>指数与板块 ETF <em>新浪财经 gb_ 实时快照</em></h4>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th></tr></thead><tbody><tr><td class="nm">费城半导体</td><td class="num">9,228.14</td><td class="num"><span class="up">+3.29%</span></td><td class="num dim">294.32</td><td class="num dim">8,893.71</td><td class="num dim">9,232.01</td><td class="num dim">8,869.78</td><td class="num dim">32%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">纳斯达克100</td><td class="num">26,852.44</td><td class="num"><span class="up">+0.60%</span></td><td class="num dim">161.06</td><td class="num dim">26,573.71</td><td class="num dim">26,914.26</td><td class="num dim">26,352.26</td><td class="num dim">47%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">纳斯达克综指</td><td class="num">24,063.38</td><td class="num"><span class="up">+0.16%</span></td><td class="num dim">37.28</td><td class="num dim">23,920.44</td><td class="num dim">24,159.43</td><td class="num dim">23,674.98</td><td class="num dim">48%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">标普500</td><td class="num">7,258.07</td><td class="num"><span class="up">+0.01%</span></td><td class="num dim">0.99</td><td class="num dim">7,239.39</td><td class="num dim">7,287.51</td><td class="num dim">7,157.31</td><td class="num dim">62%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">道琼斯</td><td class="num">50,735.17</td><td class="num"><span class="down">-0.01%</span></td><td class="num dim">-3.63</td><td class="num dim">50,634.43</td><td class="num dim">50,979.72</td><td class="num dim">50,151.32</td><td class="num dim">59%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">半导体板块ETF</td><td class="num">135.55</td><td class="num"><span class="up">+3.51%</span></td><td class="num dim">4.60</td><td class="num dim">130.16</td><td class="num dim">135.88</td><td class="num dim">130.10</td><td class="num dim">33%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">半导体ETF</td><td class="num">435.76</td><td class="num"><span class="up">+3.04%</span></td><td class="num dim">12.85</td><td class="num dim">422.18</td><td class="num dim">436.11</td><td class="num dim">419.87</td><td class="num dim">30%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">航天国防ETF</td><td class="num">74.00</td><td class="num"><span class="up">+2.07%</span></td><td class="num dim">1.50</td><td class="num dim">72.50</td><td class="num dim">74.07</td><td class="num dim">72.50</td><td class="num dim">42%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">生物科技ETF</td><td class="num">160.52</td><td class="num"><span class="up">+1.87%</span></td><td class="num dim">2.95</td><td class="num dim">158.66</td><td class="num dim">161.40</td><td class="num dim">158.22</td><td class="num dim">82%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">创新ETF</td><td class="num">72.06</td><td class="num"><span class="up">+1.52%</span></td><td class="num dim">1.08</td><td class="num dim">71.11</td><td class="num dim">72.74</td><td class="num dim">70.92</td><td class="num dim">29%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">科技ETF</td><td class="num">160.87</td><td class="num"><span class="up">+0.83%</span></td><td class="num dim">1.32</td><td class="num dim">158.38</td><td class="num dim">161.00</td><td class="num dim">157.19</td><td class="num dim">45%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">中国科技ETF</td><td class="num">37.65</td><td class="num"><span class="up">+0.48%</span></td><td class="num dim">0.18</td><td class="num dim">37.51</td><td class="num dim">37.81</td><td class="num dim">37.21</td><td class="num dim">17%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">能源ETF</td><td class="num">62.82</td><td class="num"><span class="up">+0.26%</span></td><td class="num dim">0.16</td><td class="num dim">62.51</td><td class="num dim">63.16</td><td class="num dim">62.16</td><td class="num dim">74%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">公用事业ETF</td><td class="num">43.72</td><td class="num"><span class="flat">+0.00%</span></td><td class="num dim">0.00</td><td class="num dim">43.64</td><td class="num dim">43.89</td><td class="num dim">43.21</td><td class="num dim">58%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">中概互联ETF</td><td class="num">21.82</td><td class="num"><span class="down">-0.09%</span></td><td class="num dim">-0.02</td><td class="num dim">21.82</td><td class="num dim">21.97</td><td class="num dim">21.61</td><td class="num dim">8%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">金融ETF</td><td class="num">56.20</td><td class="num"><span class="down">-0.30%</span></td><td class="num dim">-0.17</td><td class="num dim">56.37</td><td class="num dim">56.83</td><td class="num dim">55.74</td><td class="num dim">70%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">软件ETF</td><td class="num">101.23</td><td class="num"><span class="down">-1.38%</span></td><td class="num dim">-1.42</td><td class="num dim">101.83</td><td class="num dim">102.65</td><td class="num dim">100.22</td><td class="num dim">69%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">云计算ETF</td><td class="num">154.16</td><td class="num"><span class="down">-1.66%</span></td><td class="num dim">-2.60</td><td class="num dim">154.97</td><td class="num dim">156.52</td><td class="num dim">152.39</td><td class="num dim">70%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">网络安全ETF</td><td class="num">139.80</td><td class="num"><span class="down">-3.51%</span></td><td class="num dim">-5.09</td><td class="num dim">141.59</td><td class="num dim">142.79</td><td class="num dim">138.74</td><td class="num dim">91%</td><td class="dim num">—</td><td class="dim num">—</td></tr></tbody></table></div>
+</div>
+<div class="box"><h4>盘前隔夜定价（ET 12/9 19:40 前后）<em>新浪 hf_ / 东方财富</em></h4>
+<div class="kv"><span>标普500期货 ES</span><b>7,279.25 <span class="up">+0.21%</span></b></div>
+<div class="kv"><span>纳斯达克期货 NQ</span><b>26,953.00 <span class="up">+0.26%</span></b></div>
+<div class="kv"><span>道指期货 YM</span><b>50,806.90 <span class="up">+0.03%</span></b></div>
+<div class="kv"><span>COMEX 黄金</span><b>3,844.03 <span class="up">+1.11%</span></b></div>
+<div class="kv"><span>COMEX 白银</span><b>46.89 <span class="up">+2.17%</span></b></div>
+<div class="kv"><span>NYMEX 原油</span><b>82.22 <span class="up">+0.26%</span></b></div>
+<div class="kv"><span>COMEX 铜</span><b>567.03 <span class="up">+0.23%</span></b></div>
+<div class="kv"><span>韩国 KOSPI</span><b>5,368.22 +2.04%</b></div>
+<div class="kv"><span>SK海力士 / 三星电子</span><b>+3.66% / +3.18%</b></div>
+<div class="kv"><span>台湾加权指数</span><b>38,633 -0.65%</b></div>
+<div class="kv"><span>台湾台积电 ADR 口径</span><b>2,120 -0.47%</b></div>
+<div class="kv"><span>纳斯达克中国金龙 CQQQ</span><b>37.65 <span class="up">+0.48%</span></b></div>
+<div class="kv"><span>中概互联 KWEB</span><b>21.82 <span class="down">-0.09%</span></b></div>
+<div class="src">期货/商品为 ET 12/9 19:40（北京时间 12/10 08:40）报价，相对前结算价；韩台为 12/10 亚洲盘收盘。</div>
+</div>
+</div>
+<div class="good"><b>波动率与市场广度：</b>VIX 从 21.83 回落至 20.73（-5.04%），罗素2000 +0.68%、纳斯达克100 <span class="up">+0.60%</span> 强于综指 <span class="up">+0.16%</span>，
+说明这不是「少数科技股拉指数」，而是<b>资金从防御性大盘软件股向周期性 AI 硬件股与中小盘的主动切换</b>。10 年期美债收益率回落 6.7bp 至 4.937%，为决议前的降压式定价，但美元指数持平 104.58，利率敏感型资金尚未大规模离场。</div>
+</section>
+<section><h2>三、AI 产业链核心观察 <span class="h2note">按子板块 · 美股表现 + 驱动 + A股映射</span></h2>
+<div class="card">
+<div class="card-hd"><h3>AI 算力 / 芯片</h3><span class="avg"><span class="up">+5.03%</span> ~ <span class="up">+1.12%</span></span></div>
+<div class="cmt">英伟达领衔的算力芯片全线走强，且盘后继续加码。博通 +1.39% 收盘、盘后 +3.36% 拉升至 327 美元，AI ASIC 叙事重新接棒；Arm +5.03%、AMD +4.51%、迈威尔 +4.83% 同步大涨，说明这不是单一龙头的独涨，而是<b>整个算力芯片层的重估</b>。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">Arm</td><td class="num">161.14</td><td class="num"><span class="up">+5.03%</span></td><td class="num dim">7.71</td><td class="num dim">152.61</td><td class="num dim">161.33</td><td class="num dim">152.29</td><td class="num dim">17%</td><td class="num">163.68</td><td class="num"><span class="up">+1.58%</span></td></tr><tr><td class="nm">迈威尔</td><td class="num">153.88</td><td class="num"><span class="up">+4.83%</span></td><td class="num dim">7.09</td><td class="num dim">146.14</td><td class="num dim">154.07</td><td class="num dim">146.05</td><td class="num dim">32%</td><td class="num">155.89</td><td class="num"><span class="up">+1.31%</span></td></tr><tr><td class="nm">AMD</td><td class="num">437.85</td><td class="num"><span class="up">+4.51%</span></td><td class="num dim">18.89</td><td class="num dim">415.85</td><td class="num dim">438.28</td><td class="num dim">414.67</td><td class="num dim">53%</td><td class="num">443.49</td><td class="num"><span class="up">+1.29%</span></td></tr><tr><td class="nm">英特尔</td><td class="num">57.55</td><td class="num"><span class="up">+3.97%</span></td><td class="num dim">2.20</td><td class="num dim">54.70</td><td class="num dim">57.61</td><td class="num dim">54.62</td><td class="num dim">21%</td><td class="num">57.46</td><td class="num"><span class="down">-0.16%</span></td></tr><tr><td class="nm">英伟达</td><td class="num">132.82</td><td class="num"><span class="up">+2.28%</span></td><td class="num dim">2.96</td><td class="num dim">129.96</td><td class="num dim">134.39</td><td class="num dim">128.76</td><td class="num dim">7%</td><td class="num">135.99</td><td class="num"><span class="up">+2.39%</span></td></tr><tr><td class="nm">博通</td><td class="num">316.37</td><td class="num"><span class="up">+1.39%</span></td><td class="num dim">4.33</td><td class="num dim">311.56</td><td class="num dim">318.05</td><td class="num dim">306.69</td><td class="num dim">18%</td><td class="num">327.00</td><td class="num"><span class="up">+3.36%</span></td></tr><tr><td class="nm">台积电ADR</td><td class="num">341.43</td><td class="num"><span class="up">+1.12%</span></td><td class="num dim">3.79</td><td class="num dim">338.88</td><td class="num dim">342.30</td><td class="num dim">332.30</td><td class="num dim">32%</td><td class="num">346.00</td><td class="num"><span class="up">+1.34%</span></td></tr></tbody></table></div>
+</div>
+<div class="card">
+<div class="card-hd"><h3>存储 / HBM（本轮最强主线）</h3><span class="avg"><span class="up">+11.11%</span> ~ <span class="up">+4.26%</span></span></div>
+<div class="cmt">美光 +11.11% 领涨全市场，驱动有三层：① 350 亿美元股份回购授权按《芯片法案》协议自 12/9 正式启动（CFO 早在 9 月电话会预告）；② DRAM 年内涨超 4 倍、Flash 翻近 3 倍的现货涨价周期；③ 花旗报告称供应短缺与盈利前景具吸引力。西部数据 +5.56%、希捷 +4.70%、闪迪 +4.26% 同步大涨，SK海力士 +3.66%、三星 +3.18% 完成亚洲侧确认。存储已从「周期反弹」升级为<b>AI 需求驱动的超级周期主线</b>。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">美光</td><td class="num">739.08</td><td class="num"><span class="up">+11.11%</span></td><td class="num dim">73.93</td><td class="num dim">664.64</td><td class="num dim">739.76</td><td class="num dim">664.01</td><td class="num dim">50%</td><td class="num">744.09</td><td class="num"><span class="up">+0.68%</span></td></tr><tr><td class="nm">西部数据</td><td class="num">315.12</td><td class="num"><span class="up">+5.56%</span></td><td class="num dim">16.60</td><td class="num dim">294.61</td><td class="num dim">315.46</td><td class="num dim">294.22</td><td class="num dim">24%</td><td class="num">318.15</td><td class="num"><span class="up">+0.96%</span></td></tr><tr><td class="nm">希捷</td><td class="num">537.92</td><td class="num"><span class="up">+4.70%</span></td><td class="num dim">24.13</td><td class="num dim">510.03</td><td class="num dim">538.41</td><td class="num dim">507.03</td><td class="num dim">31%</td><td class="num">541.00</td><td class="num"><span class="up">+0.57%</span></td></tr><tr><td class="nm">闪迪</td><td class="num">93.42</td><td class="num"><span class="up">+4.26%</span></td><td class="num dim">3.82</td><td class="num dim">87.90</td><td class="num dim">94.41</td><td class="num dim">87.79</td><td class="num dim">25%</td><td class="num">94.82</td><td class="num"><span class="up">+1.50%</span></td></tr></tbody></table></div>
+</div>
+<div class="card">
+<div class="card-hd"><h3>半导体设备</h3><span class="avg"><span class="up">+3.26%</span> ~ <span class="down">-1.53%</span></span></div>
+<div class="cmt">美系设备强、欧洲设备弱：应用材料 +3.03%、泰瑞达 +3.26%、科莱 +2.78%、拉姆研究 +1.46%、Onto +0.95%；ASML 逆势 -1.53%（盘后 +0.50% 弱修复）。晶圆厂扩产与存储资本开支上行是设备端的支撑，但 ASML 的背离提示<b>设备链不是普涨结构</b>。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">泰瑞达</td><td class="num">228.66</td><td class="num"><span class="up">+3.26%</span></td><td class="num dim">7.22</td><td class="num dim">219.49</td><td class="num dim">228.73</td><td class="num dim">216.35</td><td class="num dim">15%</td><td class="num">233.46</td><td class="num"><span class="up">+2.10%</span></td></tr><tr><td class="nm">应用材料</td><td class="num">325.98</td><td class="num"><span class="up">+3.03%</span></td><td class="num dim">9.60</td><td class="num dim">311.71</td><td class="num dim">326.23</td><td class="num dim">310.69</td><td class="num dim">16%</td><td class="num">326.97</td><td class="num"><span class="up">+0.30%</span></td></tr><tr><td class="nm">科莱</td><td class="num">143.60</td><td class="num"><span class="up">+2.78%</span></td><td class="num dim">3.89</td><td class="num dim">137.29</td><td class="num dim">144.17</td><td class="num dim">136.87</td><td class="num dim">14%</td><td class="num">145.00</td><td class="num"><span class="up">+0.97%</span></td></tr><tr><td class="nm">拉姆研究</td><td class="num">191.72</td><td class="num"><span class="up">+1.46%</span></td><td class="num dim">2.75</td><td class="num dim">185.62</td><td class="num dim">191.94</td><td class="num dim">183.86</td><td class="num dim">14%</td><td class="num">193.00</td><td class="num"><span class="up">+0.67%</span></td></tr><tr><td class="nm">Onto创新</td><td class="num">180.40</td><td class="num"><span class="up">+0.95%</span></td><td class="num dim">1.69</td><td class="num dim">176.00</td><td class="num dim">180.81</td><td class="num dim">172.79</td><td class="num dim">14%</td><td class="num">184.00</td><td class="num"><span class="up">+2.00%</span></td></tr><tr><td class="nm">ASML</td><td class="num">1,309.24</td><td class="num"><span class="down">-1.53%</span></td><td class="num dim">-20.33</td><td class="num dim">1,297.20</td><td class="num dim">1,315.62</td><td class="num dim">1,277.96</td><td class="num dim">31%</td><td class="num">1,315.83</td><td class="num"><span class="up">+0.50%</span></td></tr></tbody></table></div>
+</div>
+<div class="card">
+<div class="card-hd"><h3>服务器 / 数据中心</h3><span class="avg"><span class="up">+6.85%</span> ~ <span class="up">+0.26%</span></span></div>
+<div class="cmt">超微电脑 +6.85% 是全市场涨幅前列，AMD +4.51% 形成「芯片+整机」共振；戴尔 +3.51%、维谛 +3.46%、伊顿 +2.29%、Arista +0.71%、惠普 +0.30%。电力侧 Vistra +4.57%、Bloom +2.57%、Constellation +0.92%，说明瓶颈已从算力芯片外溢到<b>供电与液冷</b>。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">超微电脑</td><td class="num">23.87</td><td class="num"><span class="up">+6.85%</span></td><td class="num dim">1.53</td><td class="num dim">22.66</td><td class="num dim">24.06</td><td class="num dim">22.61</td><td class="num dim">14%</td><td class="num">24.30</td><td class="num"><span class="up">+1.80%</span></td></tr><tr><td class="nm">戴尔</td><td class="num">354.01</td><td class="num"><span class="up">+3.51%</span></td><td class="num dim">12.02</td><td class="num dim">338.98</td><td class="num dim">355.99</td><td class="num dim">336.72</td><td class="num dim">50%</td><td class="num">358.00</td><td class="num"><span class="up">+1.13%</span></td></tr><tr><td class="nm">维谛</td><td class="num">185.03</td><td class="num"><span class="up">+3.46%</span></td><td class="num dim">6.18</td><td class="num dim">178.32</td><td class="num dim">185.59</td><td class="num dim">177.68</td><td class="num dim">16%</td><td class="num">189.00</td><td class="num"><span class="up">+2.15%</span></td></tr><tr><td class="nm">伊顿</td><td class="num">336.56</td><td class="num"><span class="up">+2.29%</span></td><td class="num dim">7.54</td><td class="num dim">324.94</td><td class="num dim">336.89</td><td class="num dim">324.25</td><td class="num dim">20%</td><td class="num">336.70</td><td class="num"><span class="up">+0.04%</span></td></tr><tr><td class="nm">Arista</td><td class="num">195.00</td><td class="num"><span class="up">+0.71%</span></td><td class="num dim">1.38</td><td class="num dim">192.38</td><td class="num dim">196.41</td><td class="num dim">191.00</td><td class="num dim">78%</td><td class="num">198.00</td><td class="num"><span class="up">+1.54%</span></td></tr><tr><td class="nm">惠普</td><td class="num">47.15</td><td class="num"><span class="up">+0.30%</span></td><td class="num dim">0.14</td><td class="num dim">46.16</td><td class="num dim">48.49</td><td class="num dim">45.84</td><td class="num dim">51%</td><td class="num">47.99</td><td class="num"><span class="up">+1.78%</span></td></tr><tr><td class="nm">GE Vernova</td><td class="num">741.49</td><td class="num"><span class="up">+0.26%</span></td><td class="num dim">1.94</td><td class="num dim">729.82</td><td class="num dim">747.92</td><td class="num dim">728.00</td><td class="num dim">22%</td><td class="num">748.90</td><td class="num"><span class="up">+1.00%</span></td></tr></tbody></table></div>
+</div>
+<div class="card">
+<div class="card-hd"><h3>光通信 / 光互联</h3><span class="avg"><span class="up">+5.10%</span> ~ <span class="up">+0.19%</span></span></div>
+<div class="cmt">Lumentum +4.56%、Coherent +4.45%、AAOI +5.10%、Ciena +0.19%。这是本轮 AI 资本开支最直接的映射环节之一（800G/1.6T 光模块），且盘后仍在走高（Lumentum +2.12%、AAOI +3.00%、Coherent +2.38%），<b>隔夜并未透支</b>，对 A 股 CPO 链是直接映射。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">Applied Opto</td><td class="num">37.02</td><td class="num"><span class="up">+5.10%</span></td><td class="num dim">1.79</td><td class="num dim">34.69</td><td class="num dim">37.10</td><td class="num dim">34.57</td><td class="num dim">5%</td><td class="num">38.13</td><td class="num"><span class="up">+3.00%</span></td></tr><tr><td class="nm">Lumentum</td><td class="num">582.62</td><td class="num"><span class="up">+4.56%</span></td><td class="num dim">25.40</td><td class="num dim">553.38</td><td class="num dim">583.00</td><td class="num dim">553.08</td><td class="num dim">33%</td><td class="num">595.00</td><td class="num"><span class="up">+2.12%</span></td></tr><tr><td class="nm">Coherent</td><td class="num">240.76</td><td class="num"><span class="up">+4.45%</span></td><td class="num dim">10.26</td><td class="num dim">225.90</td><td class="num dim">244.07</td><td class="num dim">225.32</td><td class="num dim">29%</td><td class="num">246.50</td><td class="num"><span class="up">+2.38%</span></td></tr><tr><td class="nm">Ciena</td><td class="num">264.25</td><td class="num"><span class="up">+0.19%</span></td><td class="num dim">0.51</td><td class="num dim">261.13</td><td class="num dim">269.94</td><td class="num dim">259.02</td><td class="num dim">14%</td><td class="num">269.89</td><td class="num"><span class="up">+2.13%</span></td></tr></tbody></table></div>
+</div>
+<div class="card">
+<div class="card-hd"><h3>云厂商 / AI 应用（今日唯一显著承压方向）</h3><span class="avg"><span class="up">+2.23%</span> ~ <span class="down">-3.98%</span></span></div>
+<div class="cmt">微软 -3.98%（前一日刚 +3.99%，回吐）、谷歌A -0.71%、亚马逊 -0.72%、Meta -1.43%、苹果 -0.50%；软件与应用端 Adobe -5.66%、Okta -6.67%、CrowdStrike -4.22%、Snowflake -2.02%、ServiceNow -2.54%、C3.ai -3.42%、DDOG -2.14%、特斯拉 -4.30%。ETF 层面 IGV <span class="down">-1.38%</span>、SKYY <span class="down">-1.66%</span>、HACK <span class="down">-3.51%</span>。唯一逆势的软件股是<b>甲骨文 +2.23%（盘后 +1.39%）</b>与 Palantir +2.16%——即「卖应用、买 AI 算力租赁」，而非全面抛弃软件。</div>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th><th class="num">盘后价</th><th class="num">盘后</th></tr></thead><tbody><tr><td class="nm">甲骨文</td><td class="num">99.35</td><td class="num"><span class="up">+2.23%</span></td><td class="num dim">2.17</td><td class="num dim">97.36</td><td class="num dim">100.73</td><td class="num dim">97.13</td><td class="num dim">1%</td><td class="num">100.73</td><td class="num"><span class="up">+1.39%</span></td></tr><tr><td class="nm">Palantir</td><td class="num">188.41</td><td class="num"><span class="up">+2.16%</span></td><td class="num dim">3.99</td><td class="num dim">183.22</td><td class="num dim">189.35</td><td class="num dim">181.69</td><td class="num dim">77%</td><td class="num">188.74</td><td class="num"><span class="up">+0.18%</span></td></tr><tr><td class="nm">AppLovin</td><td class="num">437.00</td><td class="num"><span class="up">+0.84%</span></td><td class="num dim">3.62</td><td class="num dim">437.94</td><td class="num dim">444.53</td><td class="num dim">428.50</td><td class="num dim">41%</td><td class="num">435.94</td><td class="num"><span class="down">-0.24%</span></td></tr><tr><td class="nm">苹果</td><td class="num">352.27</td><td class="num"><span class="down">-0.50%</span></td><td class="num dim">-1.78</td><td class="num dim">353.56</td><td class="num dim">353.85</td><td class="num dim">348.14</td><td class="num dim">93%</td><td class="num">350.22</td><td class="num"><span class="down">-0.58%</span></td></tr><tr><td class="nm">谷歌A</td><td class="num">282.54</td><td class="num"><span class="down">-0.71%</span></td><td class="num dim">-2.01</td><td class="num dim">284.43</td><td class="num dim">285.12</td><td class="num dim">278.36</td><td class="num dim">14%</td><td class="num">284.27</td><td class="num"><span class="up">+0.61%</span></td></tr><tr><td class="nm">亚马逊</td><td class="num">257.55</td><td class="num"><span class="down">-0.72%</span></td><td class="num dim">-1.88</td><td class="num dim">259.67</td><td class="num dim">260.80</td><td class="num dim">254.09</td><td class="num dim">67%</td><td class="num">257.55</td><td class="num"><span class="flat">-0.00%</span></td></tr><tr><td class="nm">Meta</td><td class="num">651.17</td><td class="num"><span class="down">-1.43%</span></td><td class="num dim">-9.45</td><td class="num dim">661.95</td><td class="num dim">662.75</td><td class="num dim">639.75</td><td class="num dim">51%</td><td class="num">652.46</td><td class="num"><span class="up">+0.20%</span></td></tr><tr><td class="nm">Snowflake</td><td class="num">292.24</td><td class="num"><span class="down">-2.02%</span></td><td class="num dim">-6.04</td><td class="num dim">299.00</td><td class="num dim">300.39</td><td class="num dim">288.19</td><td class="num dim">65%</td><td class="num">292.84</td><td class="num"><span class="up">+0.21%</span></td></tr><tr><td class="nm">ServiceNow</td><td class="num">83.98</td><td class="num"><span class="down">-2.54%</span></td><td class="num dim">-2.19</td><td class="num dim">85.48</td><td class="num dim">85.80</td><td class="num dim">83.00</td><td class="num dim">3%</td><td class="num">84.69</td><td class="num"><span class="up">+0.85%</span></td></tr><tr><td class="nm">C3.ai</td><td class="num">5.65</td><td class="num"><span class="down">-3.42%</span></td><td class="num dim">-0.20</td><td class="num dim">5.80</td><td class="num dim">5.90</td><td class="num dim">5.57</td><td class="num dim">1%</td><td class="num">5.71</td><td class="num"><span class="up">+1.06%</span></td></tr><tr><td class="nm">微软</td><td class="num">457.89</td><td class="num"><span class="down">-3.98%</span></td><td class="num dim">-18.99</td><td class="num dim">465.75</td><td class="num dim">470.88</td><td class="num dim">453.55</td><td class="num dim">52%</td><td class="num">458.13</td><td class="num"><span class="up">+0.05%</span></td></tr></tbody></table></div>
+</div>
+<div class="cols">
+<div class="box"><h4>加密 / 电力 <em>美股 AI 链的两条支线</em></h4>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">涨跌点</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">52周分位</th></tr></thead><tbody><tr><td class="nm">Strategy</td><td class="num">70.10</td><td class="num"><span class="up">+8.85%</span></td><td class="num dim">5.70</td><td class="num dim">67.63</td><td class="num dim">71.10</td><td class="num dim">67.62</td><td class="num dim">5%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">Coinbase</td><td class="num">107.39</td><td class="num"><span class="up">+8.84%</span></td><td class="num dim">8.72</td><td class="num dim">103.37</td><td class="num dim">111.72</td><td class="num dim">103.37</td><td class="num dim">9%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">Vistra</td><td class="num">137.04</td><td class="num"><span class="up">+4.57%</span></td><td class="num dim">5.99</td><td class="num dim">130.47</td><td class="num dim">137.15</td><td class="num dim">130.27</td><td class="num dim">37%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">Bloom</td><td class="num">193.59</td><td class="num"><span class="up">+2.57%</span></td><td class="num dim">4.85</td><td class="num dim">188.04</td><td class="num dim">198.42</td><td class="num dim">187.68</td><td class="num dim">43%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">Constellation</td><td class="num">242.32</td><td class="num"><span class="up">+0.92%</span></td><td class="num dim">2.20</td><td class="num dim">237.71</td><td class="num dim">243.29</td><td class="num dim">236.21</td><td class="num dim">10%</td><td class="dim num">—</td><td class="dim num">—</td></tr><tr><td class="nm">NextEra</td><td class="num">84.91</td><td class="num"><span class="down">-0.56%</span></td><td class="num dim">-0.48</td><td class="num dim">85.39</td><td class="num dim">85.77</td><td class="num dim">83.97</td><td class="num dim">48%</td><td class="dim num">—</td><td class="dim num">—</td></tr></tbody></table></div>
+<div class="src">Coinbase +8.84%、Strategy +8.85%，但 BTC 现货 -0.98% 收 49,932 美元，股币背离；电力链跟随数据中心负荷走强。</div>
+</div>
+<div class="box"><h4>EDA / 设计（独立强势线）<em>新浪财经 gb_</em></h4>
+<div class="kv"><span>新思科技 SNPS</span><b>457.33 <span class="up">+8.94%</span></b></div>
+<div class="kv"><span>铿腾电子 CDNS</span><b>311.87 <span class="up">+1.59%</span></b></div>
+<div class="kv"><span>思科 CSCO</span><b>120.57 <span class="up">+3.04%</span></b></div>
+<div class="kv"><span>奈飞 NFLX</span><b>59.94 <span class="up">+0.81%</span></b></div>
+<div class="src">新思科技 +8.94% 主因对冲基金 Elliott 斥资数十亿美元入股 + AI 重构 EDA 格局；是当日「应用跌、硬件涨」中的少数软件强势线。</div>
+</div>
+</div>
+</section>
+<section><h2>四、盘后重要变化 <span class="h2note">ET 12/9 收盘后至 20:00 · 相对当日收盘价</span></h2>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th>代码</th><th>名称</th><th class="num">盘后涨跌</th><th>解读</th></tr></thead><tbody>
+<tr><td class="dim">NVDA</td><td class="nm">英伟达</td><td class="num up">+2.39%</td><td>盘后继续上冲至 135.99 美元，与盘前报道的「英伟达涨超 2%」一致，收盘后仍未见回落迹象。</td></tr>
+<tr><td class="dim">AVGO</td><td class="nm">博通</td><td class="num up">+3.36%</td><td>盘后 327.00 美元，涨幅高于收盘的 +1.39%，AI ASIC 订单叙事持续发酵。</td></tr>
+<tr><td class="dim">LITE</td><td class="nm">Lumentum</td><td class="num up">+2.12%</td><td>盘后 595.00 美元，光模块链盘后继续走强，对 A 股 CPO 开盘情绪偏正面。</td></tr>
+<tr><td class="dim">COHR</td><td class="nm">Coherent</td><td class="num up">+2.38%</td><td>盘后 246.50 美元，与 Lumentum 同向，光互联二线标的同步。</td></tr>
+<tr><td class="dim">AAOI</td><td class="nm">Applied Opto</td><td class="num up">+3.00%</td><td>盘后 38.13 美元，盘中已 +5.10%，光模块高弹性标的盘后加速。</td></tr>
+<tr><td class="dim">CIEN</td><td class="nm">Ciena</td><td class="num up">+2.13%</td><td>盘后 269.89 美元，盘中仅 +0.19%，盘后补涨明显。</td></tr>
+<tr><td class="dim">TER</td><td class="nm">泰瑞达</td><td class="num up">+2.10%</td><td>盘后 233.46 美元，测试设备链盘后走强。</td></tr>
+<tr><td class="dim">ONTO</td><td class="nm">Onto 创新</td><td class="num up">+2.00%</td><td>盘后 184.00 美元。</td></tr>
+<tr><td class="dim">VRT</td><td class="nm">维谛</td><td class="num up">+2.15%</td><td>盘后 189.00 美元，液冷与供电链盘后加强。</td></tr>
+<tr><td class="dim">SMCI</td><td class="nm">超微电脑</td><td class="num up">+1.80%</td><td>盘后 24.30 美元，服务器链龙头盘后延续。</td></tr>
+<tr><td class="dim">ANET</td><td class="nm">Arista</td><td class="num up">+1.54%</td><td>盘后 198.00 美元。</td></tr>
+<tr><td class="dim">HPE</td><td class="nm">惠普</td><td class="num up">+1.78%</td><td>盘后 47.99 美元。</td></tr>
+<tr><td class="dim">ORCL</td><td class="nm">甲骨文</td><td class="num up">+1.39%</td><td>盘后 100.73 美元，与云应用板块整体走弱形成背离，AI 算力租赁叙事独立。</td></tr>
+<tr><td class="dim">AAPL</td><td class="nm">苹果</td><td class="num down">-0.58%</td><td>盘后 350.22 美元，盘后回调。</td></tr>
+<tr><td class="dim">INTC</td><td class="nm">英特尔</td><td class="num down">-0.16%</td><td>盘后 57.46 美元，收盘 +3.97% 后小幅回吐。</td></tr>
+<tr><td class="dim">APP</td><td class="nm">AppLovin</td><td class="num down">-0.24%</td><td>盘后 435.94 美元，AI 应用端盘后继续走弱。</td></tr>
+</tbody></table></div>
+<div class="good"><b>盘后结论：</b>盘后是<b>对收盘结构的强化，而不是反转</b>——算力硬件（NVDA +2.39%、AVGO +3.36%、LITE +2.12%、COHR +2.38%、AAOI +3.00%、TER +2.10%、VRT +2.15%）继续走强，
+软件应用继续弱（APP -0.24%），苹果 -0.58%、英特尔 -0.16% 小幅回吐。这意味着 A 股今日开盘面对的是<b>一条更长的硬件多头链条</b>，
+同时也意味着<b>AI 应用端的负向映射在盘后并未止跌</b>。</div>
+</section>
+<section><h2>五、A股影响推演 <span class="h2note">映射判断 + 昨日 A 股表现对照（12/9 收盘）</span></h2>
+<div class="tbl-scroll"><table class="tb"><thead><tr><th style="width:120px">方向</th><th style="width:88px">影响强度</th><th>美股驱动</th><th style="width:210px">代表标的</th><th style="width:250px">昨日 A 股位置与判断依据</th></tr></thead><tbody>
+<tr><td class="nm">存储 / HBM</td><td><span class="pill up">▲ 强利多</span></td><td>美光 +11.11% 领涨全市场，西部数据 +5.56%、希捷 +4.70%、闪迪 +4.26%、SK海力士 +3.66%、三星 +3.18%；驱动是 350 亿美元回购授权按《芯片法案》协议自 12/9 正式启动 + DRAM 年内涨超 4 倍的供需缺口。</td><td class="dim">兆易创新、江波龙、佰维存储、德明利、北京君正、香农芯创、澜起科技；上游深科技、江丰电子、南大光电</td><td class="dim">A股存储链 12/9 平均 -0.65%（相对抗跌），且昨日美股映射尚未定价，存在「昨日跌 + 隔夜暴涨」的缺口补涨。</td></tr>
+<tr><td class="nm">光模块 / CPO</td><td><span class="pill up">▲ 强利多</span></td><td>Lumentum +4.56%、Coherent +4.45%、AAOI +5.10%，盘后 Lumentum 再 +2.12%、Coherent +2.38%、AAOI +3.00%，北美光模块链连续两日被 AI 资本开支订单驱动。</td><td class="dim">中际旭创、新易盛、天孚通信、剑桥科技、光迅科技</td><td class="dim">12/9 A股 CPO 链平均 -2.54%（新易盛 -4.22%），隔夜美股光通信全线走强，今日修复弹性居前。</td></tr>
+<tr><td class="nm">高速互联 / PCB</td><td><span class="pill up">▲ 强利多</span></td><td>超微电脑 +6.85%、戴尔 +3.51%、维谛 +3.46%、Arista +0.71%，机柜侧需求继续外溢至板级；盘后维谛 +2.15%、超微 +1.80%、Arista +1.54%。</td><td class="dim">沪电股份、深南电路、生益科技、兴森科技、胜宏科技、立讯精密、鹏鼎控股、景旺电子</td><td class="dim">12/9 该方向平均 -3.21%，为全链条最弱一档，指数企稳 + 外盘翻多的组合下反弹空间最大，但注意拥挤度。</td></tr>
+<tr><td class="nm">算力 / AI 服务器</td><td><span class="pill up">▲ 弱利多</span></td><td>超微 +6.85%、戴尔 +3.51%、维谛 +3.46%、伊顿 +2.29%、GE Vernova +0.26%，电力链 Vistra +4.57%、Bloom +2.57% 反映数据中心电力瓶颈仍在。</td><td class="dim">中科曙光、浪潮信息、工业富联、紫光股份、拓维信息</td><td class="dim">12/9 平均 -0.73%，其中中科曙光 +4.23% 已提前反应，需确认是消息驱动还是资金抢跑。</td></tr>
+<tr><td class="nm">半导体设备</td><td><span class="pill up">▲ 中性偏多</span></td><td>应用材料 +3.03%、泰瑞达 +3.26%、科莱 +2.78%、拉姆研究 +1.46%、Onto +0.95%，唯 ASML -1.53% 逆势下跌、盘后 +0.50% 弱修复，欧洲设备与美系设备出现分化。</td><td class="dim">北方华创、中微公司、盛美上海、拓荆科技、华海清科</td><td class="dim">12/9 平均 -0.40%，盛美上海 +1.89% 领涨，国产设备跟随美系设备情绪回暖。</td></tr>
+<tr><td class="nm">先进封装 / 晶圆制造</td><td><span class="pill flat">■ 中性</span></td><td>台积电ADR +1.12%、英特尔 +3.97%（盘后 -0.16% 回吐），封装测试链缺乏独立催化。</td><td class="dim">长电科技、通富微电、华天科技、晶方科技、甬矽电子、中芯国际、华虹公司</td><td class="dim">12/9 封装 -0.88%、晶圆 +0.41%（华虹 +2.79%），方向内部分化，缺乏板块级驱动。</td></tr>
+<tr><td class="nm">MLCC / 被动元件</td><td><span class="pill flat">■ 中性</span></td><td>美股无对应板块强势信号；Morgan Stanley Rubin BOM 中 MLCC 价值量 +182% 的中期逻辑未变，但当日无新增催化。</td><td class="dim">三环集团、风华高科、洁美科技、顺络电子、麦捷科技</td><td class="dim">12/9 平均 -2.69%（风华高科 -4.12%），昨日领跌但隔夜无美股对应催化，超跌反弹缺抓手。</td></tr>
+<tr><td class="nm">AI 应用 / Agent</td><td><span class="pill down">▼ 偏利空</span></td><td>微软 -3.98%（前日 +3.99% 后回吐）、Adobe -5.66%、Okta -6.67%、CrowdStrike -4.22%、Snowflake -2.02%、ServiceNow -2.54%、C3.ai -3.42%；IGV -1.38%、SKYY -1.66%、HACK -3.51%。AI 从「买应用」切换到「买算力硬件」的板块轮动证据确凿。</td><td class="dim">同花顺、金山办公、科大讯飞、拓尔思、昆仑万维</td><td class="dim">12/9 平均 -1.08%，若今晚软件股续跌，A股 AI 应用端情绪将继续承压；反之若微软企稳则影响中性化。</td></tr>
+<tr><td class="nm">机器人 / 具身智能</td><td><span class="pill flat">■ 中性</span></td><td>纳德拉长文《光往数据中心塞天才，建不起前沿经济体》暗讽 Dario，把「算力过剩 → 转向具身智能」的叙事推到台前（量子位 12/9）；但美股无对标标的走强。</td><td class="dim">汇川技术、埃斯顿、绿的谐波、拓斯达、禾川科技</td><td class="dim">12/9 平均 -1.51%，叙事利好需等 A股主题资金确认，暂不构成交易线索。</td></tr>
+<tr><td class="nm">EDA / 芯片设计</td><td><span class="pill up">▲ 强利多（个股级）</span></td><td>新思科技 SNPS +8.94%、铿腾电子 CDNS +1.59% —— 对冲基金 Elliott 斥资数十亿美元入股新思，叠加 AI 驱动 EDA 提效叙事，是当日少见的「软件涨、硬件分化」中的独立强势。</td><td class="dim">华大九天、广立微、芯原股份（EDA/设计类映射）</td><td class="dim">12/9 A股 EDA 方向未纳入本次采集样本，方向性映射需盘中自行确认，不作为主交易线索。</td></tr>
+<tr><td class="nm">加密概念</td><td><span class="pill up">▲ 中性偏多</span></td><td>Coinbase +8.84%、Strategy +8.85%，但 BTC 现货回落至 49,932 美元（-0.98%），币股与币价背离，持续性存疑。</td><td class="dim">（A股无直接高纯度映射，影响仅限情绪）</td><td class="dim">12/9 无 A股映射数据。仅作情绪参考，不构成交易线索。</td></tr>
+</tbody></table></div>
+<h3 style="font-size:15px;color:#d2a8ff;margin:22px 0 10px">5.1 昨日（12/9）A 股 AI 链各方向实际表现</h3>
+<div class="cols">
+<div class="box"><h4>存储/HBM<em>均 <span class="down">-0.65%</span> · 3涨/7跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">澜起科技</td><td class="num">145.90</td><td class="num"><span class="up">+0.90%</span></td><td class="num dim">2.15</td><td class="num dim">35.6</td></tr><tr><td class="nm">香农芯创</td><td class="num">102.38</td><td class="num"><span class="up">+0.77%</span></td><td class="num dim">7.34</td><td class="num dim">33.5</td></tr><tr><td class="nm">佰维存储</td><td class="num">140.61</td><td class="num"><span class="up">+0.72%</span></td><td class="num dim">3.26</td><td class="num dim">21.7</td></tr><tr><td class="nm">紫光国微</td><td class="num">53.00</td><td class="num"><span class="down">-0.28%</span></td><td class="num dim">1.85</td><td class="num dim">8.2</td></tr><tr><td class="nm">德明利</td><td class="num">178.39</td><td class="num"><span class="down">-0.50%</span></td><td class="num dim">4.57</td><td class="num dim">18.9</td></tr><tr><td class="nm">朗科科技</td><td class="num">30.81</td><td class="num"><span class="down">-0.68%</span></td><td class="num dim">7.61</td><td class="num dim">4.7</td></tr><tr><td class="nm">江波龙</td><td class="num">199.83</td><td class="num"><span class="down">-1.31%</span></td><td class="num dim">2.66</td><td class="num dim">15.0</td></tr><tr><td class="nm">兆易创新</td><td class="num">222.38</td><td class="num"><span class="down">-1.46%</span></td><td class="num dim">3.19</td><td class="num dim">47.7</td></tr><tr><td class="nm">北京君正</td><td class="num">93.06</td><td class="num"><span class="down">-2.01%</span></td><td class="num dim">4.57</td><td class="num dim">17.9</td></tr><tr><td class="nm">普冉股份</td><td class="num">199.35</td><td class="num"><span class="down">-2.66%</span></td><td class="num dim">4.65</td><td class="num dim">13.8</td></tr></tbody></table>
+<div class="src">最强：澜起科技 <span class="up">+0.90%</span>｜最弱：普冉股份 <span class="down">-2.66%</span></div>
+</div>
+<div class="box"><h4>光模块/CPO<em>均 <span class="down">-2.54%</span> · 0涨/5跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">光迅科技</td><td class="num">107.45</td><td class="num"><span class="down">-0.88%</span></td><td class="num dim">4.95</td><td class="num dim">41.8</td></tr><tr><td class="nm">天孚通信</td><td class="num">137.19</td><td class="num"><span class="down">-2.01%</span></td><td class="num dim">3.72</td><td class="num dim">55.1</td></tr><tr><td class="nm">剑桥科技</td><td class="num">98.77</td><td class="num"><span class="down">-2.62%</span></td><td class="num dim">6.93</td><td class="num dim">18.8</td></tr><tr><td class="nm">中际旭创</td><td class="num">404.52</td><td class="num"><span class="down">-2.99%</span></td><td class="num dim">2.77</td><td class="num dim">123.5</td></tr><tr><td class="nm">新易盛</td><td class="num">177.40</td><td class="num"><span class="down">-4.22%</span></td><td class="num dim">5.07</td><td class="num dim">113.3</td></tr></tbody></table>
+<div class="src">最强：光迅科技 <span class="down">-0.88%</span>｜最弱：新易盛 <span class="down">-4.22%</span></div>
+</div>
+<div class="box"><h4>高速互联/PCB<em>均 <span class="down">-3.21%</span> · 0涨/5跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">立讯精密</td><td class="num">46.19</td><td class="num"><span class="down">-2.20%</span></td><td class="num dim">0.70</td><td class="num dim">23.7</td></tr><tr><td class="nm">鹏鼎控股</td><td class="num">46.06</td><td class="num"><span class="down">-2.83%</span></td><td class="num dim">0.65</td><td class="num dim">7.0</td></tr><tr><td class="nm">沪电股份</td><td class="num">78.73</td><td class="num"><span class="down">-2.90%</span></td><td class="num dim">2.30</td><td class="num dim">35.1</td></tr><tr><td class="nm">深南电路</td><td class="num">220.50</td><td class="num"><span class="down">-3.84%</span></td><td class="num dim">1.80</td><td class="num dim">26.6</td></tr><tr><td class="nm">景旺电子</td><td class="num">56.92</td><td class="num"><span class="down">-4.29%</span></td><td class="num dim">3.07</td><td class="num dim">17.3</td></tr></tbody></table>
+<div class="src">最强：立讯精密 <span class="down">-2.20%</span>｜最弱：景旺电子 <span class="down">-4.29%</span></div>
+</div>
+<div class="box"><h4>封装基板/PCB<em>均 <span class="down">-2.62%</span> · 0涨/5跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">胜宏科技</td><td class="num">124.55</td><td class="num"><span class="down">-0.73%</span></td><td class="num dim">2.56</td><td class="num dim">27.6</td></tr><tr><td class="nm">兴森科技</td><td class="num">31.25</td><td class="num"><span class="down">-2.62%</span></td><td class="num dim">6.95</td><td class="num dim">32.9</td></tr><tr><td class="nm">沪电股份</td><td class="num">78.73</td><td class="num"><span class="down">-2.90%</span></td><td class="num dim">2.30</td><td class="num dim">35.1</td></tr><tr><td class="nm">生益科技</td><td class="num">64.68</td><td class="num"><span class="down">-3.03%</span></td><td class="num dim">1.94</td><td class="num dim">30.2</td></tr><tr><td class="nm">深南电路</td><td class="num">220.50</td><td class="num"><span class="down">-3.84%</span></td><td class="num dim">1.80</td><td class="num dim">26.6</td></tr></tbody></table>
+<div class="src">最强：胜宏科技 <span class="down">-0.73%</span>｜最弱：深南电路 <span class="down">-3.84%</span></div>
+</div>
+<div class="box"><h4>算力/AI服务器<em>均 <span class="down">-0.73%</span> · 2涨/3跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">中科曙光</td><td class="num">86.15</td><td class="num"><span class="up">+4.23%</span></td><td class="num dim">4.04</td><td class="num dim">50.9</td></tr><tr><td class="nm">浪潮信息</td><td class="num">49.05</td><td class="num"><span class="up">+0.80%</span></td><td class="num dim">2.92</td><td class="num dim">21.0</td></tr><tr><td class="nm">紫光股份</td><td class="num">26.04</td><td class="num"><span class="down">-0.04%</span></td><td class="num dim">3.50</td><td class="num dim">26.1</td></tr><tr><td class="nm">工业富联</td><td class="num">37.28</td><td class="num"><span class="down">-3.67%</span></td><td class="num dim">0.59</td><td class="num dim">44.2</td></tr><tr><td class="nm">拓维信息</td><td class="num">33.80</td><td class="num"><span class="down">-4.95%</span></td><td class="num dim">24.84</td><td class="num dim">99.7</td></tr></tbody></table>
+<div class="src">最强：中科曙光 <span class="up">+4.23%</span>｜最弱：拓维信息 <span class="down">-4.95%</span></div>
+</div>
+<div class="box"><h4>半导体设备<em>均 <span class="down">-0.40%</span> · 1涨/4跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">盛美上海</td><td class="num">267.77</td><td class="num"><span class="up">+1.89%</span></td><td class="num dim">0.87</td><td class="num dim">11.1</td></tr><tr><td class="nm">华海清科</td><td class="num">236.01</td><td class="num"><span class="down">-0.63%</span></td><td class="num dim">2.27</td><td class="num dim">26.3</td></tr><tr><td class="nm">拓荆科技</td><td class="num">622.00</td><td class="num"><span class="down">-0.64%</span></td><td class="num dim">2.01</td><td class="num dim">35.4</td></tr><tr><td class="nm">中微公司</td><td class="num">267.49</td><td class="num"><span class="down">-1.30%</span></td><td class="num dim">2.14</td><td class="num dim">54.0</td></tr><tr><td class="nm">北方华创</td><td class="num">530.98</td><td class="num"><span class="down">-1.33%</span></td><td class="num dim">1.02</td><td class="num dim">39.6</td></tr></tbody></table>
+<div class="src">最强：盛美上海 <span class="up">+1.89%</span>｜最弱：北方华创 <span class="down">-1.33%</span></div>
+</div>
+<div class="box"><h4>半导体材料<em>均 <span class="flat">-0.00%</span> · 4涨/3跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">南大光电</td><td class="num">47.20</td><td class="num"><span class="up">+1.92%</span></td><td class="num dim">5.69</td><td class="num dim">17.8</td></tr><tr><td class="nm">安集科技</td><td class="num">243.19</td><td class="num"><span class="up">+0.79%</span></td><td class="num dim">2.60</td><td class="num dim">14.4</td></tr><tr><td class="nm">沪硅产业</td><td class="num">24.10</td><td class="num"><span class="up">+0.33%</span></td><td class="num dim">1.89</td><td class="num dim">13.0</td></tr><tr><td class="nm">彤程新材</td><td class="num">49.36</td><td class="num"><span class="up">+0.08%</span></td><td class="num dim">1.94</td><td class="num dim">5.9</td></tr><tr><td class="nm">江丰电子</td><td class="num">229.69</td><td class="num"><span class="down">-0.09%</span></td><td class="num dim">4.10</td><td class="num dim">20.8</td></tr><tr><td class="nm">雅克科技</td><td class="num">86.68</td><td class="num"><span class="down">-1.26%</span></td><td class="num dim">3.86</td><td class="num dim">10.7</td></tr><tr><td class="nm">清溢光电</td><td class="num">8.77</td><td class="num"><span class="down">-1.79%</span></td><td class="num dim">1.93</td><td class="num dim">0.4</td></tr></tbody></table>
+<div class="src">最强：南大光电 <span class="up">+1.92%</span>｜最弱：清溢光电 <span class="down">-1.79%</span></div>
+</div>
+<div class="box"><h4>晶圆制造<em>均 <span class="up">+0.41%</span> · 2涨/2跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">华虹公司</td><td class="num">219.10</td><td class="num"><span class="up">+2.79%</span></td><td class="num dim">6.64</td><td class="num dim">58.8</td></tr><tr><td class="nm">中芯国际</td><td class="num">130.50</td><td class="num"><span class="up">+1.24%</span></td><td class="num dim">1.95</td><td class="num dim">50.8</td></tr><tr><td class="nm">士兰微</td><td class="num">24.36</td><td class="num"><span class="down">-0.53%</span></td><td class="num dim">6.40</td><td class="num dim">26.3</td></tr><tr><td class="nm">三安光电</td><td class="num">7.94</td><td class="num"><span class="down">-1.85%</span></td><td class="num dim">1.08</td><td class="num dim">4.3</td></tr></tbody></table>
+<div class="src">最强：华虹公司 <span class="up">+2.79%</span>｜最弱：三安光电 <span class="down">-1.85%</span></div>
+</div>
+<div class="box"><h4>先进封装<em>均 <span class="down">-0.88%</span> · 1涨/4跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">通富微电</td><td class="num">43.54</td><td class="num"><span class="up">+1.02%</span></td><td class="num dim">3.93</td><td class="num dim">25.9</td></tr><tr><td class="nm">甬矽电子</td><td class="num">41.00</td><td class="num"><span class="down">-0.80%</span></td><td class="num dim">2.84</td><td class="num dim">5.3</td></tr><tr><td class="nm">晶方科技</td><td class="num">21.35</td><td class="num"><span class="down">-1.07%</span></td><td class="num dim">2.99</td><td class="num dim">4.2</td></tr><tr><td class="nm">华天科技</td><td class="num">14.02</td><td class="num"><span class="down">-1.61%</span></td><td class="num dim">2.67</td><td class="num dim">12.5</td></tr><tr><td class="nm">长电科技</td><td class="num">56.55</td><td class="num"><span class="down">-1.93%</span></td><td class="num dim">3.08</td><td class="num dim">31.3</td></tr></tbody></table>
+<div class="src">最强：通富微电 <span class="up">+1.02%</span>｜最弱：长电科技 <span class="down">-1.93%</span></div>
+</div>
+<div class="box"><h4>MLCC/被动元件<em>均 <span class="down">-2.69%</span> · 0涨/5跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">顺络电子</td><td class="num">36.23</td><td class="num"><span class="down">-1.90%</span></td><td class="num dim">1.44</td><td class="num dim">4.0</td></tr><tr><td class="nm">麦捷科技</td><td class="num">13.28</td><td class="num"><span class="down">-1.99%</span></td><td class="num dim">3.42</td><td class="num dim">3.9</td></tr><tr><td class="nm">洁美科技</td><td class="num">37.30</td><td class="num"><span class="down">-2.59%</span></td><td class="num dim">1.39</td><td class="num dim">2.2</td></tr><tr><td class="nm">三环集团</td><td class="num">68.45</td><td class="num"><span class="down">-2.84%</span></td><td class="num dim">1.89</td><td class="num dim">24.3</td></tr><tr><td class="nm">风华高科</td><td class="num">30.23</td><td class="num"><span class="down">-4.12%</span></td><td class="num dim">5.51</td><td class="num dim">19.3</td></tr></tbody></table>
+<div class="src">最强：顺络电子 <span class="down">-1.90%</span>｜最弱：风华高科 <span class="down">-4.12%</span></div>
+</div>
+<div class="box"><h4>AI应用/Agent<em>均 <span class="down">-1.08%</span> · 0涨/4跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">拓尔思</td><td class="num">12.64</td><td class="num"><span class="flat">+0.00%</span></td><td class="num dim">2.47</td><td class="num dim">2.7</td></tr><tr><td class="nm">同花顺</td><td class="num">200.23</td><td class="num"><span class="down">-0.45%</span></td><td class="num dim">1.65</td><td class="num dim">14.5</td></tr><tr><td class="nm">金山办公</td><td class="num">223.80</td><td class="num"><span class="down">-1.21%</span></td><td class="num dim">0.81</td><td class="num dim">8.5</td></tr><tr><td class="nm">科大讯飞</td><td class="num">35.91</td><td class="num"><span class="down">-1.83%</span></td><td class="num dim">0.80</td><td class="num dim">6.6</td></tr><tr><td class="nm">昆仑万维</td><td class="num">33.71</td><td class="num"><span class="down">-1.92%</span></td><td class="num dim">1.86</td><td class="num dim">7.4</td></tr></tbody></table>
+<div class="src">最强：拓尔思 <span class="flat">+0.00%</span>｜最弱：昆仑万维 <span class="down">-1.92%</span></div>
+</div>
+<div class="box"><h4>机器人<em>均 <span class="down">-1.51%</span> · 1涨/4跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">汇川技术</td><td class="num">54.79</td><td class="num"><span class="up">+0.88%</span></td><td class="num dim">1.17</td><td class="num dim">15.6</td></tr><tr><td class="nm">绿的谐波</td><td class="num">284.71</td><td class="num"><span class="down">-1.48%</span></td><td class="num dim">3.31</td><td class="num dim">17.4</td></tr><tr><td class="nm">埃斯顿</td><td class="num">27.63</td><td class="num"><span class="down">-1.99%</span></td><td class="num dim">4.81</td><td class="num dim">10.5</td></tr><tr><td class="nm">拓斯达</td><td class="num">31.36</td><td class="num"><span class="down">-2.24%</span></td><td class="num dim">9.38</td><td class="num dim">10.2</td></tr><tr><td class="nm">禾川科技</td><td class="num">32.54</td><td class="num"><span class="down">-2.72%</span></td><td class="num dim">4.49</td><td class="num dim">2.2</td></tr></tbody></table>
+<div class="src">最强：汇川技术 <span class="up">+0.88%</span>｜最弱：禾川科技 <span class="down">-2.72%</span></div>
+</div>
+<div class="box"><h4>光通信/光纤<em>均 <span class="down">-1.41%</span> · 1涨/4跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">烽火通信</td><td class="num">29.66</td><td class="num"><span class="up">+0.20%</span></td><td class="num dim">4.30</td><td class="num dim">16.2</td></tr><tr><td class="nm">中天科技</td><td class="num">22.65</td><td class="num"><span class="down">-1.35%</span></td><td class="num dim">1.61</td><td class="num dim">12.4</td></tr><tr><td class="nm">特发信息</td><td class="num">11.96</td><td class="num"><span class="down">-1.48%</span></td><td class="num dim">2.42</td><td class="num dim">2.5</td></tr><tr><td class="nm">亨通光电</td><td class="num">38.70</td><td class="num"><span class="down">-1.85%</span></td><td class="num dim">2.90</td><td class="num dim">27.6</td></tr><tr><td class="nm">长飞光纤</td><td class="num">251.90</td><td class="num"><span class="down">-2.59%</span></td><td class="num dim">1.86</td><td class="num dim">19.1</td></tr></tbody></table>
+<div class="src">最强：烽火通信 <span class="up">+0.20%</span>｜最弱：长飞光纤 <span class="down">-2.59%</span></div>
+</div>
+<div class="box"><h4>先进光电集成<em>均 <span class="down">-1.33%</span> · 1涨/3跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">联特科技</td><td class="num">111.11</td><td class="num"><span class="up">+0.89%</span></td><td class="num dim">6.29</td><td class="num dim">12.7</td></tr><tr><td class="nm">仕佳光子</td><td class="num">89.87</td><td class="num"><span class="down">-0.01%</span></td><td class="num dim">4.02</td><td class="num dim">16.2</td></tr><tr><td class="nm">华工科技</td><td class="num">69.94</td><td class="num"><span class="down">-1.85%</span></td><td class="num dim">2.55</td><td class="num dim">18.0</td></tr><tr><td class="nm">源杰科技</td><td class="num">721.31</td><td class="num"><span class="down">-4.36%</span></td><td class="num dim">5.13</td><td class="num dim">45.7</td></tr></tbody></table>
+<div class="src">最强：联特科技 <span class="up">+0.89%</span>｜最弱：源杰科技 <span class="down">-4.36%</span></div>
+</div>
+<div class="box"><h4>长鑫存储上游<em>均 <span class="down">-0.52%</span> · 2涨/5跌</em></h4>
+<table class="tb"><thead><tr><th>标的</th><th class="num">12/9收盘</th><th class="num">涨跌幅</th><th class="num">换手%</th><th class="num">成交额(亿)</th></tr></thead><tbody><tr><td class="nm">南大光电</td><td class="num">47.20</td><td class="num"><span class="up">+1.92%</span></td><td class="num dim">5.69</td><td class="num dim">17.8</td></tr><tr><td class="nm">彤程新材</td><td class="num">49.36</td><td class="num"><span class="up">+0.08%</span></td><td class="num dim">1.94</td><td class="num dim">5.9</td></tr><tr><td class="nm">江丰电子</td><td class="num">229.69</td><td class="num"><span class="down">-0.09%</span></td><td class="num dim">4.10</td><td class="num dim">20.8</td></tr><tr><td class="nm">深科技</td><td class="num">26.44</td><td class="num"><span class="down">-1.01%</span></td><td class="num dim">1.97</td><td class="num dim">8.3</td></tr><tr><td class="nm">雅克科技</td><td class="num">86.68</td><td class="num"><span class="down">-1.26%</span></td><td class="num dim">3.86</td><td class="num dim">10.7</td></tr><tr><td class="nm">北方华创</td><td class="num">530.98</td><td class="num"><span class="down">-1.33%</span></td><td class="num dim">1.02</td><td class="num dim">39.6</td></tr><tr><td class="nm">长电科技</td><td class="num">56.55</td><td class="num"><span class="down">-1.93%</span></td><td class="num dim">3.08</td><td class="num dim">31.3</td></tr></tbody></table>
+<div class="src">最强：南大光电 <span class="up">+1.92%</span>｜最弱：长电科技 <span class="down">-1.93%</span></div>
+</div>
+</div>
+<div class="box" style="margin-top:16px"><h4>昨日 A 股大盘（12/9 收盘）<em>腾讯财经 qt</em></h4>
+<div class="cols">
+<div>
+<div class="kv"><span>上证指数</span><b>3,635.07 <span class="down">-0.12%</span></b></div>
+<div class="kv"><span>深证成指</span><b>10,667.45 <span class="down">-0.94%</span></b></div>
+<div class="kv"><span>创业板指</span><b>2,304.29 <span class="down">-1.35%</span></b></div>
+<div class="kv"><span>科创50</span><b>1,381.00 <span class="up">+1.09%</span></b></div>
+</div><div>
+<div class="kv"><span>沪深300</span><b>3,995.85 <span class="down">-0.45%</span></b></div>
+<div class="kv"><span>中证500</span><b>6,494.16 <span class="down">-0.45%</span></b></div>
+<div class="kv"><span>中证1000</span><b>6,115.92 <span class="down">-0.96%</span></b></div>
+<div class="kv"><span>上证50</span><b>2,823.69 <span class="up">+0.12%</span></b></div>
+</div></div>
+<div class="src">12/9 A 股呈现「指数分化 + 算力硬件齐跌」：上证 -0.12% 相对抗跌，创业板 -1.35%、深成 -0.94%，唯科创50 +1.09% 逆势收红。
+这与今日（12/10）美股隔夜的算力硬件暴涨形成<b>明确的时间差</b>。</div>
+</div>
+</section>
+<section>
+<h2>六、今日（12/10）重点关注</h2>
+<div class="watch" style="background:#11161f;border:1px solid #2d3648;border-radius:10px;padding:19px 22px">
+<h3 style="font-size:14.5px;color:#d2a8ff;margin:0 0 9px">① 集合竞价：谁在承接美股映射</h3>
+<ul style="padding-left:20px;margin:0 0 4px">
+<li>存储链（兆易创新、江波龙、佰维存储、德明利、澜起科技、深科技）竞价高开幅度若超 5%，需警惕<b>单日兑现</b>；</li>
+<li>CPO 链（中际旭创、新易盛、天孚通信）昨日 -2.54%，竞价转正是<b>修复强度</b>的直接读数；</li>
+<li>PCB/互联（沪电、深南、生益、胜宏、景旺）昨日 -3.21%，是与美股服务器链最直接的映射，弹性最大；</li>
+<li>AI 应用端（科大讯飞、金山办公、拓尔思、昆仑万维、同花顺）若低开，需确认是跟随美股软件杀跌还是 A 股自身弱势。</li>
+</ul>
+<h3 style="font-size:14.5px;color:#d2a8ff;margin:18px 0 9px">② 板块强弱与轮动方向</h3>
+<ul style="padding-left:20px;margin:0 0 4px">
+<li>主线判断：<b>存储 &gt; 光模块/CPO &gt; PCB/高速互联 &gt; 算力服务器 &gt; 设备</b>；MLCC、机器人缺催化，跟涨而已；</li>
+<li>反向判断：AI 应用/软件端是<b>今日最可能拖累情绪的方向</b>，不要把指数走强等同于 AI 全链走强；</li>
+<li>EDA（新思 +8.94%）映射 A 股华大九天、广立微、芯原股份，可作独立支线观察，非主线；</li>
+<li>若午后存储链冲高回落而光模块接棒，说明是<b>存量资金内部轮动</b>而非增量入场，需降低仓位预期。</li>
+</ul>
+<h3 style="font-size:14.5px;color:#d2a8ff;margin:18px 0 9px">③ 外部变量</h3>
+<ul style="padding-left:20px;margin:0 0 4px">
+<li><b>美联储决议：北京时间 12/11 凌晨 3:00</b>，市场定价加息 25bp（94.3%）。今日 A 股的每一次加速上涨都在为周五的决议风险定价；</li>
+<li>隔夜美股三大股指期货温和偏多（ES +0.21%、NQ +0.26%、YM +0.03%），风险偏好未恶化；</li>
+<li>黄金 +1.11%、白银 +2.17%，贵金属与芯片同涨，是「<b>通胀交易 + AI 资本开支交易</b>」并存的罕见组合，若今晚金价续涨，将强化「加息+需求」的双重定价；</li>
+<li>韩股 +2.04%（存储双雄 +3.7%/+3.2%）而台股 -0.65%，<b>亚洲资金只认存储不认晶圆代工</b>，与 A 股映射时也应区别对待。</li>
+</ul>
+</div>
+</section>
+<section><h2>七、风险提示</h2>
+<div class="warn"><b>FOMC 决议是最大变量，且落在 A 股周五开盘前</b><br>决议北京时间 12/11 03:00 公布，市场定价加息 25bp（94.3%）。10 年期美债收益率隔夜回落至 4.937%（-6.7bp），说明利率敏感资产已在提前定价；一旦决议或点阵图偏离预期，周五 A 股 AI 链的高开容易演变成「高开低走」。</div>
+<div class="warn"><b>美股内部已经出现「买硬件、卖应用」的剧烈轮动</b><br>微软 -3.98%、Adobe -5.66%、Okta -6.67%、HACK -3.51% 与美光 +11.11% 并存。A股 AI 应用端（科大讯飞、金山办公、拓尔思、昆仑万维）若跟随走弱，指数未必跌但结构会更难看。</div>
+<div class="warn"><b>存储链是「涨价预期 + 回购催化」双击，拥挤度快速抬升</b><br>美光 52 周区间 221–1,255，当前 739 美元位于约 55% 分位，单日 +11% 后短线透支明显；A股存储链若集体高开 5% 以上，需警惕兑现盘。</div>
+<div class="warn"><b>A股 12/9 本身已在调整，映射缺口与「获利兑现」同时存在</b><br>12/9 创业板 -1.35%、深成 -0.94%、AI 链多数方向下跌，CPO -2.54%、PCB -3.21%、MLCC -2.69%。今日的高开修复中，存量资金兑现的比例可能不低。</div>
+<div class="warn"><b>ASML 逆势下跌，欧洲设备与美系设备背离</b><br>ASML -1.53% 而应用材料 +3.03%、泰瑞达 +3.26%。若这一背离延续，国产设备跟随美系而非 ASML，映射标的的分化会更明显。</div>
+<div class="warn"><b>加密股与币价背离</b><br>Coinbase +8.84%、Strategy +8.85%，但 BTC -0.98% 回落至 49,932 美元，属于股币背离，历史上此类背离的持续性偏弱，不建议作为方向性依据。</div>
+</section>
+<section><h2>八、事件面与 AI 动态 <span class="h2note">12/9–12/10 公开报道</span></h2>
+<div class="cols">
+<div class="box"><h4><span class="tag">us_12-09</span>美联储议息：决议在 12/11 凌晨 3 点（北京时间）落地，市场定价「加息 25bp」</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">CME 利率观测工具显示 12/4 时点交易员对 12/9 会议加息 25bp 的定价概率为 94.3%、加息 50bp 为 5.7%；21 财经 12/9 盘前报道《不惧美联储加息即将落地》。这是 2026 年最后一次议息会议。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>美光：350 亿美元回购授权正式启动，股价单日飙升逾 11%</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">CFO Mark Murphy 在 9 月财报电话会议上预告，按《芯片法案》协议约定自 12/9 起启动更大力度的资本回报计划；花旗报告称供应短缺与盈利前景具吸引力。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>存储超级周期：DRAM 年内涨超 4 倍、Flash 翻近 3 倍，美光关停 Crucial 消费级业务</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">业内「要买终端赶紧买」；产业链缺货从颗粒向上游晶圆制造传导，是本轮费半 +3.29% 的基本面底座。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>新思科技 +8.94%：Elliott 悄然入股数十亿美元，AI 重构 EDA 竞争格局</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">同板块铿腾电子 +1.59%，是当日少数「软件涨、应用跌」中的独立强势线。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>Anthropic 将于 12/21 开盘前纳入纳斯达克 100，12/11 收盘后纳入富时罗素美国指数系列</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">被动指数买盘窗口临近，AI 一级资产向二级市场流动性转化。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>美股「猴市」：三大指数尾盘暴拉，金银上演超级大反转</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">21 财经收盘综述：道指盘中最低 50,151（较昨收 -1.16%）、最高 50,979，收 50,735；标普盘中 7,157→7,287，收 7,258；黄金 +1.11%、白银 +2.17%（隔夜报价）。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>纳德拉长文《光往数据中心塞天才，建不起前沿经济体》</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">量子位 12/9 报道，此文被解读为对 Dario 式「算力堆料」路线的暗讽，与当日「买硬件、卖应用」的盘面互为注脚。</div></div>
+<div class="box"><h4><span class="tag">us_12-09</span>英伟达开源模型获 NeurIPS 最佳论文（浙大校友三年两夺）</h4>
+<div style="font-size:13.5px;color:#a5b1bd;line-height:1.9">量子位 12/9：学术侧对英伟达开源生态的正面确认，中长期利好国产算力生态的对标叙事。</div></div>
+</div>
+<div class="neu" style="margin-top:14px"><b>AI 产业侧的中期信号：</b>纳德拉的《光往数据中心塞天才，建不起前沿经济体》与当日「买硬件、卖应用」的盘面互为注脚——
+算力资本开支的边际效率开始被质疑，市场开始为「算力投入能否转化为前沿经济体产出」定价。这对 A 股意味着：<b>纯算力标的的估值锚正在从「订单量」转向「投入产出比」</b>，
+具备真实应用变现能力（而非纯配套）的公司，其相对抗跌性会逐步显现。英伟达开源模型获 NeurIPS 最佳论文、Anthropic 将于 12/21 纳入纳斯达克100（12/11 收盘后纳入富时罗素），
+则是 AI 一级资产向二级市场流动性转化的两条实质性进展。</div>
+</section>
+<section>
+<h2>九、数据口径与验证说明</h2>
+<div class="disc">
+<b>1. 行情口径。</b>美股个股/ETF/指数收盘价取自新浪财经 hq 接口（<code>gb_</code> 前缀，含 ET 12/9 16:00 收盘价与盘后 ET 20:00 前成交价）；美股三大指数与 A 股全链收盘价取自腾讯财经 <code>qt.gtimg.cn</code>。
+两源在道指（50,735.17）、纳指（24,063.38）、标普（7,258.07）、纳斯达克100（26,852.44）上<b>逐位一致</b>。
+VIX（20.73，-5.04%）、10 年期美债（4.937%，-6.7bp）、美元指数（104.58）、罗素2000（2,734.85，+0.68%）、比特币（49,932，-0.98%）取自 Yahoo Finance v8 chart API；
+COMEX 金银（3,845.60 / 46.95）与美元指数另经东方财富接口复核。韩国 KOSPI、三星、SK海力士、台湾加权与台积电取自 Yahoo，均为 12/10 亚洲盘收盘口径，已在正文标注。<br>
+<b>2. 涨跌幅计算。</b>所有「涨跌幅」=（当日收盘 − 前一交易日收盘）÷ 前一交易日收盘，与各数据源自带涨跌幅字段交叉核对一致；未使用多日区间推算当日涨跌，避免常见的区间错位错误。
+「盘后涨跌幅」=（盘后价 − 当日收盘价）÷ 当日收盘价，口径与常规收盘涨跌幅不同，已在表头单独标注。<br>
+<b>3. 52 周分位</b> =（现价 − 52 周最低）÷（52 周最高 − 52 周最低）。<br>
+<b>4. A 股标的</b>为 12/9（昨日）收盘数据，覆盖 15 个 AI 产业链方向共 79 只标的，方向均值为该方向内全部有效样本的算术平均。<br>
+<b>5. 事件面</b>来自公开财经报道（新浪财经、21 财经、量子位、华尔街见闻等），已尽量附市场原文口径；涉及 CME 利率定价、投行观点等第三方预测的数据，已标注「市场定价/据报道」，非既成事实。<br>
+<b>6. 数据缺口</b>：Yahoo Finance v8 接口在本次采集中出现 429 限流，故美股主体改用新浪 + 腾讯双源；CBOE 口径 VIX 分时、个股逐笔成交分布、期权未平仓量等未纳入本报告。
+AI 应用/机器人方向中的部分 A 股标的未纳入本次采集样本，相关结论已在正文中标注为「未纳入样本」。<br>
+<b>7. 免责。</b>本报告为数据整理与产业链映射分析，所有影响强度评级为分析判断，<b>不构成任何投资建议</b>。
+</div>
+</section>
+<footer>
+AI产业链美股收盘与A股映射早报 · 2026-12-10 · 覆盖美股交易日 2026-12-09<br>
+生成时间 2026-12-10 00:47（北京时间）｜数据源：新浪财经 hq · 腾讯财经 qt · Yahoo Finance v8 · 东方财富 · 公开财经报道<br>
+本报告仅供研究参考，不构成投资建议。市场有风险，决策需独立。
+</footer></div></body></html>
