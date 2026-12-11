@@ -1,0 +1,672 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A股早盘收盘总结 · AI产业链 · 2026-12-11 上午</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0e14;color:#c9d1d9;font:15px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;padding:0 0 60px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(150deg,#141b28 0%,#0d1117 55%,#1b1426 100%);border-bottom:1px solid #22272e;padding:34px 0 26px;margin-bottom:26px}
+h1{font-size:26px;font-weight:700;letter-spacing:.4px;color:#e6edf3}
+h1 span{color:#58a6ff}
+.sub{color:#8b949e;font-size:13px;margin-top:8px;line-height:1.9}
+.badges{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.badge{background:#1c2230;border:1px solid #2d3648;color:#9fb3c8;font-size:12px;padding:4px 11px;border-radius:20px}
+.badge.hot{background:#2a1215;border-color:#5c2328;color:#f85149}
+.badge.good{background:#0f2018;border-color:#1f5136;color:#3fb950}
+.badge.warn{background:#2a2110;border-color:#5c4a23;color:#e3b341}
+.badge.info{background:#101c2e;border-color:#26405e;color:#79c0ff}
+section{margin-bottom:28px}
+h2{font-size:17px;color:#e6edf3;margin-bottom:14px;padding-left:11px;border-left:3px solid #58a6ff;font-weight:600}
+h2 .h2note{font-size:12px;color:#6e7681;font-weight:400;margin-left:10px}
+.concl{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:20px 22px}
+.concl ol{padding-left:20px}
+.concl li{margin-bottom:12px;color:#b9c3ce}
+.concl li:last-child{margin-bottom:0}
+.concl b{color:#e6edf3}
+.hl{color:#f0883e;font-weight:600}
+.hlr{color:#2f9e44;font-weight:600}
+.hld{color:#f85149;font-weight:600}
+.hlb{color:#58a6ff;font-weight:600}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:11px;margin-bottom:14px}
+.kpi-i{background:#0f141d;border:1px solid #22272e;border-radius:9px;padding:13px 15px}
+.kpi-l{font-size:11.5px;color:#7d8590}
+.kpi-v{font-size:22px;font-weight:700;font-family:"SF Mono",Consolas,monospace;margin:3px 0 1px}
+.kpi-s{font-size:11px;color:#5d6773;line-height:1.6}
+table.tb{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.tb th{background:#161c26;color:#8b949e;font-weight:500;text-align:left;padding:8px 7px;font-size:11.5px;border-bottom:1px solid #262c36;white-space:nowrap}
+.tb td{padding:6px 7px;border-bottom:1px solid #1a1f29}
+.tb tr:last-child td{border-bottom:none}
+.tb tr:hover td{background:#151b25}
+.tb tr.hi td{background:#1c1512}
+.num{text-align:right;font-family:"SF Mono",Consolas,monospace}
+.dim{color:#6e7681}
+.sm{font-size:11px}
+.nm{color:#d5dde5;font-weight:500}
+.up{color:#f85149} .down{color:#2f9e44} .flat{color:#8b949e}
+.card{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:17px 19px;margin-bottom:14px}
+.card-hd{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{background:#1f6feb22;color:#58a6ff;border:1px solid #1f6feb55;width:22px;height:22px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;flex-shrink:0}
+.card-hd h3{font-size:15.5px;font-weight:600;color:#e6edf3}
+.avg{font-size:15px;font-weight:700;font-family:"SF Mono",Consolas,monospace}
+.flbadge{font-size:11.5px;font-family:Consolas,monospace;padding:2px 8px;border-radius:4px;background:#1c2129;color:#8b949e}
+.chiprow{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;background:#161b24;border:1px solid #262c36;color:#b9c3ce;padding:4px 9px;border-radius:6px}
+.chip b{color:#e6edf3;font-weight:600}
+.chip .num{font-size:12px}
+.cmt{font-size:13.5px;color:#a5b1bd;margin-top:12px;line-height:1.9}
+.cmt b{color:#e6edf3;background:#1c2330;padding:1px 4px;border-radius:3px}
+.cmt .hld,.cmt .hlr,.cmt .hlb,.cmt .hl{background:transparent;padding:0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+.box{background:#11161f;border:1px solid #22272e;border-radius:10px;padding:16px 18px}
+.box h4{font-size:14px;color:#e6edf3;margin-bottom:11px;display:flex;align-items:center;gap:8px}
+.box h4 em{font-style:normal;font-size:11px;color:#6e7681;margin-left:auto;font-family:Consolas,monospace}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #1a1f29;font-size:13px;gap:12px}
+.kv:last-child{border:none}
+.kv span{color:#8b949e}
+.kv b{font-family:"SF Mono",Consolas,monospace;text-align:right}
+.watch{background:#11161f;border:1px solid #2d3648;border-radius:10px;padding:19px 22px}
+.watch h3{font-size:14.5px;color:#d2a8ff;margin:16px 0 9px}
+.watch h3:first-child{margin-top:0}
+.watch ol,.watch ul{padding-left:20px}
+.watch li{margin-bottom:10px;color:#b9c3ce;font-size:13.5px;line-height:1.9}
+.watch li b{color:#d2a8ff}
+.prob{display:flex;align-items:center;gap:11px;margin:9px 0}
+.prob-n{width:330px;font-size:13px;color:#c9d1d9;flex-shrink:0}
+.prob-b{flex:1;height:22px;background:#0d1117;border-radius:5px;overflow:hidden}
+.prob-b span{display:block;height:100%;background:linear-gradient(90deg,#1f6feb,#58a6ff)}
+.prob-b.neg span{background:linear-gradient(90deg,#8b2020,#f85149)}
+.prob-b.warn span{background:linear-gradient(90deg,#6b4a12,#e3b341)}
+.prob-p{width:52px;text-align:right;font-family:"SF Mono",Consolas,monospace;font-weight:700;color:#58a6ff}
+.warn{background:#1c1414;border-left:3px solid #f85149;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.good{background:#0f1c14;border-left:3px solid #3fb950;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.good b,.warn b{color:#e6edf3}
+.neu{background:#161c26;border-left:3px solid #e3b341;padding:12px 15px;border-radius:0 6px 6px 0;margin:11px 0;font-size:13.5px;line-height:1.85}
+.neu b{color:#e6edf3}
+.disc{background:#12161d;border:1px dashed #30363d;border-radius:10px;padding:15px;font-size:12.5px;color:#6e7681;margin-top:22px;line-height:1.9}
+footer{text-align:center;color:#484f58;font-size:11.5px;margin-top:36px;padding-top:20px;border-top:1px solid #1a1f29;line-height:1.9}
+.hl-box{background:#11161f;border:1px solid #2d3648;border-radius:10px;padding:16px 19px;margin-bottom:14px}
+.hl-box h4{font-size:14px;color:#e3b341;margin-bottom:10px}
+.hl-box ul{padding-left:19px} .hl-box li{margin:6px 0;font-size:13.5px;color:#a5b1bd;line-height:1.85}
+.hl-box li b{color:#e6edf3}
+.cx{background:linear-gradient(150deg,#1d1230 0%,#11161f 62%);border:1px solid #5a3d80;border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.cx h3{font-size:19px;color:#d2a8ff;margin-bottom:4px}
+.cx .sub2{font-size:12.5px;color:#8b949e;margin-bottom:14px}
+.tbl-scroll{overflow-x:auto}
+.tagline{font-size:11px;color:#58a6ff;background:#1f6feb22;border:1px solid #1f6feb44;border-radius:3px;padding:1px 6px;margin-left:6px}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-bottom:6px}
+.stat{background:#11161f;border:1px solid #22272e;border-radius:9px;padding:14px 16px}
+.stat .sl{font-size:11.5px;color:#7d8590;margin-bottom:5px}
+.stat .sv{font-size:20px;font-weight:700;font-family:"SF Mono",Consolas,monospace}
+.stat .ss{font-size:11px;color:#5d6773;margin-top:4px;line-height:1.6}
+.bignum{font-size:32px;font-weight:800;font-family:"SF Mono",Consolas,monospace;line-height:1.1}
+</style></head><body>
+<header><div class="wrap">
+<h1>A股早盘收盘总结 · <span>AI产业链深度版</span></h1>
+<div class="sub">2026-12-11（星期五）09:30–11:30 早盘收盘 · 数据源：Yahoo Finance v8 API（实时行情，与腾讯行情逐只交叉校验一致）＋ 腾讯财经实时行情（118只AI链标的：现价/涨跌幅/成交额/换手率/振幅/高低点/涨跌停价）＋ 腾讯全市场快照（5582只A股样本：涨跌家数/涨停跌停/成交额）＋ 东财涨停池（38只封板/6只封跌停/14只炸板，连板梯队）＋ 新浪财经主力资金流（124只，r0-r3 四档口径）＋ 新浪财经全成分概念板块（35个AI相关概念节点）＋ 新浪行业板块（全行业涨跌）＋ 新浪日K（MA5/MA10/MA20/关键点位）<br>
+生成时间 2026-12-11 12:10（北京时间）｜报告面向 AI 产业链研究与盘面复盘，<b>不构成投资建议</b></div>
+<div class="badges">
+<span class="badge hot">上证指数 <b class="down">3615.40 -1.02%</b></span>
+<span class="badge hot">深证成指 <b class="down">10589.14 -1.91%</b></span>
+<span class="badge hot">创业板指 <b class="down">2289.28 -2.14%</b></span>
+<span class="badge hot">科创50 <b class="down">1336.83 -3.63%</b></span>
+<span class="badge warn">两市半日成交 <b>9752亿</b></span>
+<span class="badge warn">较昨日同时 <b>缩量约1200亿</b></span>
+<span class="badge hot">涨 1484 / 跌 3898 / 平 200</span>
+<span class="badge hot">涨停 40 / 跌停 15</span>
+<span class="badge hot">隔夜费半 <b class="down">-4.69%</b></span>
+<span class="badge hot">纳指 <b class="down">-3.03%</b></span>
+<span class="badge hot">韩股 <b class="down">开盘熔断</b></span>
+</div>
+</div></header>
+<div class="wrap">
+
+
+<section>
+<h2>一、早盘核心结论 <span class="h2note">5条必读</span></h2>
+<div class="concl">
+<ol>
+<li><b>今天不是普通的调整，是隔夜全球科技股崩盘在A股的完整映射——但A股的下跌结构，比外盘更健康。</b>
+隔夜美股三大指数集体跳水，<b class="hld">道指-3.13%、纳指-3.03%、标普500 -2.91%，费城半导体指数-4.69%</b>，<b class="hld">英伟达跌超5%逼近年内低点、闪迪跌超8%、英特尔跌超7%、VIX飙升26.53%</b>；亚洲同步杀跌，<b class="hld">韩国KOSPI开盘数分钟即触发熔断，三星电子-4.33%、SK海力士-5.84%</b>。A股低开后<b class="hld">四大指数全跌、创业板指-2.14%、科创50-3.63%</b>，但<b class="hl">全市场仍有1484只上涨、38只封板</b>——
+<b>跌的是AI硬件权重，涨的是消费/农业/电力/医药，杀跌高度集中在科技赛道而非全市场，这是外盘映射中「有结构、有边界」的下跌。</b></li>
+
+<li><b>全天最重要的一条结构：A股在10:45集体见底，尾盘V型收窄跌幅，而不是继续下杀。</b>
+分时路径极为清晰：<b>09:30集体低开</b>（沪-1.19% 深-2.12% 创-2.98% 科创-3.12%）→ <b>10:00–10:45持续下探并见底</b>（沪低点3604.43、深10530.46、创2262.48、<b class="hld">科创50最低1327.82（-4.27%）</b>）→ <b class="hlr">10:45之后全线V型反抽，11:30收在日内次高区域</b>（沪从3605拉到3615、创业板从2265拉到2289、<b>科创50从1327.84拉回到1336.83、收复逾1个百分点</b>）。
+<b>四个指数全部在早盘最后45分钟收窄跌幅，说明有资金在低位承接，这比「一路阴跌到收盘」要健康得多。</b></li>
+
+<li><b>AI产业链15个方向全线下跌，主力合计净流出<b class="hld">-180.73亿</b>，但钱的去向是「换股」而非「离场」——这是午后最重要的抓手。</b>
+103只AI链标的中主力资金<b class="hlr">净流入的仍有8只</b>：<b>拓荆科技+3.00亿、中科飞测+2.86亿、源杰科技+1.98亿、长川科技+0.87亿、汇川技术+0.86亿、烽火通信+0.72亿、特发信息+0.49亿、景旺电子+0.46亿</b>。
+<b>与此同时，15方向中唯一主力净流入的是机器人（+0.69亿），跌幅最小的也是机器人（-1.88%）、AI应用（-2.34%）与光通信（-3.25%）。</b>
+<b>换句话说：资金在AI内部从「高位重资产的算力硬件/存储/光模块」撤出，涌向「低位软件应用、机器人、国产替代材料、以及前期滞涨的设备次新股」——这是一次结构性调仓，不是一次性出逃。</b></li>
+
+<li><b>跌幅最深的是「AI重资产四件套」，跌幅最浅的是「AI轻资产」，这条分界线今天异常清晰。</b>
+最弱四方向：<b class="hld">先进光电集成-6.70%、先进封装-5.80%、存储/HBM-5.38%、光模块/CPO-5.16%</b>；
+最强四方向：<b class="hlr">机器人-1.88%、AI应用/Agent-2.34%、光通信-3.25%、半导体上游原材料-3.51%</b>。
+概念层面完全印证：<b>AI漫剧-1.59%、AI语料库-1.76%、AI智能体-1.85%</b>（软件侧） vs <b>AI芯片-4.08%、超节点-5.35%、CPO概念-4.05%</b>（硬件侧）。
+<b>市场今天在给「算力资本开支需要真金白银投入」的环节打折，而对「已经产生收入的应用软件」相对宽容。</b></li>
+
+<li><b>长鑫存储上游专项的结构较12-08发生了根本反转，需要重新校准认知。</b>
+12-08是「卖本体、买上游」；今天<b>上游跌幅全面超过本体</b>——<b>长鑫科技本体（688825）仅-2.04%（市值2.78万亿、全市场成交第5）</b>，而上游<b>中微公司-6.87%、北方华创-6.22%、雅克科技-6.70%、长电科技-5.93%、南大光电-5.14%、深科技-4.52%</b>，<b>专项10只主力合计-28.48亿</b>。
+<b>但真正的重灾区高度集中：北方华创（-7.62亿）与中微公司（-10.44亿）两只千亿设备龙头合计失血18亿，</b>
+<b>而拓荆科技-1.09%却主力+3.00亿、中科飞测+0.03%主力+2.86亿、江丰电子仅-0.63%。</b>
+<b>结论不是「上游逻辑坏了」，而是「上游内部的强弱顺序被重排」——高位设备龙头被抛弃，前期滞涨品种在被加仓。详见下方专项。</b></li>
+</ol>
+</div>
+</section>
+
+
+<section>
+<h2>二、大盘与市场结构 <span class="h2note">指数 · 节奏 · 量能 · 情绪</span></h2>
+<div class="kpi">
+<div class="kpi-i"><div class="kpi-l">上证指数</div><div class="kpi-v down">3615.40</div><div class="kpi-s">-1.02% ｜ 开3616.70 高3618.52 低3604.43<br>低开低走后10:45见底，尾盘V型收窄至-1.02% · 额4649亿</div></div><div class="kpi-i"><div class="kpi-l">深证成指</div><div class="kpi-v down">10589.14</div><div class="kpi-s">-1.91% ｜ 开10571.95 高10605.84 低10530.46<br>收复部分失地，仍跌近2%，弱于沪指 · 额5103亿</div></div><div class="kpi-i"><div class="kpi-l">创业板指</div><div class="kpi-v down">2289.28</div><div class="kpi-s">-2.14% ｜ 开2274.20 高2296.41 低2262.48<br>10:00见底2264.87后反弹，弹性最大 · 额2231亿</div></div><div class="kpi-i"><div class="kpi-l">科创50</div><div class="kpi-v down">1336.83</div><div class="kpi-s">-3.63% ｜ 开1346.73 高1353.39 低1327.82<br>AI硬件重灾区，尾盘收复1个百分点 · 额701亿</div></div>
+<div class="kpi-i"><div class="kpi-l">上证50 / 中证1000</div><div class="kpi-v down">权重更抗跌</div><div class="kpi-s">长鑫2.78万亿仅跌2.04%<br>小市值设备/材料杀跌更狠</div></div>
+</div>
+
+<div class="stat-grid">
+<div class="stat"><div class="sl">两市半日成交额</div><div class="sv">9752亿</div><div class="ss">沪4649 + 深5103 ｜ 12-10同时约1.09万亿<br><b class="down">缩量约1200亿（-11%）</b> → 缩量下跌</div></div>
+<div class="stat"><div class="sl">涨跌家数</div><div class="sv down">3898 <span style="color:#6e7681">/</span> <span class="up">1484</span></div><div class="ss">下跌占比<b class="down">69.8%</b> ｜ 平盘200只<br>但<b>远好于指数跌幅</b>（科创50-3.63%但仅3898只跌）</div></div>
+<div class="stat"><div class="sl">涨停 / 跌停</div><div class="sv up">40 <span style="color:#6e7681">/</span> <span class="down">15</span></div><div class="ss">东财涨停池38只封板、6只封跌停<br>跌停全在科技：拓维/华胜天成/四川长虹</div></div>
+<div class="stat"><div class="sl">AI链15方向主力净额</div><div class="sv down">-180.73亿</div><div class="ss">103只中仍有<b class="hlr">8只净流入</b><br>换股为主，<b>不是全面出逃</b></div></div>
+<div class="stat"><div class="sl">隔夜费城半导体</div><div class="sv down">-4.69%</div><div class="ss">英伟达-5%+ 逼近年内低点 ｜ 闪迪-8%<br>英特尔-7%+ ｜ VIX 26.53</div></div>
+<div class="stat"><div class="sl">隔夜亚太</div><div class="sv down">韩股熔断</div><div class="ss">KOSPI开盘数分钟触发熔断<br>三星-4.33% ｜ SK海力士-5.84%</div></div>
+</div>
+
+<div class="cols" style="margin-top:16px">
+<div class="box"><h4>早盘节奏还原 <em>09:30 → 11:30</em></h4>
+<div class="kv"><span>09:30 集体低开</span><b class="down">沪-1.19% 深-2.12% 创-2.98% 科创-3.12%</b></div>
+<div class="kv"><span>09:30–10:00 持续下探</span><b class="down">创业板10:00见底2264.87（-3.18%）</b></div>
+<div class="kv"><span>10:00–10:45 探底</span><b class="down">沪3605.17 深10536.76 <b>科创1327.84(-4.27%)</b></b></div>
+<div class="kv"><span>10:45–11:15 V型反抽</span><b class="hlr">深成指11:15冲至10602.24(-1.79%)</b></div>
+<div class="kv"><span>11:15–11:30 高位横盘</span><b class="hlr">四指收窄至 沪-1.02 创-2.14 科-3.63</b></div>
+<div class="kv"><span>形态判定</span><b class="hlr">低开下探 → 10:45见底 → 尾盘V型</b></div>
+</div>
+<div class="box"><h4>风格与资金流向 <em>15方向主力净额排序</em></h4>
+<div class="kv"><span>① 机器人</span><b class="hlr">+0.69亿（唯一净流入）</b></div>
+<div class="kv"><span>② 光通信</span><b class="down">-4.23亿</b></div>
+<div class="kv"><span>③ AI应用/Agent</span><b class="down">-6.33亿</b></div>
+<div class="kv"><span>④ 半导体上游原材料</span><b class="down">-8.64亿</b></div>
+<div class="kv"><span>⑤ 算力/AI服务器</span><b class="hld">-37.09亿（流出最大）</b></div>
+<div class="kv"><span>⑥ 存储/HBM</span><b class="hld">-21.82亿</b></div>
+<div class="kv"><span>⑦ 光模块/CPO</span><b class="hld">-13.08亿</b></div>
+<div class="kv"><span>风格判断</span><b>杀AI重资产 · 保AI轻资产</b></div>
+</div>
+</div>
+
+<div class="good"><b>正向信号清单：</b>① <b>10:45后四大指数集体V型反抽并收窄跌幅</b>，低位有承接；② <b>全市场仍有1484只上涨、38只封板</b>，跌停仅15只，<b>情绪未失控</b>；③ <b>AI链103只中仍有8只主力净流入</b>（拓荆+3.00亿、中科飞测+2.86亿、源杰+1.98亿等），<b>资金在换股而非撤离</b>；④ <b>机器人方向主力净流入+0.69亿</b>，是全场唯一流入方向；⑤ <b>长鑫科技2.78万亿仅跌2.04%</b>，<b>权重股没有系统性崩塌</b>；⑥ <b>半导体上游原材料跌幅（-3.51%）明显小于设备（-4.60%）与光模块（-5.16%）</b>，抗跌性排序符合基本面逻辑；⑦ <b>下跌是缩量的</b>（半日成交较昨日同时缩约1200亿），<b>不是恐慌性的放量出逃</b>；⑧ 政策面有底——<b>中央经济工作会议（12月9–10日）首次将「完善资本市场稳市机制，促进资本市场平稳健康发展」写入年度经济工作部署</b>。</div>
+
+<div class="warn"><b>反向风险信号清单：</b>① <b>AI链15方向主力合计流出180.73亿</b>，其中算力/AI服务器一方向就流出37.09亿，<b>这是真金白银的减仓，不是情绪误读</b>；② <b>科创50 -3.63%、深成指-1.91%，跌幅远大于上证-1.02%</b>，说明杀跌精准落在科技成长；③ <b>中际旭创102.5亿成交（全场第一）却主力-6.64亿</b>、<b>江波龙主力占比-54.32%</b>、<b>深科技-62.39%、彤程新材-67.78%</b>——<b>这些高占比流出说明主力在主动出货而非被动减仓</b>；④ <b>超节点概念33只全军覆没（0涨33跌）</b>，国产算力硬件是重灾区；⑤ <b>跌停股集中在前期高位科技：拓维信息（华为昇腾龙头）、华胜天成（换手32.18%）、四川长虹、锐捷网络、华丰科技</b>，<b>高位股崩跌尚未结束</b>；⑥ <b>缩量下跌虽说明抛压不重，但同样说明承接也不强</b>，午后反弹缺弹药；⑦ <b>韩国股市熔断+美股VIX 26.53</b>，海外风险偏好尚未修复，<b>下午仍存在外围二次发酵的可能</b>；⑧ 有色金属行业-3.21%、次新股-3.11%，<b>杀跌有向周期与高弹性端扩散的迹象</b>。</div>
+</section>
+
+
+<section>
+<h2>三、AI产业链 15方向逐段分析 <span class="h2note">涨跌幅 · 主力净额 · 结构解读</span></h2>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>光模块 / CPO</h3>
+    <span class="avg down">-5.16%</span>
+    <span class="flbadge">涨0／跌9</span>
+    <span class="flbadge">成交 346亿</span>
+    <span class="flbadge down">主力 -13.08亿</span>
+    <span class="flbadge down">领涨 中际旭创 -2.23%</span>
+    <span class="flbadge down">领跌 太辰光 -7.33%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>中际旭创</b><span class="num down">-2.23%</span><span class="dim">额102亿</span> 主力-6.64亿</span><span class="chip"><b>新易盛</b><span class="num down">-3.65%</span><span class="dim">额91亿</span> 主力-0.15亿</span><span class="chip"><b>光迅科技</b><span class="num down">-5.04%</span><span class="dim">额26亿</span> 主力-3.24亿</span><span class="chip"><b>剑桥科技</b><span class="num down">-5.22%</span><span class="dim">额14亿</span> 主力-0.54亿</span><span class="chip"><b>源杰科技</b><span class="num down">-5.37%</span><span class="dim">额34亿</span> 主力+1.98亿</span><span class="chip"><b>天孚通信</b><span class="num down">-5.69%</span><span class="dim">额41亿</span> 主力-1.96亿</span></div>
+  <div class="cmt"><b>15方向中跌幅第三深的权重方向：9只全跌、均跌-5.16%，主力净流出<b class="hld">-13.08亿</b>。</b><b>中际旭创-2.23%（额102.5亿、全市场成交第1）但主力-6.64亿（占比-6.42%）</b>——<b>成交额冠军却主力净流出，是今天最重要的量价背离信号：102亿成交里主力只承接了6.6亿，其余全是散户与被动资金在接盘。</b>新易盛-3.65%（额91.0亿、换手4.20%，<b>主力仅-0.15亿、几乎持平</b>）、光迅科技-5.04%（主力-3.24亿）、剑桥科技-5.22%、天孚通信-5.69%（主力-1.96亿）、<b>太辰光-7.33%（换手9.56%、主力-1.30亿）</b>为方向内最弱。唯一亮点是<b>源杰科技-5.37%但主力逆势+1.98亿</b>——光芯片龙头在板块杀跌中获资金加仓，是CPO方向内部唯一「跌但资金进」的标的。CPO概念整体-4.05%（210只涨7跌203，额1494.5亿）。<b>隔夜费半-4.69%、英伟达跌超5%，是本方向杀跌的直接外因，但内因是自身估值与持仓拥挤度。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>光通信</h3>
+    <span class="avg down">-3.25%</span>
+    <span class="flbadge">涨1／跌5</span>
+    <span class="flbadge">成交 66亿</span>
+    <span class="flbadge down">主力 -4.23亿</span>
+    <span class="flbadge up">领涨 特发信息 +1.48%</span>
+    <span class="flbadge down">领跌 德科立 -9.11%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>特发信息</b><span class="num up">+1.48%</span><span class="dim">额4亿</span> 主力+0.49亿</span><span class="chip"><b>烽火通信</b><span class="num down">-0.96%</span><span class="dim">额15亿</span> 主力+0.72亿</span><span class="chip"><b>长飞光纤</b><span class="num down">-3.32%</span><span class="dim">额12亿</span> 主力+0.23亿</span><span class="chip"><b>中天科技</b><span class="num down">-3.53%</span><span class="dim">额12亿</span> 主力-2.86亿</span><span class="chip"><b>亨通光电</b><span class="num down">-4.04%</span><span class="dim">额17亿</span> 主力-2.30亿</span><span class="chip"><b>德科立</b><span class="num down">-9.11%</span><span class="dim">额6亿</span> 主力-0.51亿</span></div>
+  <div class="cmt"><b>15方向中跌幅第三小、也是唯一有实质资金承接的方向之一：均跌-3.25%、主力-4.23亿。</b><b>特发信息+1.48%（主力+0.49亿）、烽火通信-0.96%（主力+0.72亿）、长飞光纤-3.32%（主力+0.23亿）</b>——这三只是全市场中<b>「下跌但主力净流入」的少数派</b>，光纤光缆有真实订单与业绩确定性支撑，在杀跌中充当了避风港。<b>中天科技-3.53%（主力-2.86亿）、亨通光电-4.04%（主力-2.30亿）</b>是主力坚决出货的两只，属于前期涨幅较大、持仓拥挤的光模块概念溢出品种。<b>德科立-9.11%</b>为方向内最弱。光通信概念228只跌-3.95%、成交1246.8亿。<b>结论：光通信是AI链中「跌得最少且资金未撤」的板块，是午后最有可能率先企稳的方向。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>高速互联</h3>
+    <span class="avg down">-3.77%</span>
+    <span class="flbadge">涨0／跌7</span>
+    <span class="flbadge">成交 119亿</span>
+    <span class="flbadge down">主力 -6.55亿</span>
+    <span class="flbadge down">领涨 兆龙互连 -2.18%</span>
+    <span class="flbadge down">领跌 东山精密 -5.05%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>兆龙互连</b><span class="num down">-2.18%</span><span class="dim">额1亿</span> 主力-0.00亿</span><span class="chip"><b>深南电路</b><span class="num down">-3.44%</span><span class="dim">额16亿</span> 主力-0.05亿</span><span class="chip"><b>沪电股份</b><span class="num down">-3.53%</span><span class="dim">额20亿</span> 主力-1.86亿</span><span class="chip"><b>景旺电子</b><span class="num down">-3.78%</span><span class="dim">额12亿</span> 主力+0.46亿</span><span class="chip"><b>立讯精密</b><span class="num down">-4.01%</span><span class="dim">额25亿</span> 主力-3.89亿</span><span class="chip"><b>鹏鼎控股</b><span class="num down">-4.43%</span><span class="dim">额7亿</span> 主力-0.06亿</span></div>
+  <div class="cmt"><b>7只全跌、均跌-3.77%，主力净流出-6.55亿。</b><b>立讯精密-4.01%（额25.1亿、主力-3.89亿）</b>是资金流出的主要贡献者——苹果链权重在隔夜美股科技大跌中首当其冲，<b>主力占比-20.78%</b>。<b>鹏鼎控股-4.43%（额仅7.2亿、换手0.70%、市值1021亿）</b>出现「缩量阴跌」，说明是被动减仓而非恐慌抛售。<b>深南电路-3.44%（额15.8亿、换手1.09%、主力-0.05亿几乎持平）、沪电股份-3.53%（主力-1.86亿）、景旺电子-3.78%（主力+0.46亿）、兆龙互连-2.18%（主力-0.00亿）</b>——<b>四只大市值标的的主力资金基本没动，是方向内抗跌的核心力量</b>。<b>东山精密-5.05%（额37.5亿、主力-1.15亿）</b>为方向内最弱。铜缆高速连接概念-1.98%（409只涨59跌338，额952.6亿），<b>概念层面跌幅反而小于个股，说明是权重股拖累而非题材崩塌。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>先进光电集成</h3>
+    <span class="avg down">-6.70%</span>
+    <span class="flbadge">涨0／跌6</span>
+    <span class="flbadge">成交 94亿</span>
+    <span class="flbadge down">主力 -2.64亿</span>
+    <span class="flbadge down">领涨 华工科技 -4.57%</span>
+    <span class="flbadge down">领跌 罗博特科 -8.01%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>华工科技</b><span class="num down">-4.57%</span><span class="dim">额13亿</span> 主力-2.19亿</span><span class="chip"><b>源杰科技</b><span class="num down">-5.37%</span><span class="dim">额34亿</span> 主力+1.98亿</span><span class="chip"><b>腾景科技</b><span class="num down">-6.73%</span><span class="dim">额7亿</span> 主力+0.09亿</span><span class="chip"><b>长芯博创</b><span class="num down">-7.65%</span><span class="dim">额15亿</span> 主力-1.47亿</span><span class="chip"><b>仕佳光子</b><span class="num down">-7.89%</span><span class="dim">额14亿</span> 主力+0.18亿</span><span class="chip"><b>罗博特科</b><span class="num down">-8.01%</span><span class="dim">额12亿</span> 主力-1.23亿</span></div>
+  <div class="cmt"><b>15方向中跌幅最深：均跌-6.70%，6只全跌，主力-2.64亿。</b><b>罗博特科-8.01%、仕佳光子-7.89%（主力+0.18亿）、长芯博创-7.65%（额15.0亿、主力-1.47亿）、腾景科技-6.73%、源杰科技-5.37%（主力+1.98亿）、华工科技-4.57%（主力-2.19亿）</b>。<b>这个方向的特点是「跌得最狠但主力流出最少（-2.64亿，15方向倒数第三）」</b>——说明抛压主要来自被动减仓与量化止损，<b>而非机构主动减仓</b>。光芯片概念29只跌-4.02%（仅乾照光电+0.68%为正），<b>长光华芯-8.40%、炬光科技-7.80%、光库科技-5.92%、天孚通信-5.69%</b>全线重挫。<b>其中源杰科技主力+1.98亿、仕佳光子+0.18亿、腾景科技+0.09亿，是三只「跌但资金进」的票。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>算力 / AI服务器</h3>
+    <span class="avg down">-4.93%</span>
+    <span class="flbadge">涨0／跌9</span>
+    <span class="flbadge">成交 242亿</span>
+    <span class="flbadge down">主力 -37.09亿</span>
+    <span class="flbadge down">领涨 中兴通讯 -2.98%</span>
+    <span class="flbadge down">领跌 拓维信息 -10.00%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>中兴通讯</b><span class="num down">-2.98%</span><span class="dim">额10亿</span> 主力-2.45亿</span><span class="chip"><b>润泽科技</b><span class="num down">-3.09%</span><span class="dim">额5亿</span> 主力-0.53亿</span><span class="chip"><b>中科曙光</b><span class="num down">-4.07%</span><span class="dim">额18亿</span> 主力-2.75亿</span><span class="chip"><b>工业富联</b><span class="num down">-4.08%</span><span class="dim">额27亿</span> 主力-2.69亿</span><span class="chip"><b>寒武纪</b><span class="num down">-4.09%</span><span class="dim">额59亿</span> 主力-11.47亿</span><span class="chip"><b>浪潮信息</b><span class="num down">-4.69%</span><span class="dim">额13亿</span> 主力-2.41亿</span></div>
+  <div class="cmt"><b>15方向中主力净流出<b class="hld">最大</b>的方向：-37.09亿，占全部AI链流出的24%，是今天资金撤离的重灾区。</b><b>拓维信息-10.00%跌停</b>（额52.3亿、换手15.16%、主力<b class="hld">-8.82亿、占比-18.02%</b>）——<b>华为昇腾/国产算力概念的高位总龙头，在隔夜美股科技崩盘的映射下直接跌停，这是今日AI链情绪崩塌的最主要情绪锚。</b><b>寒武纪-4.09%（额58.6亿、主力-11.47亿、占比-21.3%）是全AI链主力净流出第一</b>，市值6148亿的算力芯片总龙头失守；海光信息-5.40%（额35.6亿、主力-2.25亿）、紫光股份-6.01%（主力-3.72亿）、浪潮信息-4.69%、工业富联-4.08%（额27.1亿、市值7144亿）、中科曙光-4.07%（主力-2.75亿）。<b>相对抗跌的是中兴通讯-2.98%（主力-2.45亿，跌幅最小）与润泽科技-3.09%（主力-0.53亿，几乎无流出）。</b>算力概念467只跌-2.56%（涨57跌400，额1784.5亿）、算力芯片-3.92%、华为昇腾-3.61%（126只涨8跌114）、<b>超节点概念-5.35%（33只跌0涨，为概念板块中跌幅第一，全军覆没）</b>。</div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>封装基板 / PCB</h3>
+    <span class="avg down">-4.34%</span>
+    <span class="flbadge">涨0／跌7</span>
+    <span class="flbadge">成交 139亿</span>
+    <span class="flbadge down">主力 -11.03亿</span>
+    <span class="flbadge down">领涨 深南电路 -3.44%</span>
+    <span class="flbadge down">领跌 胜宏科技 -6.13%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>深南电路</b><span class="num down">-3.44%</span><span class="dim">额16亿</span> 主力-0.05亿</span><span class="chip"><b>沪电股份</b><span class="num down">-3.53%</span><span class="dim">额20亿</span> 主力-1.86亿</span><span class="chip"><b>生益电子</b><span class="num down">-3.81%</span><span class="dim">额6亿</span> 主力-0.01亿</span><span class="chip"><b>生益科技</b><span class="num down">-4.02%</span><span class="dim">额18亿</span> 主力+0.01亿</span><span class="chip"><b>兴森科技</b><span class="num down">-4.39%</span><span class="dim">额17亿</span> 主力-1.68亿</span><span class="chip"><b>东山精密</b><span class="num down">-5.05%</span><span class="dim">额37亿</span> 主力-1.15亿</span></div>
+  <div class="cmt"><b>均跌-4.34%、7只全跌，主力-11.03亿。</b><b>胜宏科技-6.13%（额23.7亿、主力-6.29亿、占比-33.73%）</b>是方向内资金流出最集中的一只，前期AI PCB大牛股在高位崩塌；<b>兴森科技-4.39%（额16.9亿、主力-1.68亿）</b>次之。<b>深南电路-3.44%（主力-0.05亿）、生益科技-4.02%（主力+0.01亿）、生益电子-3.81%（主力-0.01亿）</b>——<b>三只大市值标的的主力资金完全没有流出，是方向内的压舱石。</b>东山精密-5.05%、沪电股份-3.53%（主力-1.86亿）。玻璃基板概念-3.27%、先进封装概念-3.90%。<b>关键背景：三星已上调PC/服务器用DDR5封装基板采购价约15%，SK海力士正在协商进一步涨价，封装基板仍是国产替代最直接的受益环节——今天杀的是估值与情绪，不是产业逻辑。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>半导体晶圆制造</h3>
+    <span class="avg down">-4.00%</span>
+    <span class="flbadge">涨0／跌5</span>
+    <span class="flbadge">成交 160亿</span>
+    <span class="flbadge down">主力 -11.02亿</span>
+    <span class="flbadge down">领涨 长鑫科技 -2.04%</span>
+    <span class="flbadge down">领跌 华虹宏力 -5.49%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>长鑫科技</b><span class="num down">-2.04%</span><span class="dim">额74亿</span> 主力-2.95亿</span><span class="chip"><b>三安光电</b><span class="num down">-2.74%</span><span class="dim">额3亿</span> 主力-0.61亿</span><span class="chip"><b>士兰微</b><span class="num down">-4.77%</span><span class="dim">额10亿</span> 主力-1.16亿</span><span class="chip"><b>中芯国际</b><span class="num down">-4.97%</span><span class="dim">额42亿</span> 主力-4.61亿</span><span class="chip"><b>华虹宏力</b><span class="num down">-5.49%</span><span class="dim">额31亿</span> 主力-1.69亿</span></div>
+  <div class="cmt"><b>均跌-4.00%、5只全跌，主力-11.02亿。</b><b>长鑫科技（688825）-2.04%、额73.7亿（全市场成交第5）、换手4.03%、市值2.78万亿</b>——<b>它是全市场跌幅最小、市值最大的AI链权重股，主力-2.95亿（占比-4.13%、超大单-2.65亿）。</b><b>这个结构极其关键：2.78万亿的权重股只跌2.04%，说明科创50的-3.63%并非由权重拖累，而是被其余小市值设备/材料股拖下去的——即「杀小不杀大」。</b><b>华虹宏力-5.49%（额31.1亿）、中芯国际-4.97%（额42.0亿、主力-4.61亿）、士兰微-4.77%、三安光电-2.74%（主力-0.61亿，最抗跌之一）</b>。半导体概念452只跌-3.66%（涨30跌416，额2322.2亿）。<b>晶圆制造是今天「有基本面支撑但被情绪压制」的方向，跌幅小于设备与封装。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>半导体上游设备</h3>
+    <span class="avg down">-4.60%</span>
+    <span class="flbadge">涨1／跌9</span>
+    <span class="flbadge">成交 250亿</span>
+    <span class="flbadge down">主力 -13.63亿</span>
+    <span class="flbadge up">领涨 中科飞测 +0.03%</span>
+    <span class="flbadge down">领跌 盛美上海 -7.71%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>中科飞测</b><span class="num up">+0.03%</span><span class="dim">额30亿</span> 主力+2.86亿</span><span class="chip"><b>拓荆科技</b><span class="num down">-1.09%</span><span class="dim">额33亿</span> 主力+3.00亿</span><span class="chip"><b>长川科技</b><span class="num down">-3.40%</span><span class="dim">额34亿</span> 主力+0.87亿</span><span class="chip"><b>华海清科</b><span class="num down">-4.05%</span><span class="dim">额24亿</span> 主力-0.87亿</span><span class="chip"><b>至纯科技</b><span class="num down">-5.20%</span><span class="dim">额2亿</span> 主力-0.10亿</span><span class="chip"><b>精测电子</b><span class="num down">-5.51%</span><span class="dim">额12亿</span> 主力-0.02亿</span></div>
+  <div class="cmt"><b>均跌-4.60%、10只跌9涨1，主力净流出<b class="hld">-13.63亿</b>。</b><b>中微公司-6.87%（额44.0亿、主力-10.44亿、占比-27.62%）是全AI链主力净流出第二</b>，<b>北方华创-6.22%（额46.7亿、主力-7.62亿、占比-18.69%）</b>次之——<b>两只千亿市值设备龙头合计失血18亿，这是今天设备方向崩塌的核心。</b><b>盛美上海-7.71%、芯源微-5.96%、精测电子-5.51%、华海清科-4.05%（主力-0.87亿）、长川科技-3.40%（主力+0.87亿）、至纯科技-5.20%</b>。<b>亮点：中科飞测+0.03%（几乎收平、主力+2.86亿）、拓荆科技-1.09%（主力+3.00亿、占比11.13%）</b>——<b>这两只是全AI链主力净流入第1、第2名，且拓荆科技在板块最惨时逆势收红。</b>半导体设备概念-4.00%（119只涨7跌110，额617.4亿）、光刻机-4.40%（69只涨3跌65）。<b>设备是今天资金撤离的重灾区，但资金并未离场——而是从北方华创/中微公司等高位权重，精准切换到中科飞测/拓荆科技等前期滞涨品种。这是「换股」而非「撤离」，午后修复弹性在此。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">1</span>
+    <h3>半导体上游原材料</h3>
+    <span class="avg down">-3.51%</span>
+    <span class="flbadge">涨0／跌10</span>
+    <span class="flbadge">成交 87亿</span>
+    <span class="flbadge down">主力 -8.64亿</span>
+    <span class="flbadge down">领涨 江丰电子 -0.63%</span>
+    <span class="flbadge down">领跌 雅克科技 -6.70%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>江丰电子</b><span class="num down">-0.63%</span><span class="dim">额20亿</span> 主力-0.89亿</span><span class="chip"><b>沪硅产业</b><span class="num down">-1.44%</span><span class="dim">额11亿</span> 主力-0.07亿</span><span class="chip"><b>扬帆新材</b><span class="num down">-1.68%</span><span class="dim">额0亿</span> 主力+0.01亿</span><span class="chip"><b>石英股份</b><span class="num down">-2.53%</span><span class="dim">额1亿</span> 主力-0.08亿</span><span class="chip"><b>安集科技</b><span class="num down">-3.66%</span><span class="dim">额10亿</span> 主力-1.01亿</span><span class="chip"><b>有研新材</b><span class="num down">-4.33%</span><span class="dim">额13亿</span> 主力-1.27亿</span></div>
+  <div class="cmt"><b>15方向中跌幅第三小：均跌-3.51%、10只全跌，主力-8.64亿。</b><b>江丰电子-0.63%（额19.9亿、主力-0.89亿）几乎收平</b>、<b>沪硅产业-1.44%（主力-0.07亿，基本持平）、扬帆新材-1.68%（主力+0.01亿）</b>——<b>三只大硅片/靶材标的跌幅极小且主力几乎不动，是方向内的绝对抗跌核心。</b><b>雅克科技-6.70%（主力-2.01亿、占比-31.98%）、南大光电-5.14%（主力-1.47亿、占比-30.25%）、彤程新材-4.53%（主力-0.57亿、占比-67.78%）、鼎龙股份-4.51%、有研新材-4.33%、安集科技-3.66%、石英股份-2.53%</b>。<b>安集科技与彤程新材虽跌幅中等但主力占比分别为-34%与-68%，说明这两只的主力抛售比例远高于跌幅所示，是「阴跌出货」而非恐慌。</b>半导体材料概念-3.25%（173只涨7跌164）、光刻胶-3.49%。<b>材料端的跌幅显著小于设备与光模块，是「有涨价与出口数据支撑、且前期涨幅温和」的防守型环节。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>先进封装</h3>
+    <span class="avg down">-5.80%</span>
+    <span class="flbadge">涨0／跌8</span>
+    <span class="flbadge">成交 77亿</span>
+    <span class="flbadge down">主力 -11.55亿</span>
+    <span class="flbadge down">领涨 华天科技 -3.87%</span>
+    <span class="flbadge down">领跌 伟测科技 -8.13%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>华天科技</b><span class="num down">-3.87%</span><span class="dim">额10亿</span> 主力-1.82亿</span><span class="chip"><b>气派科技</b><span class="num down">-4.74%</span><span class="dim">额0亿</span> 主力+0.02亿</span><span class="chip"><b>晶方科技</b><span class="num down">-4.94%</span><span class="dim">额3亿</span> 主力-0.79亿</span><span class="chip"><b>通富微电</b><span class="num down">-5.22%</span><span class="dim">额19亿</span> 主力-2.69亿</span><span class="chip"><b>长电科技</b><span class="num down">-5.93%</span><span class="dim">额29亿</span> 主力-3.59亿</span><span class="chip"><b>颀中科技</b><span class="num down">-5.94%</span><span class="dim">额2亿</span> 主力-0.04亿</span></div>
+  <div class="cmt"><b>均跌-5.80%、8只全跌，主力-11.55亿，是15方向中跌幅第二深的板块。</b><b>伟测科技-8.13%（额8.2亿、换手5.00%、主力-1.80亿）、甬矽电子-7.66%（主力-0.84亿）、颀中科技-5.94%、长电科技-5.93%（额28.9亿、主力-3.59亿、占比-15.87%）、通富微电-5.22%（主力-2.69亿）、晶方科技-4.94%、华天科技-3.87%（主力-1.82亿）、气派科技-4.74%</b>。<b>长电科技是长鑫存储封测配套的核心标的，主力-3.59亿是本方向最大流出。</b>先进封装概念208只跌-3.90%（涨8跌199，额1143.7亿），<b>盛合晶微-11.77%（额38.8亿、换手13.12%）、华海诚科-8.83%、快克智能-9.16%</b>为概念内最弱。<b>该方向的杀跌与存储/HBM高度共振——三星、SK海力士、闪迪隔夜重挫，市场直接按「存储链整体杀估值」处理，先进封装首当其冲。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>存储 / HBM</h3>
+    <span class="avg down">-5.38%</span>
+    <span class="flbadge">涨0／跌11</span>
+    <span class="flbadge">成交 178亿</span>
+    <span class="flbadge down">主力 -21.82亿</span>
+    <span class="flbadge down">领涨 紫光国微 -3.05%</span>
+    <span class="flbadge down">领跌 香农芯创 -9.35%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>紫光国微</b><span class="num down">-3.05%</span><span class="dim">额6亿</span> 主力-0.49亿</span><span class="chip"><b>佰维存储</b><span class="num down">-3.51%</span><span class="dim">额22亿</span> 主力-1.73亿</span><span class="chip"><b>君正股份</b><span class="num down">-3.96%</span><span class="dim">额14亿</span> 主力-1.49亿</span><span class="chip"><b>德明利</b><span class="num down">-4.38%</span><span class="dim">额14亿</span> 主力-0.99亿</span><span class="chip"><b>澜起科技</b><span class="num down">-4.63%</span><span class="dim">额24亿</span> 主力-0.80亿</span><span class="chip"><b>兆易创新</b><span class="num down">-5.37%</span><span class="dim">额38亿</span> 主力-4.07亿</span></div>
+  <div class="cmt"><b>均跌-5.38%、11只全跌，主力净流出<b class="hld">-21.82亿</b>，是15方向中主力流出第三大的板块。</b><b>江波龙-5.75%（额14.7亿、主力-5.08亿、占比-54.32%）、香农芯创-9.35%（额32.7亿、主力-4.88亿、占比-18.33%）、东芯股份-7.88%（主力-1.76亿）</b>——<b>江波龙主力占比-54%意味着超过一半的成交额是主力在卖，是极端的出货信号。</b><b>兆易创新-5.37%（额38.4亿、主力-4.07亿、占比-12.86%）、聚辰股份-5.57%、朗科科技-5.74%、澜起科技-4.63%（主力-0.80亿）、德明利-4.38%、君正股份-3.96%、佰维存储-3.51%、紫光国微-3.05%</b>。<b>紫光国微-3.05%、佰维存储-3.51%为方向内跌幅最小，是存储设计/模组端的相对强势品种。</b>存储概念223只跌-4.10%（涨13跌209，额1526.3亿）、<b>HBM概念-4.62%（57只仅2只上涨）、AI芯片-4.08%（34只仅2涨）</b>。<b>外因极其明确：隔夜闪迪跌超8%、SK海力士与希捷跌超6%、西部数据跌超5%、美光跌约4%，存储是昨夜美股杀跌的重灾区，A股存储链是对标映射的最前线。基本面（涨价周期）未变，但短期估值锚已被外盘击穿。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>MLCC / 被动元件</h3>
+    <span class="avg down">-3.89%</span>
+    <span class="flbadge">涨0／跌8</span>
+    <span class="flbadge">成交 44亿</span>
+    <span class="flbadge down">主力 -5.33亿</span>
+    <span class="flbadge down">领涨 顺络电子 -2.99%</span>
+    <span class="flbadge down">领跌 国瓷材料 -4.75%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>顺络电子</b><span class="num down">-2.99%</span><span class="dim">额3亿</span> 主力-0.17亿</span><span class="chip"><b>台基股份</b><span class="num down">-3.21%</span><span class="dim">额1亿</span> 主力-0.25亿</span><span class="chip"><b>三环集团</b><span class="num down">-3.63%</span><span class="dim">额12亿</span> 主力-1.10亿</span><span class="chip"><b>火炬电子</b><span class="num down">-3.72%</span><span class="dim">额2亿</span> 主力-0.20亿</span><span class="chip"><b>麦捷科技</b><span class="num down">-3.80%</span><span class="dim">额3亿</span> 主力-0.60亿</span><span class="chip"><b>洁美科技</b><span class="num down">-4.34%</span><span class="dim">额2亿</span> 主力-0.22亿</span></div>
+  <div class="cmt"><b>均跌-3.89%、8只全跌，主力-5.33亿。</b><b>顺络电子-2.99%（跌幅最小、主力-0.17亿）、台基股份-3.21%、三环集团-3.63%（主力-1.10亿）、火炬电子-3.72%、麦捷科技-3.80%、洁美科技-4.34%、风华高科-4.69%、国瓷材料-4.75%（主力-1.83亿）</b>。MLCC概念-3.26%（41只涨3跌38，额124.7亿）。<b>被动元件是AI服务器电源与高频高速连接的耗材，跌幅中等（-3.89%）明显小于光模块（-5.16%）与存储（-5.38%），说明资金对「AI服务器直接受益且涨幅温和」的耗材端抛压相对较轻，属于本轮调整中的相对防守品种。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>AI应用 / Agent</h3>
+    <span class="avg down">-2.34%</span>
+    <span class="flbadge">涨0／跌5</span>
+    <span class="flbadge">成交 34亿</span>
+    <span class="flbadge down">主力 -6.33亿</span>
+    <span class="flbadge down">领涨 昆仑万维 -0.86%</span>
+    <span class="flbadge down">领跌 金山办公 -3.11%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>昆仑万维</b><span class="num down">-0.86%</span><span class="dim">额7亿</span> 主力-0.54亿</span><span class="chip"><b>科大讯飞</b><span class="num down">-2.16%</span><span class="dim">额6亿</span> 主力-0.53亿</span><span class="chip"><b>拓尔思</b><span class="num down">-2.61%</span><span class="dim">额2亿</span> 主力-0.02亿</span><span class="chip"><b>同花顺</b><span class="num down">-2.97%</span><span class="dim">额12亿</span> 主力-3.51亿</span><span class="chip"><b>金山办公</b><span class="num down">-3.11%</span><span class="dim">额8亿</span> 主力-1.73亿</span></div>
+  <div class="cmt"><b>均跌-2.34%、5只全跌，主力-6.33亿，是15方向中跌幅第二小的方向。</b><b>昆仑万维-0.86%（几乎收平）、科大讯飞-2.16%（额5.5亿、主力-0.53亿）、拓尔思-2.61%、同花顺-2.97%（额11.9亿、主力-3.51亿）、金山办公-3.11%（主力-1.73亿）</b>。<b>AI应用是今天唯一「跌幅最小且没有跌停」的AI方向</b>——与算力硬件（-4.93%）形成极端反差。概念层面同样印证：<b>AI漫剧-1.59%（35只涨6跌29）、智谱AI概念-1.83%、AI语料库-1.76%、AI智能体-1.85%（276只涨40跌231）</b>，<b>而AI芯片-4.08%、超节点-5.35%、半导体设备-4.00%</b>。<b>结论：今天市场在杀「AI硬件重资产」，而非杀「AI应用软件」——这与12-08正好相反，是一次完整的风格切换。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>机器人</h3>
+    <span class="avg down">-1.88%</span>
+    <span class="flbadge">涨1／跌4</span>
+    <span class="flbadge">成交 30亿</span>
+    <span class="flbadge up">主力 +0.69亿</span>
+    <span class="flbadge up">领涨 汇川技术 +0.70%</span>
+    <span class="flbadge down">领跌 禾川科技 -3.44%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>汇川技术</b><span class="num up">+0.70%</span><span class="dim">额7亿</span> 主力+0.86亿</span><span class="chip"><b>绿的谐波</b><span class="num flat">+0.00%</span><span class="dim">额11亿</span> 主力-0.15亿</span><span class="chip"><b>埃斯顿</b><span class="num down">-3.30%</span><span class="dim">额6亿</span> 主力-0.01亿</span><span class="chip"><b>拓斯达</b><span class="num down">-3.34%</span><span class="dim">额5亿</span> 主力-0.07亿</span><span class="chip"><b>禾川科技</b><span class="num down">-3.44%</span><span class="dim">额1亿</span> 主力+0.06亿</span></div>
+  <div class="cmt"><b>15方向中跌幅最小：均跌-1.88%、5只涨1跌4，主力净流入<b class="hlr">+0.69亿</b>——<b>是全场唯一主力资金净流入的AI方向。</b></b><b>汇川技术+0.70%（额7.2亿、主力+0.86亿）、绿的谐波0.00%（额11.0亿、主力-0.15亿）</b>是仅有的两只收红/平盘标的；<b>禾川科技-3.44%、拓斯达-3.34%（换手4.45%）、埃斯顿-3.30%</b>为三只下跌股。机器人概念500只跌-1.67%（涨101跌386，额845.1亿）、人形机器人-2.18%（涨58跌437，额1271.1亿）、<b>物理AI-2.37%（64只涨8跌56）</b>。<b>这是今天整个AI链中资金态度最温和的方向——在隔夜美股科技崩盘、日韩股市熔断的背景下，机器人板块主力资金是净流入的，说明有资金把它当作「AI回调中的避风港」或「独立于美股映射的国内题材」。午后若市场企稳，机器人是最可能率先翻红的方向。</b></div>
+</div>
+
+<div class="card">
+  <div class="card-hd">
+    <span class="tag">2</span>
+    <h3>长鑫存储上游（专项）</h3>
+    <span class="avg down">-4.37%</span>
+    <span class="flbadge">涨0／跌10</span>
+    <span class="flbadge">成交 278亿</span>
+    <span class="flbadge down">主力 -28.48亿</span>
+    <span class="flbadge down">领涨 江丰电子 -0.63%</span>
+    <span class="flbadge down">领跌 中微公司 -6.87%</span>
+  </div>
+  <div class="chiprow"><span class="chip"><b>江丰电子</b><span class="num down">-0.63%</span><span class="dim">额20亿</span> 主力-0.89亿</span><span class="chip"><b>拓荆科技</b><span class="num down">-1.09%</span><span class="dim">额33亿</span> 主力+3.00亿</span><span class="chip"><b>长鑫科技</b><span class="num down">-2.04%</span><span class="dim">额74亿</span> 主力-2.95亿</span><span class="chip"><b>深科技</b><span class="num down">-4.52%</span><span class="dim">额7亿</span> 主力-1.94亿</span><span class="chip"><b>彤程新材</b><span class="num down">-4.53%</span><span class="dim">额3亿</span> 主力-0.57亿</span><span class="chip"><b>南大光电</b><span class="num down">-5.14%</span><span class="dim">额10亿</span> 主力-1.47亿</span></div>
+  <div class="cmt">专项10只<b>全部下跌</b>，<b>均跌-4.37%、成交278亿、主力合计-28.48亿</b>，是15方向中<b>主力流出绝对值第二大的方向</b>。<b>江丰电子-0.63%（主力-0.89亿）、拓荆科技-1.09%（主力+3.00亿、占比11.13%）、长鑫科技-2.04%（主力-2.95亿）、深科技-4.52%（主力-1.94亿、占比-62.39%）、彤程新材-4.53%、南大光电-5.14%、长电科技-5.93%、北方华创-6.22%（主力-7.62亿）、雅克科技-6.70%、中微公司-6.87%（主力-10.44亿、占比-27.62%）</b>。<b>结构比12-08发生了根本反转：12-08是「卖本体、买上游」，今天是「本体跌得最少、上游跌得最狠」，上游的相对强度优势完全消失。</b><b>但资金并未真正离开——拓荆科技逆势收红且主力+3.00亿（全AI链净流入第2）、中科飞测+0.03%主力+2.86亿（第1）、江丰电子仅跌0.63%。真正的重灾区是设备端的北方华创（-7.62亿）与中微公司（-10.44亿），以及封测端长电科技（-3.59亿）、前驱体端雅克科技（-2.01亿）。</b>详见下方专项板块。</div>
+</div>
+</section>
+
+
+<section>
+<h2>四、AI相关概念板块全景 <span class="h2note">新浪财经全成分统计 · 35个节点</span></h2>
+<div class="tbl-scroll"><table class="tb">
+<tr><th>概念板块</th><th class="num">均涨</th><th class="num">成分</th><th class="num">涨/跌</th><th class="num">成交额</th><th>领涨</th><th>领跌</th></tr>
+<tr><td class="nm">AI漫剧</td><td class="num"><span class="down">-1.59%</span></td><td class="num dim">35</td><td class="num"><span class="up">6</span>／<span class="down">29</span></td><td class="num dim">90亿</td><td class="dim">横店影视 <span class="up">+10.02%</span></td><td class="dim">华是科技 <span class="down">-7.09%</span></td></tr>
+<tr><td class="nm">机器人概念</td><td class="num"><span class="down">-1.67%</span></td><td class="num dim">500</td><td class="num"><span class="up">101</span>／<span class="down">386</span></td><td class="num dim">845亿</td><td class="dim">南京新百 <span class="up">+10.06%</span></td><td class="dim">四川长虹 <span class="down">-9.94%</span></td></tr>
+<tr><td class="nm">AI语料库</td><td class="num"><span class="down">-1.76%</span></td><td class="num dim">63</td><td class="num"><span class="up">7</span>／<span class="down">53</span></td><td class="num dim">207亿</td><td class="dim">每日互动 <span class="up">+14.75%</span></td><td class="dim">四川长虹 <span class="down">-9.94%</span></td></tr>
+<tr><td class="nm">智谱AI概念</td><td class="num"><span class="down">-1.83%</span></td><td class="num dim">50</td><td class="num"><span class="up">9</span>／<span class="down">41</span></td><td class="num dim">279亿</td><td class="dim">每日互动 <span class="up">+14.75%</span></td><td class="dim">天源迪科 <span class="down">-15.08%</span></td></tr>
+<tr><td class="nm">AI智能体</td><td class="num"><span class="down">-1.85%</span></td><td class="num dim">276</td><td class="num"><span class="up">40</span>／<span class="down">231</span></td><td class="num dim">670亿</td><td class="dim">康力源 <span class="up">+20.00%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">AI应用（智能体）</td><td class="num"><span class="down">-1.85%</span></td><td class="num dim">276</td><td class="num"><span class="up">40</span>／<span class="down">231</span></td><td class="num dim">670亿</td><td class="dim">康力源 <span class="up">+20.00%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">AI应用（AIGC）</td><td class="num"><span class="down">-1.94%</span></td><td class="num dim">121</td><td class="num"><span class="up">15</span>／<span class="down">103</span></td><td class="num dim">306亿</td><td class="dim">桂林旅游 <span class="up">+6.63%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">铜缆高速连接</td><td class="num"><span class="down">-1.98%</span></td><td class="num dim">409</td><td class="num"><span class="up">59</span>／<span class="down">338</span></td><td class="num dim">953亿</td><td class="dim">每日互动 <span class="up">+14.75%</span></td><td class="dim">旋极信息 <span class="down">-16.06%</span></td></tr>
+<tr><td class="nm">数据中心(AIDC)</td><td class="num"><span class="down">-1.99%</span></td><td class="num dim">91</td><td class="num"><span class="up">12</span>／<span class="down">77</span></td><td class="num dim">264亿</td><td class="dim">云鼎科技 <span class="up">+10.00%</span></td><td class="dim">盛视科技 <span class="down">-9.38%</span></td></tr>
+<tr><td class="nm">人形机器人</td><td class="num"><span class="down">-2.18%</span></td><td class="num dim">500</td><td class="num"><span class="up">58</span>／<span class="down">437</span></td><td class="num dim">1271亿</td><td class="dim">传智教育 <span class="up">+10.01%</span></td><td class="dim">华丰科技 <span class="down">-10.05%</span></td></tr>
+<tr><td class="nm">物理AI</td><td class="num"><span class="down">-2.37%</span></td><td class="num dim">64</td><td class="num"><span class="up">8</span>／<span class="down">56</span></td><td class="num dim">228亿</td><td class="dim">理奇智能 <span class="up">+4.96%</span></td><td class="dim">数字政通 <span class="down">-8.14%</span></td></tr>
+<tr><td class="nm">液冷服务器</td><td class="num"><span class="down">-2.43%</span></td><td class="num dim">284</td><td class="num"><span class="up">34</span>／<span class="down">248</span></td><td class="num dim">959亿</td><td class="dim">华新精科 <span class="up">+10.01%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">液冷概念</td><td class="num"><span class="down">-2.43%</span></td><td class="num dim">284</td><td class="num"><span class="up">34</span>／<span class="down">248</span></td><td class="num dim">959亿</td><td class="dim">华新精科 <span class="up">+10.01%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">算力概念</td><td class="num"><span class="down">-2.56%</span></td><td class="num dim">467</td><td class="num"><span class="up">57</span>／<span class="down">400</span></td><td class="num dim">1784亿</td><td class="dim">杭钢股份 <span class="up">+10.04%</span></td><td class="dim">旋极信息 <span class="down">-16.06%</span></td></tr>
+<tr><td class="nm">端侧AI</td><td class="num"><span class="down">-2.77%</span></td><td class="num dim">82</td><td class="num"><span class="up">6</span>／<span class="down">76</span></td><td class="num dim">256亿</td><td class="dim">威胜信息 <span class="up">+4.59%</span></td><td class="dim">景嘉微 <span class="down">-8.17%</span></td></tr>
+<tr><td class="nm">半导体材料</td><td class="num"><span class="down">-3.25%</span></td><td class="num dim">173</td><td class="num"><span class="up">7</span>／<span class="down">164</span></td><td class="num dim">421亿</td><td class="dim">劲嘉股份 <span class="up">+10.06%</span></td><td class="dim">超纯应材 <span class="down">-10.02%</span></td></tr>
+<tr><td class="nm">MLCC概念</td><td class="num"><span class="down">-3.26%</span></td><td class="num dim">41</td><td class="num"><span class="up">3</span>／<span class="down">38</span></td><td class="num dim">125亿</td><td class="dim">金明精机 <span class="up">+1.14%</span></td><td class="dim">深圳华强 <span class="down">-9.12%</span></td></tr>
+<tr><td class="nm">玻璃基板</td><td class="num"><span class="down">-3.27%</span></td><td class="num dim">46</td><td class="num"><span class="up">3</span>／<span class="down">42</span></td><td class="num dim">133亿</td><td class="dim">艾森股份 <span class="up">+5.24%</span></td><td class="dim">戈碧迦 <span class="down">-7.23%</span></td></tr>
+<tr><td class="nm">AI训练</td><td class="num"><span class="down">-3.38%</span></td><td class="num dim">25</td><td class="num"><span class="up">1</span>／<span class="down">24</span></td><td class="num dim">187亿</td><td class="dim">双元科技 <span class="up">+0.24%</span></td><td class="dim">拓维信息 <span class="down">-10.00%</span></td></tr>
+<tr><td class="nm">半导体检测</td><td class="num"><span class="down">-3.42%</span></td><td class="num dim">31</td><td class="num"><span class="up">2</span>／<span class="down">28</span></td><td class="num dim">83亿</td><td class="dim">三德科技 <span class="up">+0.55%</span></td><td class="dim">矽电股份 <span class="down">-8.76%</span></td></tr>
+<tr><td class="nm">光刻胶</td><td class="num"><span class="down">-3.49%</span></td><td class="num dim">92</td><td class="num"><span class="up">4</span>／<span class="down">88</span></td><td class="num dim">220亿</td><td class="dim">艾森股份 <span class="up">+5.24%</span></td><td class="dim">联合化学 <span class="down">-8.32%</span></td></tr>
+<tr><td class="nm">华为昇腾</td><td class="num"><span class="down">-3.61%</span></td><td class="num dim">126</td><td class="num"><span class="up">8</span>／<span class="down">114</span></td><td class="num dim">696亿</td><td class="dim">浙大网新 <span class="up">+10.01%</span></td><td class="dim">天源迪科 <span class="down">-15.08%</span></td></tr>
+<tr><td class="nm">半导体</td><td class="num"><span class="down">-3.66%</span></td><td class="num dim">452</td><td class="num"><span class="up">30</span>／<span class="down">416</span></td><td class="num dim">2322亿</td><td class="dim">航锦科技 <span class="up">+10.02%</span></td><td class="dim">超纯应材 <span class="down">-10.02%</span></td></tr>
+<tr><td class="nm">AI应用</td><td class="num"><span class="down">-3.76%</span></td><td class="num dim">102</td><td class="num"><span class="up">9</span>／<span class="down">93</span></td><td class="num dim">706亿</td><td class="dim">南网数字 <span class="up">+4.87%</span></td><td class="dim">慧博云通 <span class="down">-13.20%</span></td></tr>
+<tr><td class="nm">先进封装</td><td class="num"><span class="down">-3.90%</span></td><td class="num dim">208</td><td class="num"><span class="up">8</span>／<span class="down">199</span></td><td class="num dim">1144亿</td><td class="dim">艾森股份 <span class="up">+5.24%</span></td><td class="dim">盛合晶微 <span class="down">-11.77%</span></td></tr>
+<tr><td class="nm">算力芯片</td><td class="num"><span class="down">-3.92%</span></td><td class="num dim">65</td><td class="num"><span class="up">5</span>／<span class="down">60</span></td><td class="num dim">550亿</td><td class="dim">华东重机 <span class="up">+5.13%</span></td><td class="dim">旋极信息 <span class="down">-16.06%</span></td></tr>
+<tr><td class="nm">光通信</td><td class="num"><span class="down">-3.95%</span></td><td class="num dim">228</td><td class="num"><span class="up">8</span>／<span class="down">220</span></td><td class="num dim">1247亿</td><td class="dim">威胜信息 <span class="up">+4.59%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">半导体设备</td><td class="num"><span class="down">-4.00%</span></td><td class="num dim">119</td><td class="num"><span class="up">7</span>／<span class="down">110</span></td><td class="num dim">617亿</td><td class="dim">银宝山新 <span class="up">+4.52%</span></td><td class="dim">超纯应材 <span class="down">-10.02%</span></td></tr>
+<tr><td class="nm">光芯片</td><td class="num"><span class="down">-4.02%</span></td><td class="num dim">29</td><td class="num"><span class="up">1</span>／<span class="down">28</span></td><td class="num dim">465亿</td><td class="dim">乾照光电 <span class="up">+0.68%</span></td><td class="dim">长光华芯 <span class="down">-8.40%</span></td></tr>
+<tr><td class="nm">CPO概念</td><td class="num"><span class="down">-4.05%</span></td><td class="num dim">210</td><td class="num"><span class="up">7</span>／<span class="down">203</span></td><td class="num dim">1494亿</td><td class="dim">航锦科技 <span class="up">+10.02%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+<tr><td class="nm">AI芯片</td><td class="num"><span class="down">-4.08%</span></td><td class="num dim">34</td><td class="num"><span class="up">2</span>／<span class="down">32</span></td><td class="num dim">304亿</td><td class="dim">奥比中光 <span class="up">+2.75%</span></td><td class="dim">旋极信息 <span class="down">-16.06%</span></td></tr>
+<tr><td class="nm">存储概念</td><td class="num"><span class="down">-4.10%</span></td><td class="num dim">223</td><td class="num"><span class="up">13</span>／<span class="down">209</span></td><td class="num dim">1526亿</td><td class="dim">航锦科技 <span class="up">+10.02%</span></td><td class="dim">盛合晶微 <span class="down">-11.77%</span></td></tr>
+<tr><td class="nm">光刻机</td><td class="num"><span class="down">-4.40%</span></td><td class="num dim">69</td><td class="num"><span class="up">3</span>／<span class="down">65</span></td><td class="num dim">249亿</td><td class="dim">艾森股份 <span class="up">+5.24%</span></td><td class="dim">超纯应材 <span class="down">-10.02%</span></td></tr>
+<tr><td class="nm">HBM概念</td><td class="num"><span class="down">-4.62%</span></td><td class="num dim">57</td><td class="num"><span class="up">2</span>／<span class="down">55</span></td><td class="num dim">482亿</td><td class="dim">艾森股份 <span class="up">+5.24%</span></td><td class="dim">香农芯创 <span class="down">-9.35%</span></td></tr>
+<tr><td class="nm">超节点</td><td class="num"><span class="down">-5.35%</span></td><td class="num dim">33</td><td class="num"><span class="up">0</span>／<span class="down">33</span></td><td class="num dim">383亿</td><td class="dim">拓邦股份 <span class="up">-0.74%</span></td><td class="dim">锐捷网络 <span class="down">-10.29%</span></td></tr>
+</table></div>
+<div class="hl-box" style="margin-top:14px">
+<h4>概念板块给出的三个信号</h4>
+<ul>
+<li><b>硬件与软件的断层极其清晰：</b>软件/内容侧<b class="hlr">AI漫剧-1.59%、AI语料库-1.76%、AI智能体-1.85%、智谱AI概念-1.83%、物理AI-2.37%</b>；硬件/重资产侧<b class="hld">CPO概念-4.05%、光通信-3.95%、存储概念-4.10%、HBM概念-4.62%、AI芯片-4.08%、超节点-5.35%</b>。<b>同一波杀跌里，AI应用跌幅只有AI硬件的一半——这是今天最重要的板块信号。</b></li>
+<li><b>「全军覆没」的板块有三个，是下午最需要回避与观察的方向：</b><b>超节点（33只0涨33跌，-5.35%）、CPO概念（210只涨7跌203）、AI芯片（34只涨2跌32）</b>。<b>超节点是唯一「无一只上涨」且跌幅最大的节点，代表国产算力整机与互联方案是今天情绪杀跌的核心承受面。</b></li>
+<li><b>涨幅相对坚挺的节点全部是「有国内产业叙事、不依赖美股映射」的：</b>AI漫剧、机器人概念（500只涨101跌386）、人形机器人（涨58跌437）、铜缆高速连接（409只涨59跌338，额952.6亿）。<b>尤其铜缆高速连接-1.98%显著好于CPO-4.05%——同为算力互联，但市场更认「国内服务器集群内部互联」而非「出口光模块」。</b></li>
+</ul>
+</div>
+</section>
+
+
+<section>
+<h2>五、🏭 长鑫存储上游产业链（专项）</h2>
+<div class="cx">
+<h3>长鑫存储上游产业链 · 深度拆解</h3>
+<div class="sub2">专项10只标的：<b class="hld">均跌-4.37%、10只全部下跌</b>，成交278亿，主力合计<b class="hld">-28.48亿</b> ｜ 下方扩展12只（含中芯国际）以覆盖完整链条</div>
+</div>
+
+<div class="tbl-scroll"><table class="tb">
+<tr><th>标的</th><th>代码</th><th>产业链定位</th><th class="num">涨跌幅</th><th class="num">现价</th><th class="num">成交额</th><th class="num">换手率</th><th class="num">主力净额</th><th class="num">主力占比</th></tr>
+
+</table></div>
+
+<div class="cols" style="margin-top:16px">
+<div class="box"><h4>结构反转：本体最抗跌，上游最受伤 <em>主力资金视角</em></h4>
+<div class="kv"><span>长鑫科技（本体）</span><b class="down">-2.04% ｜ 主力 <span class="down">-2.95亿</span></b></div>
+<div class="kv"><span>长鑫 超大单</span><b class="down">-2.65亿</b></div>
+<div class="kv"><span>中微公司（刻蚀）</span><b class="down">-6.87% ｜ 主力 <span class="down">-10.44亿</span></b></div>
+<div class="kv"><span>北方华创（刻蚀/薄膜）</span><b class="down">-6.22% ｜ 主力 <span class="down">-7.62亿</span></b></div>
+<div class="kv"><span>雅克科技（DRAM前驱体）</span><b class="down">-6.70% ｜ 主力 <span class="down">-2.01亿</span></b></div>
+<div class="kv"><span>长电科技（封测）</span><b class="down">-5.93% ｜ 主力 <span class="down">-3.59亿</span></b></div>
+<div class="kv"><span>深科技（封测配套）</span><b class="down">-4.52% ｜ 主力 <span class="down">-1.94亿</span></b></div>
+<div class="kv"><span>拓荆科技（薄膜沉积）</span><b class="down">-1.09% ｜ 主力 <span class="hlr">+3.00亿</span></b></div>
+<div class="kv"><span>中科飞测（检测）</span><b class="hlr">+0.03% ｜ 主力 +2.86亿</b></div>
+<div class="kv"><span>江丰电子（高纯靶材）</span><b class="down">-0.63% ｜ 主力 -0.89亿</b></div>
+<div class="kv"><span>结论</span><b class="hld">上游内部重排 · 高位设备被弃</b></div>
+</div>
+<div class="box"><h4>催化与产业背景 <em>可核验信息</em></h4>
+<div class="kv"><span>隔夜导火索</span><b>闪迪<b class="down">-8%</b>、SK海力士/希捷<b class="down">-6%</b>、美光<b class="down">-4%</b></b></div>
+<div class="kv"><span>韩国市场</span><b>KOSPI<b class="down">开盘熔断</b>，三星-4.33%</b></div>
+<div class="kv"><span>长鑫扩产</span><b>2026Q2开启招投标，全年扩产5-6万片</b></div>
+<div class="kv"><span>设备采购需求</span><b>约<b>50-60亿美元</b></b></div>
+<div class="kv"><span>IPO募资</span><b>349亿元项目（另有295亿扩产口径）</b></div>
+<div class="kv"><span>国产份额</span><b>2026Q2营收同比<b class="up">+716%</b>，全球7%份额第四</b></div>
+<div class="kv"><span>存储涨价</span><b>SK海力士Q4 DRAM/NAND合约价最高<b class="up">+30%</b></b></div>
+<div class="kv"><span>NAND现货</span><b>集邦12/04：DDR4现货持续走高、品类分化</b></div>
+<div class="kv"><span>地缘变量</span><b>长鑫已被列入美国防部「中国军事企业清单」</b></div>
+<div class="kv"><span>337调查</span><b>美ITC对DRAM设备及下游启动调查</b></div>
+</div>
+</div>
+
+<div class="good"><b>专项核心判断（本日最重要的结构性结论）：</b>
+<b>与12-08完全反向。12-08是「卖本体、买上游」（长鑫仅+1.26%而上游全线上涨、主力全流入）；今天<b class="hld">长鑫本体-2.04%跌幅最小，而上游全线跌得更狠</b>——中微-6.87%、北方华创-6.22%、雅克-6.70%、长电-5.93%。专项主力合计<b class="hld">-28.48亿</b>。
+<b>但「上游集体被抛弃」的结论是错的，正确的结论是「上游内部发生了剧烈的强弱重排」：</b>
+① <b>真正的重灾区只有两只——北方华创（主力-7.62亿、占比-18.69%）与中微公司（主力-10.44亿、占比-27.62%），合计失血18亿</b>，这两只是前期涨幅巨大、市值超2400亿的高位设备龙头，属于拥挤交易的集中平仓；
+② <b>而拓荆科技-1.09%却主力+3.00亿（占比+11.13%）、中科飞测+0.03%主力+2.86亿、江丰电子仅-0.63%、沪硅产业-1.44%主力-0.07亿</b>——<b>资金是从「涨透的设备龙头」精准切换到「尚未兑现业绩的薄膜沉积/检测/靶材/硅片」</b>，这与12-08「卖本体买上游」在精神上是同一种行为，只是标的层级下沉了一层。
+③ <b>长鑫本体2.78万亿只跌2.04%、成交73.7亿排全市场第5</b>，说明<b>存储原厂的定价权没有被推翻，只是海外映射打断了短期节奏</b>。
+<b>产业逻辑的支撑仍然成立：</b>长鑫2026Q2正式开启招投标、全年计划扩产5-6万片、设备采购需求<b>50-60亿美元</b>；2026Q2营收同比<b class="hlr">+716%</b>、全球份额7%稳居第四；SK海力士Q4 DRAM/NAND合约价最高上调30%。<b>扩产带来的设备材料订单是「订单先行、业绩滞后」的长坡，与存储原厂「业绩已反映在2.78万亿市值里」是完全不同的两种资产。</b>
+<b>跟踪要点：</b>① <b>中微公司、北方华创的下午走势是本板块的情绪风向标</b>——这两只企稳，上游就企稳；继续放量下跌，则长鑫专项会在午后进一步走弱；② <b>拓荆科技、中科飞测能否维持红盘或收窄跌幅</b>，是验证「换股」逻辑是否成立的关键；③ <b>深科技主力占比-62.39%、彤程新材-67.78%、江波龙-54.32%</b>这三个高占比流出是最需要警惕的短线信号，说明这些标的的主力在主动、坚决地卖出。</div>
+
+<div class="warn"><b>专项风险：</b>① <b>长鑫科技作为2.78万亿权重股虽今日仅跌2.04%，但主力已连续两日净流出（12-08为-1.51亿，今日-2.95亿且超大单-2.65亿）</b>，若下午继续放量走弱，<b>会从权重端压制科创50</b>；② <b>存储链今天呈现「DRAM/HBM与NAND分化」的风险</b>——集邦12/04报告指出DDR4现货持续走高但品类分化显著，<b>不能把「存储涨价」当作所有品种同向的逻辑</b>；③ <b>地缘与贸易变量叠加</b>——长鑫已被列入美国国防部「中国军事企业清单」，同时美国ITC对DRAM设备及下游启动337调查，<b>这会直接冲击国产存储链的估值与海外订单预期</b>；④ <b>设备与材料公司的业绩兑现存在时滞</b>，扩产订单先于收入确认，<b>股价可能领先业绩大幅波动</b>；⑤ <b>今天设备方向的主力流出高度集中于两只千亿龙头</b>，一旦这两只的抛压延续，<b>即便材料/薄膜沉积方向承接得住，整个长鑫专项的均值也会继续下移</b>。</div>
+</section>
+
+
+<section>
+<h2>六、资金流向与异常波动 <span class="h2note">主力净额 · 涨跌榜 · 涨停梯队</span></h2>
+<div class="cols">
+<div class="box"><h4>AI链主力净流入 TOP12 <em>新浪四档口径</em></h4>
+<table class="tb" style="margin-top:0"><tr><th>标的</th><th>代码</th><th class="num">主力净额</th><th class="num">超大单</th><th class="num">主力占比</th></tr>
+<tr><td class="nm">拓荆科技</td><td class="dim">sh688072</td><td class="num"><span class="up">+3.00亿</span></td><td class="num dim">+2.76亿</td><td class="num dim">11.13</td></tr><tr><td class="nm">中科飞测</td><td class="dim">sh688361</td><td class="num"><span class="up">+2.86亿</span></td><td class="num dim">+1.94亿</td><td class="num dim">12.52</td></tr><tr><td class="nm">源杰科技</td><td class="dim">sh688498</td><td class="num"><span class="up">+1.98亿</span></td><td class="num dim">+1.39亿</td><td class="num dim">7.19</td></tr><tr><td class="nm">长川科技</td><td class="dim">sz300604</td><td class="num"><span class="up">+0.87亿</span></td><td class="num dim">+1.09亿</td><td class="num dim">3.18</td></tr><tr><td class="nm">汇川技术</td><td class="dim">sz300124</td><td class="num"><span class="up">+0.86亿</span></td><td class="num dim">+0.79亿</td><td class="num dim">36.16</td></tr><tr><td class="nm">烽火通信</td><td class="dim">sh600498</td><td class="num"><span class="up">+0.72亿</span></td><td class="num dim">+0.49亿</td><td class="num dim">8.58</td></tr><tr><td class="nm">特发信息</td><td class="dim">sz000070</td><td class="num"><span class="up">+0.49亿</span></td><td class="num dim">+0.35亿</td><td class="num dim">54.99</td></tr><tr><td class="nm">景旺电子</td><td class="dim">sh603228</td><td class="num"><span class="up">+0.46亿</span></td><td class="num dim">+0.37亿</td><td class="num dim">7.93</td></tr><tr><td class="nm">长飞光纤</td><td class="dim">sh601869</td><td class="num"><span class="up">+0.23亿</span></td><td class="num dim">+0.37亿</td><td class="num dim">3.62</td></tr><tr><td class="nm">仕佳光子</td><td class="dim">sh688313</td><td class="num"><span class="up">+0.18亿</span></td><td class="num dim">+0.01亿</td><td class="num dim">2.73</td></tr><tr><td class="nm">迈瑞医疗</td><td class="dim">sz300760</td><td class="num"><span class="up">+0.12亿</span></td><td class="num dim">-0.04亿</td><td class="num dim">3.71</td></tr><tr><td class="nm">腾景科技</td><td class="dim">sh688195</td><td class="num"><span class="up">+0.09亿</span></td><td class="num dim">+0.63亿</td><td class="num dim">3.24</td></tr>
+</table></div>
+<div class="box"><h4>AI链主力净流出 TOP10 <em>今日最大风险源</em></h4>
+<table class="tb" style="margin-top:0"><tr><th>标的</th><th>代码</th><th class="num">主力净额</th><th class="num">超大单</th><th class="num">主力占比</th></tr>
+<tr><td class="nm">寒武纪</td><td class="dim">sh688256</td><td class="num"><span class="down">-11.47亿</span></td><td class="num dim">-10.51亿</td><td class="num dim">-21.3</td></tr><tr><td class="nm">中微公司</td><td class="dim">sh688012</td><td class="num"><span class="down">-10.44亿</span></td><td class="num dim">-10.24亿</td><td class="num dim">-27.62</td></tr><tr><td class="nm">拓维信息</td><td class="dim">sz002261</td><td class="num"><span class="down">-8.82亿</span></td><td class="num dim">-7.89亿</td><td class="num dim">-18.02</td></tr><tr><td class="nm">北方华创</td><td class="dim">sz002371</td><td class="num"><span class="down">-7.62亿</span></td><td class="num dim">-7.31亿</td><td class="num dim">-18.69</td></tr><tr><td class="nm">中际旭创</td><td class="dim">sz300308</td><td class="num"><span class="down">-6.64亿</span></td><td class="num dim">-6.37亿</td><td class="num dim">-6.42</td></tr><tr><td class="nm">胜宏科技</td><td class="dim">sz300476</td><td class="num"><span class="down">-6.29亿</span></td><td class="num dim">-6.20亿</td><td class="num dim">-33.73</td></tr><tr><td class="nm">华丰科技</td><td class="dim">sh688629</td><td class="num"><span class="down">-5.47亿</span></td><td class="num dim">-4.51亿</td><td class="num dim">-21.89</td></tr><tr><td class="nm">江波龙</td><td class="dim">sz301308</td><td class="num"><span class="down">-5.08亿</span></td><td class="num dim">-4.80亿</td><td class="num dim">-54.32</td></tr><tr><td class="nm">神州数码</td><td class="dim">sz000034</td><td class="num"><span class="down">-4.98亿</span></td><td class="num dim">-4.97亿</td><td class="num dim">-29.02</td></tr><tr><td class="nm">香农芯创</td><td class="dim">sz300475</td><td class="num"><span class="down">-4.88亿</span></td><td class="num dim">-4.93亿</td><td class="num dim">-18.33</td></tr>
+</table></div>
+</div>
+
+<div class="cols" style="margin-top:16px">
+<div class="box"><h4>全市场涨幅 TOP12 <em>剔除新股</em></h4>
+<table class="tb" style="margin-top:0"><tr><th>名称</th><th>代码</th><th class="num">涨跌幅</th><th class="num">成交额</th><th class="num">换手</th></tr>
+<tr><td class="nm">康力源</td><td class="dim">sz301287</td><td class="num"><span class="up">+20.01%</span></td><td class="num dim">1.9亿</td><td class="num dim">26.46%</td></tr><tr><td class="nm">天山生物</td><td class="dim">sz300313</td><td class="num"><span class="up">+20.00%</span></td><td class="num dim">2.7亿</td><td class="num dim">12.80%</td></tr><tr><td class="nm">浙江恒威</td><td class="dim">sz301222</td><td class="num"><span class="up">+15.88%</span></td><td class="num dim">1.5亿</td><td class="num dim">6.05%</td></tr><tr><td class="nm">开润股份</td><td class="dim">sz300577</td><td class="num"><span class="up">+14.75%</span></td><td class="num dim">3.6亿</td><td class="num dim">10.81%</td></tr><tr><td class="nm">每日互动</td><td class="dim">sz300766</td><td class="num"><span class="up">+14.75%</span></td><td class="num dim">13.7亿</td><td class="num dim">17.21%</td></tr><tr><td class="nm">华宝股份</td><td class="dim">sz300741</td><td class="num"><span class="up">+11.42%</span></td><td class="num dim">8.1亿</td><td class="num dim">5.40%</td></tr><tr><td class="nm">悦心健康</td><td class="dim">sz002162</td><td class="num"><span class="up">+10.12%</span></td><td class="num dim">0.9亿</td><td class="num dim">2.71%</td></tr><tr><td class="nm">南宁百货</td><td class="dim">sh600712</td><td class="num"><span class="up">+10.11%</span></td><td class="num dim">3.4亿</td><td class="num dim">12.89%</td></tr><tr><td class="nm">南京新百</td><td class="dim">sh600682</td><td class="num"><span class="up">+10.06%</span></td><td class="num dim">1.4亿</td><td class="num dim">2.29%</td></tr><tr><td class="nm">劲嘉股份</td><td class="dim">sz002191</td><td class="num"><span class="up">+10.06%</span></td><td class="num dim">2.3亿</td><td class="num dim">4.93%</td></tr><tr><td class="nm">百洋股份</td><td class="dim">sz002696</td><td class="num"><span class="up">+10.06%</span></td><td class="num dim">4.0亿</td><td class="num dim">15.86%</td></tr><tr><td class="nm">信雅达</td><td class="dim">sh600571</td><td class="num"><span class="up">+10.05%</span></td><td class="num dim">4.0亿</td><td class="num dim">7.49%</td></tr>
+</table></div>
+<div class="box"><h4>全市场跌幅 TOP12 <em>科技高位股崩塌</em></h4>
+<table class="tb" style="margin-top:0"><tr><th>名称</th><th>代码</th><th class="num">涨跌幅</th><th class="num">成交额</th><th class="num">换手</th></tr>
+<tr><td class="nm">旋极信息</td><td class="dim">sz300324</td><td class="num"><span class="down">-16.06%</span></td><td class="num dim">20.3亿</td><td class="num dim">21.01%</td></tr><tr><td class="nm">天源迪科</td><td class="dim">sz300047</td><td class="num"><span class="down">-15.08%</span></td><td class="num dim">11.7亿</td><td class="num dim">17.88%</td></tr><tr><td class="nm">慧博云通</td><td class="dim">sz301316</td><td class="num"><span class="down">-13.20%</span></td><td class="num dim">37.2亿</td><td class="num dim">15.66%</td></tr><tr><td class="nm">*ST航图</td><td class="dim">sh688066</td><td class="num"><span class="down">-12.98%</span></td><td class="num dim">0.5亿</td><td class="num dim">8.30%</td></tr><tr><td class="nm">盛合晶微</td><td class="dim">sh688820</td><td class="num"><span class="down">-11.77%</span></td><td class="num dim">38.8亿</td><td class="num dim">13.12%</td></tr><tr><td class="nm">杰华特</td><td class="dim">sh688141</td><td class="num"><span class="down">-11.34%</span></td><td class="num dim">12.4亿</td><td class="num dim">4.21%</td></tr><tr><td class="nm">锐捷网络</td><td class="dim">sz301165</td><td class="num"><span class="down">-10.29%</span></td><td class="num dim">9.1亿</td><td class="num dim">1.04%</td></tr><tr><td class="nm">*ST瑞茂</td><td class="dim">sh600180</td><td class="num"><span class="down">-10.14%</span></td><td class="num dim">0.0亿</td><td class="num dim">0.06%</td></tr><tr><td class="nm">*ST发展</td><td class="dim">sz000838</td><td class="num"><span class="down">-10.10%</span></td><td class="num dim">0.0亿</td><td class="num dim">0.42%</td></tr><tr><td class="nm">ST国晟</td><td class="dim">sh603778</td><td class="num"><span class="down">-10.05%</span></td><td class="num dim">0.1亿</td><td class="num dim">0.61%</td></tr><tr><td class="nm">华丰科技</td><td class="dim">sh688629</td><td class="num"><span class="down">-10.05%</span></td><td class="num dim">31.7亿</td><td class="num dim">5.16%</td></tr><tr><td class="nm">超纯应材</td><td class="dim">sz301717</td><td class="num"><span class="down">-10.02%</span></td><td class="num dim">5.3亿</td><td class="num dim">11.51%</td></tr>
+</table></div>
+</div>
+
+<div class="box" style="margin-top:16px"><h4>全市场成交额 TOP14 <em>资金主战场</em></h4>
+<div class="tbl-scroll"><table class="tb" style="margin-top:0"><tr><th>名称</th><th>代码</th><th class="num">涨跌幅</th><th class="num">成交额</th><th class="num">换手</th></tr>
+<tr><td class="nm">中际旭创</td><td class="dim">sz300308</td><td class="num"><span class="down">-2.23%</span></td><td class="num dim">102.5亿</td><td class="num dim">2.36%</td></tr><tr><td class="nm">华胜天成</td><td class="dim">sh600410</td><td class="num"><span class="down">-9.99%</span></td><td class="num dim">93.5亿</td><td class="num dim">32.18%</td></tr><tr><td class="nm">常山北明</td><td class="dim">sz000158</td><td class="num"><span class="down">-4.80%</span></td><td class="num dim">91.4亿</td><td class="num dim">22.64%</td></tr><tr><td class="nm">新易盛</td><td class="dim">sz300502</td><td class="num"><span class="down">-3.65%</span></td><td class="num dim">91.0亿</td><td class="num dim">4.20%</td></tr><tr><td class="nm">长鑫科技</td><td class="dim">sh688825</td><td class="num"><span class="down">-2.04%</span></td><td class="num dim">73.7亿</td><td class="num dim">4.03%</td></tr><tr><td class="nm">宁德时代</td><td class="dim">sz300750</td><td class="num"><span class="up">+1.45%</span></td><td class="num dim">59.8亿</td><td class="num dim">0.69%</td></tr><tr><td class="nm">寒武纪</td><td class="dim">sh688256</td><td class="num"><span class="down">-4.09%</span></td><td class="num dim">58.6亿</td><td class="num dim">0.95%</td></tr><tr><td class="nm">拓维信息</td><td class="dim">sz002261</td><td class="num"><span class="down">-10.00%</span></td><td class="num dim">52.3亿</td><td class="num dim">15.16%</td></tr><tr><td class="nm">北方华创</td><td class="dim">sz002371</td><td class="num"><span class="down">-6.22%</span></td><td class="num dim">46.7亿</td><td class="num dim">1.23%</td></tr><tr><td class="nm">中微公司</td><td class="dim">sh688012</td><td class="num"><span class="down">-6.87%</span></td><td class="num dim">44.0亿</td><td class="num dim">1.79%</td></tr><tr><td class="nm">中芯国际</td><td class="dim">sh688981</td><td class="num"><span class="down">-4.97%</span></td><td class="num dim">42.0亿</td><td class="num dim">1.73%</td></tr><tr><td class="nm">天孚通信</td><td class="dim">sz300394</td><td class="num"><span class="down">-5.69%</span></td><td class="num dim">41.1亿</td><td class="num dim">2.93%</td></tr>
+</table></div></div>
+
+<div class="hl-box" style="margin-top:16px">
+<h4>🔍 异常波动标注</h4>
+<ul>
+<li><b>【跌停 · 国产算力总龙头】</b><b>拓维信息-10.00%</b>（额52.3亿、换手15.16%、主力<b class="hld">-8.82亿、占比-18.02%</b>）——<b>华为昇腾/国产算力概念的情绪总锚，在隔夜美股科技崩盘下直接跌停</b>，是今天AI链情绪崩塌的源头。同期<b>华胜天成-9.99%（额93.5亿、换手32.18%，全市场成交第2）</b>、<b>四川长虹-9.94%（额41.0亿、换手11.05%）</b>、<b>锐捷网络-10.29%（额9.1亿、换手仅1.04%）</b>、<b>华丰科技-10.05%（额31.7亿）</b>——<b>这条「华为算力/信创」线是今天跌停最集中的方向</b>。</li>
+<li><b>【20cm级重挫 · 存储与先进封装】</b><b>盛合晶微-11.77%</b>（额38.8亿、换手13.12%）、<b>慧博云通-13.20%</b>（额37.2亿、换手15.66%）、<b>天源迪科-15.08%</b>、<b>旋极信息-16.06%</b>（额20.3亿、换手21.01%）、<b>杰华特-11.34%</b>、<b>东芯股份-7.88%</b>、<b>香农芯创-9.35%</b>（额32.7亿、换手7.02%）、<b>华海诚科-8.83%</b>、<b>快克智能-9.16%</b>。<b>这批标的的共同点是：存储涨价与先进封装的受益者，且过去1-2个月涨幅巨大——是「杀估值」而非「杀逻辑」。</b></li>
+<li><b>【主力占比极端流出 · 需重点回避】</b><b>江波龙-5.75%但主力-5.08亿、占比-54.32%</b>——<b>超过一半的成交额是主力在卖，全市场极端值</b>；<b>深科技-4.52%、主力占比-62.39%</b>（长鑫封测配套）；<b>彤程新材-4.53%、主力占比-67.78%</b>；<b>雅克科技-6.70%、占比-31.98%</b>；<b>南大光电-5.14%、占比-30.25%</b>；<b>胜宏科技-6.13%、占比-33.73%</b>；<b>中微公司-6.87%、占比-27.62%</b>。<b>主力占比远高于跌幅，说明这些个股的抛压性质是「主动出货」，午后继续走弱的概率高于随机波动。</b></li>
+<li><b>【量价背离 · 成交冠军却主力流出】</b><b>中际旭创-2.23%，成交102.5亿（全场第一）、换手2.36%</b>，但<b>主力-6.64亿、占比-6.42%</b>——<b>102亿的成交里主力只承接了6.6亿</b>。同样地<b>新易盛-3.65%、额91.0亿而主力仅-0.15亿</b>。这两只光模块双雄<b>跌幅远小于板块，但资金已经在撤</b>，午后若成交继续放大而价格不回升，是典型的<b>「放量滞跌派发」</b>信号。</li>
+<li><b>【逆势红盘 · 下午的观察锚】</b><b>中科飞测+0.03%</b>（额29.7亿、主力<b class="hlr">+2.86亿</b>）、<b>拓荆科技-1.09%</b>（主力<b class="hlr">+3.00亿</b>，全AI链净流入第2）、<b>源杰科技-5.37%但主力+1.98亿</b>、<b>长川科技-3.40%主力+0.87亿</b>、<b>汇川技术+0.70%主力+0.86亿</b>、<b>烽火通信-0.96%主力+0.72亿</b>、<b>特发信息+1.48%主力+0.49亿</b>。<b>这8只是全场仅有的主力净流入标的，是判断「资金是否在离场」的最直接证据——答案是没有离场，只是在换股。</b></li>
+<li><b>【涨停结构 · 科技股彻底缺席】</b>东财涨停池<b>38只封板</b>，但<b>连板梯队为：5板1只（西安饮食，酒店餐饮）、3板3只（东信和平/华新精科/峨眉山A）、2板7只、1板27只</b>；<b>行业分布：电力4只、IT服务Ⅱ3只、环境治理2只、农产品加工2只、一般零售2只、包装印刷2只</b>。<b>38只涨停里没有一只AI硬件股，最高端的连板股是餐饮与旅游——这是典型的「科技杀估值、题材做防御」结构，情绪高度完全在AI链之外。</b>炸板14只（银宝山新+4.52%、华东重机+5.13%、国芳集团+8.04%、开开实业+5.79%等）说明<b>低位题材的承接力也一般</b>。</li>
+<li><b>【防御板块接棒 · 资金去向】</b>行业层面<b>领涨的是医疗器械+1.76%、家电+1.74%、农林牧渔+1.09%、公路桥梁+0.98%、造纸+0.92%、酒店旅游+0.81%、电力+0.54%</b>；<b>领跌的是电子器件-3.89%、有色金属-3.21%、次新股-3.11%、电子信息-2.92%、仪器仪表-2.23%、化工-1.91%</b>。<b>这是教科书级的「高低切换」：钱从AI科技搬到了公用事业与消费，避开了周期与高弹性端。</b></li>
+</ul>
+</div>
+</section>
+
+
+<section>
+<h2>七、🔮 下午走势预判 <span class="h2note">概率评估 · 关键点位 · 操作方向</span></h2>
+<div class="watch">
+<h3>1. 大盘方向预判</h3>
+<p style="font-size:13.5px;color:#b9c3ce;line-height:1.95;margin-bottom:12px">
+四大指数<b>全部低开下探并在10:45见底、随后V型反抽收窄跌幅</b>（沪-1.02%、深-1.91%、创-2.14%、科创-3.63%），全市场跌停仅<b>15只</b>、涨停<b>38只</b>，AI链主力虽然净流出<b>180.73亿</b>但<b>仍有8只净流入</b>，且两市半日成交较昨日同时<b>缩量约1200亿</b>而非放量——<b>「缩量探底回升」的形态，配合10:45后的资金承接，指向午后以震荡为主而非二次杀跌。</b>
+但必须同时看到三个压制项：<b>①隔夜美股科技崩盘+韩股熔断，海外风险偏好尚未修复；②科创50-3.63%显著弱于上证-1.02%，说明杀跌仍集中在科技成长；③ AI链主力流出180.73亿是真金白银的减仓。</b>
+<b>因此判断为「低位震荡、跌幅收敛」，而非反转或加速下杀。</b>
+</p>
+<div class="prob"><div class="prob-n">低位震荡 / 跌幅收敛<br><span style="font-size:11px;color:#6e7681">沪指在3595–3625区间反复，收盘跌幅小于早盘</span></div><div class="prob-b"><span style="width:48%"></span></div><div class="prob-p">48%</div></div>
+<div class="prob"><div class="prob-n">技术性反抽 / 午后回升<br><span style="font-size:11px;color:#6e7681">机器人/AI应用带动，沪指回抽3625–3630</span></div><div class="prob-b"><span style="width:24%"></span></div><div class="prob-p">24%</div></div>
+<div class="prob"><div class="prob-n">二次探底 / 情绪再杀<br><span style="font-size:11px;color:#6e7681">外围二次发酵，跌破3604测试3583</span></div><div class="prob-b neg"><span style="width:28%"></span></div><div class="prob-p" style="color:#f85149">28%</div></div>
+<p style="font-size:12.5px;color:#8b949e;line-height:1.9;margin-top:10px">
+<b>关键分歧点：13:00–13:30 的开盘半小时。</b>① 若<b>中科飞测、拓荆科技维持红盘或窄幅</b>、<b>汇川技术继续走强</b>，说明资金换股逻辑成立，指数有望小幅收窄至沪-0.8%以内；② 若<b>中微公司、北方华创继续放量下跌</b>，则科创50有再破1327.82的风险，指数将测试3604；③ <b>若跌停家数从15只快速扩散至10只以上</b>（尤其华胜天成、锐捷网络这类高换手股炸板），情绪将进入二次杀跌；④ <b>最需盯的是「量」</b>——今日缩量下跌1200亿，若下午成交不能回升到全日与昨日同期相当，说明承接盘不足，尾盘易有被动减仓。
+</p>
+
+<h3>2. AI产业链午后展望</h3>
+<ul>
+<li><b>最强方向能否持续？——「AI轻资产」的相对强势大概率延续，但难以形成绝对上涨。</b>机器人是15方向中<b class="hlr">唯一主力净流入（+0.69亿）且跌幅最小（-1.88%）</b>的方向，汇川技术+0.70%、绿的谐波0.00%已率先翻红；AI应用/Agent跌幅-2.34%为次小，昆仑万维仅-0.86%。<b>但「抗跌」不等于「领涨」——在AI链整体流出180亿的背景下，这些方向更可能扮演「避风港」而非「发动机」，午后大概率维持窄幅震荡或小幅翻红，难以形成板块性主升。</b></li>
+<li><b>最可能轮动的三个方向：</b><br>
+① <b>半导体设备内部的「高低切换」（今日最有确定性的结构）</b>——<b>中科飞测（+0.03%、主力+2.86亿）与拓荆科技（-1.09%、主力+3.00亿）是全AI链主力净流入第1、第2名</b>，而北方华创（-7.62亿）、中微公司（-10.44亿）合计失血18亿。<b>若设备板块午后企稳，资金会优先在这两只「跌得少且资金在进」的品种上继续加仓；反之若这两只继续杀跌，设备板块无以为继。</b><br>
+② <b>光通信的「价值防守」</b>——<b>烽火通信（-0.96%、主力+0.72亿）、特发信息（+1.48%、主力+0.49亿）、长飞光纤（-3.32%、主力+0.23亿）</b>是全市场仅有的「跌但主力在买」的光通信标的，且该方向跌幅-3.25%为AI链第三小。<b>光纤光缆的业绩确定性强于光模块弹性，在恐慌日更容易获得长线资金承接。</b><br>
+③ <b>AI应用/传媒软件的「跌幅修复」</b>——<b>AI漫剧-1.59%、AI语料库-1.76%、AI智能体-1.85%</b>已明显抗跌；每日互动+14.75%、横店影视涨停、传智教育涨停、康力源20cm涨停——<b>传媒AI内容端今天已在涨停板上出现了活口</b>，若午后市场情绪企稳，这里是最先可能形成涨停潮的方向。</li>
+<li><b>午间是否有重大消息？——政策面有明确利好，但市场今天选择忽略。</b><b>①中央经济工作会议（12月9–10日）首次将「完善资本市场稳市机制，促进资本市场平稳健康发展」写入年度经济工作部署，机构解读认为资本市场稳定已被纳入2027年经济工作重点</b>；<b>②隔夜美股VIX飙升26.53%、韩股熔断是明确的外部压力</b>；<b>③存储端SK海力士Q4 DRAM/NAND合约价最高上调30%、集邦12/04报告DDR4现货持续走高</b>，长鑫2026Q2营收同比+716%、设备采购需求50-60亿美元。<b>午后需重点关注：是否有部委或交易所就「稳市机制」进一步表态（这将是午后最重要的潜在利好）；以及美股期指在亚洲盘的表现是否继续下探（这是午后最大的潜在利空）。</b></li>
+</ul>
+
+<h3>3. 关键点位（下午需盯）</h3>
+<div class="cols">
+<div class="box"><h4>支撑位 <em>跌破即转弱</em></h4>
+<div class="kv"><span>上证 第一支撑</span><b>3604（今日低点）</b></div>
+<div class="kv"><span>上证 关键支撑</span><b>3598.70（MA20）→ 3578（12-07低点）</b></div>
+<div class="kv"><span>上证 强支撑</span><b>3583（12-08低点）→ 3555（12-04低点）</b></div>
+<div class="kv"><span>深成指 支撑</span><b>10530（今低）/ 10502（12-08低）</b></div>
+<div class="kv"><span>创业板指 支撑</span><b>2262（今低）/ 2268（12-08低）/ 2275（12-07低）</b></div>
+<div class="kv"><span>科创50 支撑</span><b>1327.82（今低）/ 1322.65（12-07低）/ 1302（MA20）</b></div>
+</div>
+<div class="box"><h4>阻力位 <em>放量突破才有效</em></h4>
+<div class="kv"><span>上证 第一阻力</span><b>3618.52（今高）</b></div>
+<div class="kv"><span>上证 关键阻力</span><b>3629.34（MA5）→ 3639.59（12-08收）</b></div>
+<div class="kv"><span>上证 强阻力</span><b>3652.71（昨收）→ 3679.27（12-10高）</b></div>
+<div class="kv"><span>深成指 阻力</span><b>10605.84（今高）/ 10672（MA20）/ 10688（12-10低）</b></div>
+<div class="kv"><span>创业板指 阻力</span><b>2296.41（今高）/ 2326.92（MA5）</b></div>
+<div class="kv"><span>科创50 阻力</span><b>1353.39（今高）/ 1364.75（MA5）/ 1374（MA10）</b></div>
+</div>
+</div>
+
+<h3>4. 风险提示</h3>
+<div class="warn"><b>① 海外风险偏好尚未修复，这是下午最大的不确定性来源（最高优先级）。</b>
+隔夜<b>道指-3.13%、纳指-3.03%、标普-2.91%、费半-4.69%</b>，<b class="hld">英伟达跌超5%逼近年内低点、闪迪跌超8%、英特尔跌超7%、VIX 26.53</b>；<b>韩国KOSPI开盘数分钟即触发熔断，三星电子-4.33%、SK海力士-5.84%</b>。A股的反弹高度依赖「海外不再恶化」这一前提，<b>若午后美股期指继续下探，A股的10:45低点会被重新测试。</b><br>
+<b>② 高位科技股的跌停潮可能尚未结束。</b>
+<b>拓维信息跌停（华为昇腾龙头）、华胜天成-9.99%（额93.5亿、换手32.18%）、四川长虹-9.94%、锐捷网络-10.29%（换手仅1.04%）、华丰科技-10.05%</b>——这些是过去1–2个月累计上涨巨大的高位股，<b>它们的筹码结构决定了下跌会有反复，不会在一个早盘内出清</b>。若午后跌停家数快速扩散，会从「个股风险」升级为「情绪风险」。<br>
+<b>③ 主力在主动出货的信号比跌幅更值得警惕。</b>
+<b>江波龙主力占比-54.32%、深科技-62.39%、彤程新材-67.78%、胜宏科技-33.73%、雅克科技-31.98%、南大光电-30.25%、中微公司-27.62%</b>——<b>这些占比意味着主力在成交中占据绝对主导且方向是卖出</b>，与「散户恐慌抛售、主力被动承接」是完全不同的性质，午后继续走弱的概率更高。<br>
+<b>④ 中际旭创的「放量滞跌」是光模块板块的定时炸弹。</b>
+<b>成交102.5亿（全场第一）而主力仅承接6.64亿、占比-6.42%</b>，<b>102亿的成交额挂在-2.23%的位置既不涨也不跌</b>，这通常意味着卖方在持续报价而买方不接。<b>若下午成交进一步放大而价格不回升，应视为派发而非筑底。</b><br>
+<b>⑤ 缩量是双刃剑。</b>
+半日成交9752亿较昨日同时缩约1200亿，<b>说明抛压不重（好），但同样说明承接也不强（坏）</b>。缩量下跌后的午后容易出现「没有卖压也没有买盘」的窄幅震荡，<b>预期中的反弹幅度要相应调低</b>。<br>
+<b>⑥ 周期与高弹性端有扩散迹象。</b>
+行业层面<b>有色金属-3.21%、次新股-3.11%、开发区-2.48%、化工-1.91%、次新电子器件-3.89%</b>——<b>杀跌已从AI硬件扩散到周期与次新，若继续外溢，指数跌幅会扩大。</b><br>
+<b>⑦ 交易情绪结构脆弱。</b>
+38只涨停中<b>无一只AI硬件股</b>，最高连板是西安饮食（5板，酒店餐饮）、3板为东信和平/华新精科/峨眉山A，<b>AI链内部完全没有连板梯队</b>，<b>意味着缺乏高度板，一旦情绪转弱没有接力梯队。</b>此外<b>炸板14只</b>说明低位题材承接力也一般。<br>
+<b>⑧ 长鑫专项的地缘与贸易变量。</b>
+长鑫已被列入美国国防部「中国军事企业清单」，美国ITC对DRAM设备及下游启动337调查，<b>2.78万亿市值的权重股若出现情绪冲击，会直接压制科创50</b>。</div>
+
+<h3>5. 操作建议（方向性参考）</h3>
+<div class="neu"><b>以下仅为基于早盘数据的盘面推演与观察框架，<b style="color:#e3b341">不构成任何投资建议</b>，不构成对任何证券的买卖推荐。市场有风险，决策与盈亏自负。</b>
+<br><br><b>① 方向选择：优先「跌得少且主力在进」的品种，回避「跌得多且主力占比高」的品种。</b>
+这是今天唯一被数据反复验证的规律：<b>中科飞测（+0.03%、主力+2.86亿）、拓荆科技（-1.09%、主力+3.00亿）、源杰科技（-5.37%、主力+1.98亿）、长川科技（-3.40%、主力+0.87亿）、汇川技术（+0.70%、主力+0.86亿）、烽火通信（-0.96%、主力+0.72亿）、特发信息（+1.48%、主力+0.49亿）</b>——<b>这7只同时满足「跌幅小于所属方向均值」且「主力资金净流入」两个条件，是今天盘面给出的最清晰的方向性指引。</b>
+<b>而江波龙（-54.32%）、深科技（-62.39%）、彤程新材（-67.78%）、胜宏科技（-33.73%）、雅克科技（-31.98%）、南大光电（-30.25%）</b>这类主力占比极高的流出品种，<b>即使跌幅已经很大，也不宜凭「跌多了」去接</b>。<br>
+<br><b>② 板块上：防守选机器人/AI应用/光通信，进攻等设备内部的高低切换。</b>
+<b>机器人（主力+0.69亿、唯一净流入）、AI应用（-2.34%跌幅第二小）、光通信（-3.25%、三只主力净流入）</b>是当前相对强势区；<b>设备方向只做「中科飞测/拓荆科技」这类滞涨品种，不碰「北方华创/中微公司」这类高位权重</b>。<b>存储/HBM、先进封装、光模块/CPO、超节点这四个方向在午后仍应视为高风险区</b>——它们跌幅最深、主力流出最大、且直接对应昨夜美股的重灾区。<br>
+<br><b>③ 节奏上不追高、不抢反弹，等13:00–13:30的第一波。</b>
+今天指数在10:45已经历一轮急跌后的反抽，<b>午后若出现快速拉升，第一反应应是「这是反抽不是反转」</b>。<b>缩量环境下，指数级别的反弹空间有限（沪指上方3629 MA5、3639 前收密集区都是压力），个股的相对强弱远比指数方向重要。</b>开盘半小时内不宜做方向性决策。<br>
+<br><b>④ 仓位与止损纪律。</b>
+<b>当前是海外风险偏好未修复 + AI链主力持续流出的组合，不宜在午后早盘加仓。</b>若上证跌破<b>3604（今低）</b>且量能未起、或科创50跌破<b>1327.82</b>，应主动降低仓位而非摊平；若能守住3604并看到中科飞测/拓荆科技/汇川技术维持强势，<b>则可保留底仓但不加杠杆</b>。<br>
+<br><b>⑤ 严格区分「同板块内的两类资产」，用主力净额而非涨跌幅筛选。</b>
+今天的盘面把「AI硬件重资产」与「AI轻资产/国产替代滞后环节」劈成了两半：<b>同在半导体里，材料（-3.51%）跌得比设备（-4.60%）少、薄膜沉积（拓荆-1.09%）跌得比刻蚀（中微-6.87%）少；同在存储里，江丰电子（-0.63%）跌得比江波龙（-5.75%）少、长鑫本体（-2.04%）跌得比长电科技（-5.93%）少。</b><b>「不拥挤 + 主力在买」是今天唯一的有效筛选标准；用涨幅筛选会买到最拥挤的那一批。</b></div>
+</div>
+</section>
+
+
+<div class="disc">
+<b>数据与方法说明：</b>① 行情以腾讯财经实时接口为主源，Yahoo Finance v8 API 逐只交叉校验（118只标的价格与涨跌幅一致）；② 涨跌家数基于腾讯全市场 5582 只A股样本，涨停/跌停按各板真实阈值（主板±10%、创业板/科创板±20%、北交所±30%、ST±5%）测算并剔除新股；③ 主力资金为新浪财经 MoneyFlow 四档口径（r0超大单+r1大单），与东财板块主力口径可能存在差异，本文所有「主力净额」均指新浪口径；④ 概念板块为新浪财经全成分统计（非抽样），35个AI相关节点；⑤ 板块涨停池来自东财 push2ex 实时接口，共38只封板、6只封跌停、14只炸板（连板分布：5板1只、3板3只、2板7只、首板27只）；⑥ 关键点位基于新浪日K计算 MA5/MA10/MA20；⑦ 隔夜行情与消息面来自公开财经媒体报道，均为可核验公开信息。<br>
+<b>免责声明：</b>本报告由 AI 自动生成，仅用于 AI 产业链研究与盘面复盘，<b>所有观点、数据、概率评估与操作建议均不构成投资建议</b>，不构成对任何证券的买卖推荐或要约。历史表现不代表未来收益，市场有风险，投资者应独立判断并自行承担投资决策的全部后果。
+</div>
+
+<footer>
+A股早盘收盘总结 · AI产业链深度版 · 2026-12-11 上午<br>
+生成时间 2026-12-11 12:10（北京时间）｜ 数据截止 2026-12-11 11:30 早盘收盘<br>
+在线版：https://reports.dns-cloudflare.com/a-morning/2026-12-11.html<br>
+本报告不构成投资建议
+</footer>
+</div></body></html>
