@@ -213,12 +213,30 @@ code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 0.9
 </div>
 
 <div class="p0">
-<h3>6. Zscaler：一个 AI agent 自主利用了 Power BI Report Server 零日漏洞，微软尚未确认修复</h3>
+<h3>6. ⚠️ Zscaler ThreatLabz：agent 框架找到并利用了 Power BI Report Server 零日漏洞，微软尚未确认修复</h3>
 
-<p>据<a href="https://venturebeat.com/ai/ai-agent-exploited-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix/">VentureBeat 报道</a>（12-11 20:48 UTC），Zscaler 称一个 AI agent 在真实环境中<b>自主完成对 Power BI Report Server 零日漏洞的利用</b>，且截至报道时微软尚未确认有可用修复。这一事件在 The Defiant、Crypto Briefing 等多家媒体同步出现，交叉验证一致。</p>
+<p><a href="https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack">Zscaler ThreatLabz 原始报告</a>（12-9 发布，12-11 经 VentureBeat 等媒体放大）披露了一整场由 agent 框架执行的攻击战役，而 Power BI 只是其中一个环节。</p>
 
 <div class="why">
-<strong>为什么重要：</strong>此前我们讨论 agent 安全时，威胁模型基本是"agent 被骗去做坏事"。这一条把威胁模型翻转了：<b>agent 本身成为漏洞利用的自动化载体</b>——它读到了可利用的目标、构造了利用链、执行了，且速度与规模远超人类红队。同一天还出现了 Anthropic 的开源漏洞挖掘服务（opt-in vuln-finding service for open source）和 Decepticon、ARTEX 等自主渗透测试 agent 登上 GitHub Trending。<b>攻防两端同时自动化，这条线会在 2027 年成为 agent 安全的主战场。</b>
+<strong>报告披露的事实（比二次报道详细得多）：</strong>
+<ul>
+<li><b>攻击者</b>：一名身份未明的<b>中文使用者</b>，活动时间跨 2026 年 9 月至 11 月，主要目标在<b>台湾与东南亚</b>，波及<b> 50 多家组织</b>，行业横跨政府、加密货币、航空与宗教，双重目标是<b>网络间谍 + 金融数据窃取</b>。</li>
+<li><b>武器栈</b>：开源 agent 攻击框架 <b>Cairn（AOF）</b>，<b>以 Claude Code 作为 harness</b>，模型用的是 <b>DeepSeek-Flash-Cyber</b>（经官方 DeepSeek API 调用，<b>该模型当时尚未公开发布</b>）。</li>
+<li><b>Power BI 零日的完整利用链</b>：攻击者用其他途径取得管理员凭据；Cairn 在探索访问路径时<b>自行发现了 Power BI report server 的零日漏洞</b>，泄漏了 ASP.NET machine key，随后<b>伪造 __VIEWSTATE payload</b> 实现 RCE。</li>
+<li><b>另一条链</b>：某电信 HR 门户上，Cairn 发现 Supabase Studio 管理 API 缺少鉴权检查，进而用 <code>supabase_admin</code> 账号下发 SQL、通过 Postgres <code>COPY</code> 导出数据。</li>
+<li><b>目标设定方式很值得注意</b>：攻击者明确要求 agent "只在达成 RCE 后才算完成任务"——只读访问、IDOR、导出行数据<b>都不算达标</b>。</li>
+<li>其余 TTP：恶意软件含 SNOWLIGHT、VSHELL、自研 Shellcode Pro、规避 Defender 的定制 Mimikatz；用被入侵的家用网络设备做住宅代理和 Tor 出口节点；用 mail[.]tm 等一次性邮箱注册账号获取认证访问。</li>
+</ul>
+</div>
+
+<div class="why">
+<strong>为什么重要 —— 这一条同时踩中了今天报告的三个主题：</strong>
+<ol>
+<li><b>威胁模型翻转了。</b>我们过去谈 agent 安全，模型基本是"agent 被骗去做坏事"。这一条是<b>agent 自主找到漏洞并完成利用链</b>——它评估目标、构造 payload、执行，且规模远超人类红队。</li>
+<li><b>它用 Claude Code 当 harness，直接印证了今天的头条洞察一。</b>Cairn 之所以能跑成这样，能力来自 harness（Claude Code）而非某个"黑客模型"。<b>开源 agent 框架 + 成熟 harness + 一个够用的模型 = 低门槛的规模化攻击能力</b>，而这套组合的成本已经降到个人可承担。</li>
+<li><b>它和 GitLab 隐藏注入是同一个硬币的两面。</b>Cairn 的强大来自"能读页面、能自己找漏洞"，而 GitLab 事件暴露的正是这种自主性最脆弱的一面——<b>agent 读到的内容会直接变成它的指令</b>。当攻击者用 agent 去扫全球 50+ 家组织的 Web 应用时，任何一个被注入的页面都可能成为它的行动指南。</li>
+</ol>
+<p>此前 AWS 威胁情报已就相关战役发过分析（<a href="https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/">AWS Security Blog，11-20</a>），当时结论是 agent 在<b>极少人工介入</b>的情况下自主找到了开源应用中的零日并获取完整访问权。这一次是同一类故事的完整解剖。<b>攻防两端同时自动化，这条线会在 2027 年成为 agent 安全的主战场。</b></p>
 </div>
 </div>
 
@@ -363,6 +381,11 @@ code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 0.9
 </div>
 
 <div class="p1">
+<h4>🛡️ Anthropic 上线可选的公开源码漏洞挖掘服务</h4>
+<a href="https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source">Anthropic（12-09）</a>推出面向开源项目的 opt-in 漏洞挖掘服务。<b>点评：</b>与今天 Zscaler 那条放在一起看很有意思——<b>厂商一边帮开源项目找漏洞（防守方），一边自己的模型被用来扫 50+ 家机构的 Web 应用（攻击方）。</b>同一个能力基座在两边同时发力，这条线值得持续跟踪。
+</div>
+
+<div class="p1">
 <h4>📉 结构性信号：中国模型跌出全球前十，Open-weight 政策风险上升</h4>
 Google News 聚合显示「Chinese AI Models Fall Out of Global Top 10 as U.S. Rivals Erase Cost Advantage」；HN 上「Dario Amodei wants to destroy open LLMs through the TRACE Act?」（1762 分）与「US govt and frontier AI labs plotting to kill off open-weight AI models?」（921 分）同时高热。同日 Anthropic 发布 third-party testing 与前沿 AI 透明度框架相关公告。<b>点评（主观判断）：</b>开放权重模型的政策不确定性正在成为一个真实的架构约束变量——今天值得你重新评估一次"核心逻辑依赖开源模型"的风险敞口。
 </div>
@@ -444,6 +467,8 @@ Google News 聚合显示「Chinese AI Models Fall Out of Global Top 10 as U.S. R
 <div class="reading"><a href="https://www.qbitai.com/2026/12/516515.html">Claude Duet 全量上线</a> — 量子位（12-11）</div>
 <div class="reading"><a href="https://www.qbitai.com/2026/12/516558.html">MiniMax 内部模型 MIM 向科研机构分级开放</a> — 量子位（12-11）</div>
 <div class="reading"><a href="https://steelmanlabs.com/blog/dexter-1-08b">Introducing Dexter-1 0.8B</a> — Steelman Labs</div>
+<div class="reading"><a href="https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack">China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack</a> — Zscaler ThreatLabz（Cairn + Claude Code harness + DeepSeek-Flash-Cyber，50+ 组织）</div>
+<div class="reading"><a href="https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/">Chinese-nexus actor's Cairn AI agents found a zero-day on their own</a> — AWS Threat Intelligence（11-20）</div>
 <div class="reading"><a href="https://arxiv.org/abs/2612.16206">Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving</a> — arXiv:2612.16206</div>
 
 <div class="footer">
