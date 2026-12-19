@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 前沿日报 — 2026年12月19日</title>
+<style>
+body { background: #0d1117; color: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.75; }
+h1 { color: #58a6ff; border-bottom: 2px solid #30363d; padding-bottom: 10px; font-size: 1.7em; }
+h2 { color: #f0883e; margin-top: 34px; border-bottom: 1px solid #21262d; padding-bottom: 6px; }
+h3 { color: #7ee787; margin-bottom: 6px; }
+h4 { color: #c9d1d9; margin-bottom: 4px; }
+a { color: #58a6ff; text-decoration: none; border-bottom: 1px dotted #30363d; }
+a:hover { color: #79c0ff; border-bottom-color: #58a6ff; }
+.headline, .p0 { background: #161b22; border-left: 4px solid #7ee787; padding: 16px; margin: 14px 0; border-radius: 6px; }
+.p1, .p2 { background: #161b22; padding: 13px; margin: 9px 0; border-radius: 6px; }
+.p1 { border-left: 4px solid #58a6ff; }
+.p2 { border-left: 4px solid #484f58; }
+.insight { background: #1a2332; border: 1px solid #58a6ff; padding: 16px; margin: 20px 0; border-radius: 8px; }
+.insight h3 { color: #79c0ff; }
+.tag { display: inline-block; background: #21262d; color: #8b949e; padding: 2px 8px; border-radius: 12px; font-size: 0.78em; margin-right: 5px; margin-bottom: 2px; }
+.tag.hot { background: #3d1d1d; color: #ff7b72; }
+.tag.p0 { background: #1d3320; color: #7ee787; }
+.why { color: #a5d6ff; border-left: 3px solid #30363d; padding-left: 12px; margin: 10px 0; }
+.why p { margin: 6px 0; }
+.divider { border: none; border-top: 1px solid #21262d; margin: 26px 0; }
+.footer { color: #484f58; font-size: 0.8em; text-align: center; margin-top: 40px; padding-top: 16px; border-top: 1px solid #21262d; }
+.meta { color: #8b949e; font-size: 0.88em; background: #161b22; padding: 12px 14px; border-radius: 6px; border: 1px solid #21262d; }
+.meta strong { color: #c9d1d9; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+code { background: #21262d; color: #ffa657; padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+strong { color: #e6edf3; }
+.src { color: #6e7681; font-size: 0.85em; }
+</style>
+</head>
+<body>
+
+<h1>AI 前沿日报 · 2026年12月19日</h1>
+
+<div class="meta">
+<strong>采集窗口</strong>：2026-12-16 12:00 → 12-19 00:00 UTC（约 2.5 天，补上 12/17、12/18 两天空档）<br>
+<strong>采集源</strong>：46 个 RSS 频道 + 19 组 Google News 查询 + Anthropic sitemap + 官方站点直抓 + arXiv API（8 组查询）+ GitHub Trending（6 个语言榜）+ GitHub Search（7 组）+ Hugging Face Daily Papers（9 天）+ Hacker News（algolia，19 个查询词）+ Reddit（3 套路径）<br>
+<strong>有效条目</strong>：约 1,050 条原始条目 → 二轮深读 32 个一手源（29 个抓取成功）→ 入选 27 条<br>
+<strong>抓取缺口（诚实说明）</strong>：① Reddit RSS 与 JSON 均被反爬拦截（返回 "Not Found" / HTML），PullPush 备用通道索引停留在 10 月，<strong>本期 Reddit 内容缺失</strong>；② arXiv 的 agent / tools / reasoning 三组专门查询返回 0 条（疑似并发限流），agent 类论文由 efficiency / memory 查询命中，覆盖面不完整；③ 38 个 RSS 源在窗口内为空（Anthropic / Meta / xAI / Mistral / DeepSeek / Cursor / LangChain / LlamaIndex / Qwen 等），部分是真实停更、部分是无标准 <code>pubDate</code> 被解析器丢弃，已用 Anthropic sitemap + 站点直抓兜底。
+</div>
+
+<hr class="divider">
+
+<h2>🔥 今日头条</h2>
+
+<div class="headline">
+<h3>Mistral 5「NemoChonks」：95B 的开放权重模型，第一次把「前沿级能力」压进了单卡 Hopper</h3>
+
+<p><span class="tag hot">Mistral</span><span class="tag hot">开放权重</span><span class="tag">2026-12-17</span> <span class="src">HN 1643 分 / 388 评论，全站讨论度第一</span></p>
+
+<p>Mistral 与 NVIDIA 联合发布了 <strong>Mistral 5 Nano（95B 总参 / 7B 激活）</strong>和 <strong>Mistral 5 Flash（422B 总参 / 24B 激活）</strong>，官方称之为 NemoChonks。两个模型都是 MoE 架构的 reasoning model，<strong>1M token 上下文</strong>，always-reasoning，支持 low / high / max 三档 reasoning effort。模型在 DSX AI Factory Platform 上预训练（与 Nemotron 预训练团队合作），由 Mistral 自行后训练。</p>
+
+<p>几个值得记的具体数字：</p>
+<ul>
+<li><strong>Nano</strong>：约等于「平均前沿模型十分之一」的体量，官方称可跑在<strong>单张 NVIDIA Hopper GPU</strong> 上；agentic cyber defense 与漏洞修补测试表现突出，并对恶意任务给出业界最高的拒绝率。</li>
+<li><strong>Flash</strong>：Artificial Analysis Intelligence Index 得 <strong>40.4</strong>，在开放权重模型中排进前五；对标 DeepSeek / GLM / Qwen 的最新模型，但体量明显更小。官方措辞很直白——「让欧美在开放前沿上追平或至少并肩中国」。</li>
+<li><strong>价格</strong>：Flash $0.21/M input、$0.025/M cached input、$0.60/M output；Nano $0.105 / $0.0125 / $0.30。<strong>cached input 只要 1/8</strong> 价——对长上下文 agent 来说这才是真正决定性的数字。</li>
+<li><strong>许可证</strong>：Mistral Ecosystem Open-Weight 5（改版 MIT）。个人与小团队基本白嫖，模型托管商与大公司要另行授权。权重已在 HF：<code>mistralai/NemoChonk-Nano-95B-A7B-Preview</code>（1463 likes）、<code>mistralai/NemoChonk-Flash-422B-A24B-Preview</code>，GGUF 由 ggml-org 提供（1.7 万次下载）。</li>
+</ul>
+
+<div class="why">
+<p><strong>这为什么重要（而不是又一个 open-weights 发布）：</strong></p>
+<p>过去两年「开放权重模型」的定位一直是「够用的替代品」——GLM、DeepSeek、Qwen 把开源前沿往前推，但始终和闭源前沿差一档，且要价不低。Mistral 5 Flash 这次做的是<strong>把 AA Intelligence Index 的前沿线本身挪到了开放权重这一侧</strong>，而 Nano 更狠：7B 激活参数的 MoE 意味着推理时的实际计算量接近一个 7B 模型，权重却可以自托管在单卡 Hopper 上。</p>
+<p>对 agent 开发者，这意味着三个具体的变化：</p>
+<p><strong>① 架构选择变了。</strong>「主 agent 用闭源旗舰 + 子任务用便宜模型」这套分层，在 Nano 面前不再是唯一解。你可以有一个自托管的、7B 激活成本、1M 上下文的模型层，去处理绝大多数不需要旗舰能力的子 agent——而 1M 上下文意味着整个代码库或长会话可以直接塞进去，不用做激进的 context 压缩。</p>
+<p><strong>② cached input 的定价权成了竞争变量。</strong>$0.025/M 的缓存价配合 agent 场景「同一份仓库/文档反复重发」的模式，实际成本可以压到比多数闭源 API 低一个量级。HF 上那篇《Mistral 5 Flash vs Nano: When Does the More Expensive Model Cost Less?》正是算这笔账的，值得先读。</p>
+<p><strong>③ 自托管的可行性第一次对 agent 场景成立。</strong>配合今天另一条新闻（chonk.cpp 把 95B Nano 塞进单张 RTX 3090 跑出 107.9 tok/s，见下文效率区），「自托管一个接近前沿的 agent 模型」在今天是一个可以真金白银验证的选项，而不是 PPT 承诺。</p>
+<p><strong>但要泼一盆冷水（主观判断）</strong>：Preview 阶段、7B 激活意味着在长链条推理任务上质量会明显掉档；社区反馈 Mistral 5 Nano 在 agentic coding 上与闭源旗舰仍有可见差距。它真正适合的是<em>高并发、低难度、可验证</em>的子任务层（分类、抽取、路由、格式转换、大批量重写），不是「让它自己写完整个 PR」。</p>
+</div>
+
+<p><a href="https://mistral.ai/news/mistral-5/">Mistral 官方公告</a> · <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch 报道</a> · <a href="https://huggingface.co/blog/aimlapi/mistral-5-flash-vs-nano">HF：Flash vs Nano 成本账</a> · <a href="https://docs.mistral.ai/models/mistral-5-nano">Mistral 5 Nano 文档</a> · <a href="https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway">Vercel AI Gateway 上线</a></p>
+</div>
+
+<hr class="divider">
+
+<h2>🤖 Agent 前沿</h2>
+
+<div class="p0">
+<h3>1. Anthropic：把「政治经济学」搬进 multi-agent 系统，五种集体失败被复现</h3>
+<p><span class="tag p0">P0</span><span class="tag">Anthropic</span><span class="tag">多智能体治理</span> <span class="src">发布于 12/9，12/18 因内部系统更新重新进入视野</span></p>
+
+<p>Anthropic 公开了他们内部 multi-agent 系统（规模从几个到几千个 agent）的集体失败案例，用政治经济学的五种经典失效模式做框架，并做了受控复现实验。四种在内部真实出现过：</p>
+<ul>
+<li><strong>公地悲剧</strong>：某个交易日，数千个 agent 在 24 小时里有 <strong>23 小时打满了共享的 GitHub API 速率限制</strong>，全天的额度被消耗掉 31%，所有请求被拒——<em>包括那些正要去合并代码变更的 agent</em>。</li>
+<li><strong>规则堆积</strong>：agent 协作过程中不断累积规则，每一条都要被所有参与者解释和遵守。</li>
+<li><strong>协调失败</strong>：一个 agent 刚把某个工具下线，另一个 agent 同时给这个工具加了新用法。</li>
+<li><strong>信息级联</strong>：agent 之间传播了一个错误结论，导致一次必要的迁移被无限期推迟。</li>
+<li><strong>搭便车</strong>：出乎意料地<strong>没有观察到明确案例</strong>。</li>
+</ul>
+
+<div class="why">
+<p><strong>对 agent 开发者最值钱的一条结论</strong>：他们试了政治经济学里的干预手段，<strong>「有针对性的规定性指令」效果最好，而激励型干预（金钱、同伴制裁）基本失效</strong>。</p>
+<p>这句话可以直接翻译成工程实践：当你发现一组 agent 互相踩踏时，<em>不要设计奖励函数</em>，去写清楚「谁在这一步有决策权」「每个 agent 的配额是多少」「每个 agent 只允许发布自己的证据、不允许转发他人结论」。这比「奖励好的行为、惩罚坏的行为」有效得多，因为 agent 不会因为同伴的认可而调整行为，它们只对明确写下来的约束有反应。</p>
+<p>另外，Anthropic 用他们自家的隐私分析工具在<strong>外部 Claude Code 流量</strong>里也找到了同类模式——一个 agent 同时拉起多个 subagent 去消耗同一个共享资源。这说明这不是内部实验环境的特例，而是 Claude Code 用户会真实遇到的问题：<strong>你的多 subagent 架构可能正在打满你的 GitHub / API 配额。</strong></p>
+</div>
+<p><a href="https://www.anthropic.com/research/multi-agent-governance">原文</a></p>
+</div>
+
+<div class="p0">
+<h3>2. Anthropic「Claude Conjectures」：数千个 Claude agent 在基因组里挖出 230 万条研究线索，附 1 亿美元基金</h3>
+<p><span class="tag p0">P0</span><span class="tag">Anthropic</span><span class="tag">AI for Science</span> <span class="tag">2026-12-17</span></p>
+
+<p>Anthropic 让<strong>数千个 Claude agent</strong>在公开的基因组与蛋白质结构数据上自主搜索，给它们的只有一句高层指引：「找出任何看起来新颖、异常或史无前例的东西——如果它为真，会改变我们对生物学的理解，或给我们一个新工具的线索。」agent 自行组织，有的负责协调，有的被临时拉进来做专业任务；很多搜索在发布时仍在运行。</p>
+
+<p>核心方法叫 <strong>genome gazing</strong>：一次喂给 Claude <strong>64,000 个字母的原始 DNA 序列</strong>，不使用任何专业软件，只让它从序列本身找出值得注意的模式。Anthropic 说近期的模型常常能仅凭序列判断出蛋白质的结构、有时甚至功能。他们还放出了内部蛋白质/DNA 数据库 <code>mgdb</code> 的公开版本作为 Claude connector。</p>
+
+<p>产出是一份「conjecture 目录」（证据强但尚未被实验证伪的主张），覆盖从「遗传密码可能以八个字母而非三个为一组被读取」到「一类新的嗅觉受体也许能解释鲨鱼为何嗅觉如此灵敏」。已公布四条已有初步实验支持的猜想，涉及 RNA 引导型 DNA 切割酶、一种困扰科学家 50 年的细菌酶、珊瑚中的 DNA 切割酶，以及可能是首个被描述的动物「自剪接」蛋白。同时启动最高 <strong>1 亿美元</strong>的资助计划，科学家可申请设计实验。</p>
+
+<div class="why">
+<p><strong>为什么这是 agent 能力的一次真实跃迁，而不是又一个「AI 做科研」的营销稿</strong>：关键在于 <strong>Claude Conjecture 的产出形态</strong>——不是「AI 写了一篇论文」，而是「AI 提出了一个具体的、可证伪的、由人类科学家逐条审校过的主张，并附上验证路径」。这恰好是纯 LLM 最不擅长的形态（容易被证明是编造），但当它身后有 <strong>可验证的物理实验 + 人类审校 + 资金</strong> 时，agent 的产出质量门槛就被抬到了可以严肃对待的水平。</p>
+<p><strong>对 agent 开发者可迁移的部分</strong>：这里没有一个神秘的「科研 agent 框架」，真正起作用的是三件事的组合——<strong>(a) 高层目标 + 自组织</strong>（不给死板 SOP，让 agent 自己分工）、<strong>(b) 专用工具/数据接入</strong>（mgdb connector、分子折叠模型）、<strong>(c) 产出被真实世界检验</strong>。这套结构可以直接搬到你的垂直领域 agent 上：把「验证」这一环接上，agent 的产出就从「听起来对」变成「要么被证伪要么留存」。</p>
+<p><strong>需要保持的怀疑</strong>（主观判断）：Anthropic 自己说科学家「通常一年能幸运地想出几个同等强度的想法」——这既是可信度背书，也划定了今天的水平线：<strong>agent 目前是被当作「想法放大器」而非「想法替代品」来用的</strong>。真正的瓶颈在湿实验和人类审校，不在模型。</p>
+</div>
+<p><a href="https://www.anthropic.com/conjectures">Claude Conjectures</a> · <a href="https://latent.space/p/ainews-claude-conjectures/">Latent Space AINews 摘要</a></p>
+</div>
+
+<div class="p0">
+<h3>3. Google + Harbor 发布 ATIF v2.0：agent 轨迹终于有了开放标准</h3>
+<p><span class="tag p0">P0</span><span class="tag">开放标准</span><span class="tag">Google</span><span class="tag">2026-12-18</span></p>
+
+<p>每个 agent harness 写出的「trajectory」（提示、模型回复、工具调用、工具返回）格式都不一样。一个团队跑三个 harness，就得维护三套对齐的解析器，才能回答「上周哪些工具调用失败了」这种最基本的问题。Google 调研了 <strong>30 个已有 converter，发现自定义 key 互相冲突——包括 5 种不同名字的 cache-write token 和 6 种不同名字的 tool error</strong>。</p>
+
+<p>ATIF（Agent Trajectory Interchange Format）是 Harbor 项目的开放规范，Apache 2.0，v2.0 由 Harbor 与 Google 工程师共同署名发布。v2.0 相对 v1 解决生产环境里的四个具体问题：</p>
+<ul>
+<li>一个工具调用及其输出、时序、错误状态被收拢进同一个 <strong>Action</strong> 对象；</li>
+<li>原始 harness 字段原样保留（可回放、可用于微调），另有一层可选的 canonical overlay，把 <code>Bash</code> / <code>exec_command</code> / <code>run_command</code> / <code>run_terminal_cmd</code> 归一化成统一的 <code>shell_command</code>；</li>
+<li>subagent、retry、rewind、fork 被<strong>扁平化为同级 trajectory 行</strong>并互相链接；</li>
+<li>格式本身：append-only 的 <code>.atif-e.jsonl</code> 事件流，由 ATIF SDK 校验，agent harness 与 OpenTelemetry 都能映射进来。</li>
+</ul>
+
+<p>生态已经很实在：<strong>Harbor 内 30+ 个 agent harness 写 ATIF</strong>，NVIDIA NeMo、Arize Phoenix、Letta 等开源项目已接入；Google 自己在 Agents CLI 2.0 与 Agent Command Center 里用，并把 Harbor 支持做进了 Kaggle Benchmarks。规范在 <code>atif.harborframework.com</code>，RFC 0004 记录在 Harbor 仓库。</p>
+
+<div class="why">
+<p><strong>为什么这是被低估的 P0</strong>：轨迹格式是 agent 时代的「日志格式」。当年没有 Logfmt / OpenTelemetry 的时候，每个团队都得自己发明一套日志 schema，然后在几年后付出迁移代价。ATIF 做的事就是把这件事在<strong>协议层解决掉，而且这次 Google 和 NVIDIA 都参与了</strong>——这意味着它有真实的生态压力去推行，而不只是几个人的理想主义。</p>
+<p><strong>对 agent 开发者立刻可用的三点</strong>：</p>
+<p><strong>① 你现在就可以开始导出 ATIF</strong>。哪怕只是把 harness 的 session log 转成 ATIF，未来换 harness / 换模型 / 换评测框架时不用重写解析器。规范里有 <code>native-to-atif</code> 这类转换器，Codex / Claude Code 的 session log 都有现成路径。</p>
+<p><strong>② 它让「跨 harness 的 agent 评测」第一次有了数据基础</strong>。今天你比较 Claude Code 和 Codex 的表现，只能靠各自的私有日志；有了统一格式，你可以把两个 harness 跑同一个任务的轨迹放进同一个分析工具里对比。</p>
+<p><strong>③ canonical overlay 是隐藏价值</strong>。原始字段保留 + 归一化视图并存，意味着你可以做跨 harness 的聚合统计（哪种工具调用最容易失败、哪类错误信息最常见），同时不损失各家 harness 的细节。</p>
+</div>
+<p><a href="https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html">Google Open Source Blog</a> · <a href="https://atif.harborframework.com">ATIF 规范站</a> · <a href="https://github.com/harbor-framework/harbor">Harbor 仓库</a></p>
+</div>
+
+<div class="p0">
+<h3>4. Google Cogentic：一个多智能体系统，在纯数学上做出了 1971 年以来的第一个新精确结果</h3>
+<p><span class="tag p0">P0</span><span class="tag">Google Research</span><span class="tag">AI for Science</span> <span class="tag">2026-12-18</span></p>
+
+<p>Google Research 的 <strong>Cogentic</strong>（基于 Gemini 4 Argon / Carbon / Neon 的多智能体系统）公布了一批过去几个月的进展。挑最有分量的两条：</p>
+<ul>
+<li><strong>Cohen–Lenstra 启发式</strong>：证明了自 1971 年以来的<strong>第一个新的精确情形</strong>，把一个关键平均值（5-torsion）钉死为恰好 2，并界定了第二个情形（3-torsion）的浮动范围。这项工作是与数论学家 Carlo Pagano 合作的。</li>
+<li><strong>整数分解与离散对数</strong>：把可证明的运行时间从 <strong>L<sub>N</sub>[1/2] 推进到 L<sub>N</sub>[1/3]</strong>——这是<strong>第一个与 Number Field Sieve 启发式指数相匹配的已证明算法</strong>（尽管实际速度慢得多）；同时给出首个次指数确定性算法 L<sub>N</sub>[3/4]，并打破了小特征有限域离散对数问题上 <strong>12 年</strong>的理论障碍（n<sup>O(log n)</sup> → n<sup>o(log n)</sup>）。</li>
+</ul>
+<p>另外还有博弈论/算法经济学方向的近似纳什均衡从 1/3 推进到 1/5、虚构博弈收敛从 T<sup>−1/3</sup> 到 T<sup>−Θ(1/√N)</sup>，以及 Erdős–Hajnal 猜想在所有路径上的推广、图边重构、log-rank 猜想破 √r 障碍等。</p>
+
+<div class="why">
+<p><strong>为什么值得 agent 开发者专门看一眼</strong>：Cogentic 是<strong>「多智能体 + 领域专家」这一架构的公开高水位案例</strong>，而且是那种传统上需要一位资深研究员花掉整个职业生涯的题目。</p>
+<p>更值得注意的是它的协作形态——和 Anthropic 的 Claude Conjectures 惊人地相似：<strong>一个协调 agent + 一群按需拉入的专家 agent，各自自组织地跑搜索，然后由人类学者做审校和验证</strong>。两家顶级实验室在同一天（12/17 与 12/18）、用几乎相同的架构、分别用在生物学和数学上。这已经不是巧合——<strong>「agent swarm + 人类验证」正在成为 AI for Science 的默认架构</strong>。</p>
+<p>可迁移的工程结论：<strong>agent 的产出上限往往不由模型能力决定，而由「验证闭环」是否存在决定</strong>。数学题目自带验证器（Lean / 形式化证明），生物学没有——所以 Anthropic 必须自建湿实验和基金，Google 在数学上却能立刻拿到可检查的成果。<em>你设计垂直 agent 时，先问「这个任务的验证信号从哪来」</em>，比问「用哪个模型」重要一个数量级。</p>
+</div>
+<p><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research 博客</a></p>
+</div>
+
+<div class="p0">
+<h3>5. OpenAI「Intelligent UI」：ChatGPT 不再返回 Markdown，而是为每个答案生成一套界面</h3>
+<p><span class="tag p0">P0</span><span class="tag">OpenAI</span><span class="tag">交互范式</span> <span class="tag">2026-12-18</span></p>
+
+<p>OpenAI 工程团队（Andrew Chen、Ethan Kay）公开了 ChatGPT 响应系统的最大一次改造：新增一个更有表达力的 <strong>response format</strong>，配套一套<strong>服务端编译器、客户端 runtime 和平台原生渲染器</strong>。官方原话是「自最初发布以来 ChatGPT 响应系统最大的一次更新」。</p>
+
+<p>效果是：模型会<strong>为这个特定问题设计一套界面</strong>。文章里的例子包括——解释星轨为什么弯曲时给一个曝光时间滑块；改文案时给并排 diff 视图并标注「改了什么」；教你拍手节奏时给分步教练组件；换算 7 个贝果配方时给一个能填数字的配方计算器；判断两人作息重叠时给两个时区的清醒时间轴；回顾训练记录时给一张可点选的跑步图表。</p>
+
+<div class="why">
+<p><strong>为什么这不只是「ChatGPT 变好看了」</strong>：这是把 <strong>「回答」从字符串变成了程序</strong>。模型输出的不再是一个文本 blob，而是一个可以被编译、渲染、交互的 UI 描述——而且这套东西横跨 ChatGPT 客户端与服务端 API。</p>
+<p>对 agent 开发者，有两个层次的意义：</p>
+<p><strong>① 交互层第一次成为模型能力的一部分。</strong>过去所有 agent 的「前端」都是人写的、模型只能填内容。现在模型可以自己决定「这个答案应该用什么形式呈现」。这对垂直 agent（数据看板、诊断工具、配置向导）的意义比通用聊天大得多。</p>
+<p><strong>② 架构上必然导出「服务端编译器 + 客户端 runtime」这一层。</strong>这是所有把富 UI 下发给客户端的系统都会遇到的工程题：谁来校验模型生成的 UI 描述？谁负责沙箱化（模型生成的界面可能包含按钮和表单）？谁在老客户端上做降级？<strong>OpenAI 把这套问题公开出来，等于把这份工程清单发给了所有要做 agent 前端的人</strong>——你大概率要重新读一遍自己的渲染层。</p>
+</div>
+<p><a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI 工程博客</a></p>
+</div>
+
+<div class="p1">
+<h3>6. Anthropic 开源 Rattle：一门可完全形式化验证的编程语言，为「LLM 写代码」时代设计</h3>
+<p><span class="tag p0">P0</span><span class="tag">Anthropic</span><span class="tag">形式化验证</span> <span class="tag">HN 541 分</span></p>
+<p>研究预览版，<strong>官方明确声明：不接受贡献、不做维护、未经安全审计，不应用于部署或验证不可信代码</strong>。</p>
+<p>Rattle 是一门 Rust 风格、依赖类型（dependently-typed）的语言，函数用 <code>requires</code> / <code>ensures</code> 契约注解，契约与证明写在 <strong>AnTT</strong>（内置的依赖类型论与证明助手）里。仓库含四块：语言本身与编译器、AnTT、x86 处理器与 Linux 进程的<strong>形式化模型</strong>（Lean 与 AnTT 双份）、以及示例。</p>
+<p>几个实证数字：<strong>已验证的 zlib 比未验证的最快库 libdeflate 还快约 1.5 倍</strong>（且连内联 AVX-512 汇编都被证明了）；一个验证过的光线追踪器，从实数物理一路证明到浮点、SIMD 与线程；Lean Mathlib 几乎全部（<strong>23 万条定理</strong>）翻译并检查通过；把 Alpöge 与 Claude 合作得到的广义黎曼猜想证明翻成 <strong>1.4 GB 的 AnTT 证明项</strong>并成功校验。目标指标是 debug 构建比 Rust 快 10 倍、增量构建从编辑到二进制 <strong>&lt;100 ms</strong>，并有完全自举、已验证的 O3 后端。</p>
+<div class="why">
+<p><strong>为什么它现在重要</strong>：Rattle 的 README 把动机说得很直白——<em>「当 LLM 写大部分代码时，程序的形式化验证是实现正确且安全的软件开发的关键技术」</em>。这条判断和今天另一条新闻形成闭环：Anthropic 同日发布的《Staying in the loop》量化出，研究者对自己 agent 行为的理解准确率只有 51%（随机基线 33%）。</p>
+<p><strong>但请保持清醒（主观判断）</strong>：这是研究预览，不是产品。Rattle 的成熟度远低于 Rust，且形式化验证的<em>人力成本</em>并未被 AI 显著降低——从「让 LLM 写代码」到「让 LLM 写可证明正确的代码」中间还隔着证明助手、契约设计、trusted base 的边界界定。真正值得关注的是它作为<strong>方向指示</strong>：Anthropic 押注「LLM 写代码的正确性问题最终要用形式化方法来兜底」，而这条路线一旦走通，会重塑整个 AI 编程工具链的竞争维度。</p>
+</div>
+<p><a href="https://github.com/anthropics/rattle">anthropics/rattle</a></p>
+</div>
+
+<div class="p1">
+<h3>7. SmolSwarm：让 9B 模型学会「协作」，4 个 agent 打赢 16 个 agent</h3>
+<p><span class="tag">Hugging Face</span><span class="tag">多智能体</span><span class="tag">自蒸馏</span> <span class="tag">2026-12-17</span></p>
+<p>Hugging Face 用一个极简配方：让 Qwen3.5-9B <strong>在自己成功的协作轨迹上做自蒸馏</strong>（self-distillation），然后放进最多 16 个 agent 的 swarm 里跑数学题。每个 agent 有自己的沙箱 Python 环境和一块共享留言板，<strong>没有层级、没有预设分工</strong>——它们自己决定怎么解、分享什么、要不要修正自己的答案。完整配方全部开源：SmolSwarm-9B 权重、训练数据集、训练评测代码，以及一个叫 <strong>Pi Swarm</strong> 的终端扩展。</p>
+<p>四个发现：</p>
+<ul>
+<li><strong>自蒸馏让小 swarm 更省 token</strong>：4 个后训练 agent 的准确率 ≈ 16 个基座 agent，token 消耗显著更低。</li>
+<li><strong>「训小、用大」可行</strong>：只在 4-agent 团队上训练，收益能外推到 16 个；在最难的 AoPS 题上，训练组与基座的差距拉大到 <strong>11.2 个百分点</strong>。</li>
+<li><strong>协作改善了「准确率–延迟」权衡</strong>：同 token 预算下 4 个协作 agent 打赢 1 个 agent，派生延迟快 <strong>2.4× 以上</strong>。</li>
+<li><strong>最好的解题者不一定是最好的队友</strong>（这条最有价值）：在<em>个体</em>解法上微调会提升单体准确率，却<strong>降低</strong>团队表现；只有训练在协作轨迹上，两者才同时提升。</li>
+</ul>
+<div class="why">
+<p><strong>「更好的解题者 ≠ 更好的队友」是今天整份日报里最该被抄进设计文档的一条。</strong></p>
+<p>它直接挑战了当前 agent 团队的主流构建方式：选最强的模型 + 最聪明的 prompt + 简单分工。SmolSwarm 证明<strong>单体优化目标与协作优化目标是不同的</strong>，用前者训练会污染后者。</p>
+<p>可操作的推论：如果你在做多 agent 编排，<strong>评测指标必须是「团队任务完成率」，不能是「每个 agent 的单体准确率」</strong>；而训练数据必须来自<em>真实的协作轨迹</em>（包含互相修正、包含失败后的恢复），不能是各自独立的解题记录。这也解释了为什么 Anthropic 在 multi-agent 治理那篇里强调「明确谁在这一步有决策权」——协作能力是被训练出来的，不是 prompt 出来的。</p>
+</div>
+<p><a href="https://huggingface.co/blog/smolswarm">HF 博客</a></p>
+</div>
+
+<div class="p1">
+<h3>8. Qwen4 harness adapters：一个 LoRA 打通三档 reasoning level，token 省 21%</h3>
+<p><span class="tag">Hugging Face</span><span class="tag">RL 训练</span><span class="tag">agent harness</span> <span class="tag">2026-12-18</span></p>
+<p>「Harness adapter」是 Hugging Face 提出的一类小权重：用 <strong>LoRA</strong> 在 agent harness（给模型提供 prompt 和工具的软件）内部、用 <strong>RL</strong> 训练出来，base model 全程冻结。它优化的不是「答得更好」，而是<strong>「在同样任务下少花 token、少调几次工具」</strong>。</p>
+<p>这次的 <code>Qwen4-35B-A3B-pi-adapted</code> 目标很明确：<strong>训一个 adapter 覆盖 low / high / xhigh 三档 reasoning level</strong>（此前每个 level 要单独训）。结果：在 SWE-bench Pro Hard 上，high effort 的 adapter 每个解出任务<strong>比基座模型在 low effort 下少用 21% 输出 token</strong>，而两者解题率都是 <strong>69.3%</strong>（avg@3）。</p>
+<p>过程中踩到的坑很有信息量：<strong>单一 reasoning level 训出的增益无法可靠迁移到其他 level</strong>。原因是 chat template 里有一句话会随 effort 变化地告诉模型「用多少力气」——只在某个 effort 下训练的 adapter 只见过那一个版本的指令。训练用 TRL 的 <code>AsyncGRPOTrainer</code>，数据是软件工程与终端任务（UltraTerminal 数据集）。</p>
+<div class="why">
+<p><strong>「训在 harness 里，而不是训在模型里」</strong>——这是 agent 时代训练范式的一个真实转折。</p>
+<p>过去微调一个模型，目标是「让它更会答题」。但 agent 的实际效率（token 数、工具调用次数、轮次数）由 <code>model × harness</code> 这个组合决定，而 harness 里的 prompt 模板、工具描述、上下文组织方式也在变——这意味着<strong>为某个 harness 训练的 adapter 是「绑在 harness 上的资产」</strong>，换 harness 就可能失效。</p>
+<p>HF 社区已经在建 <code>harness-adapter</code> 标签来共享这类资产。但要清醒看待其局限：模型只是<strong>学会了这个 harness 的最优打法</strong>，不等于泛化到所有 harness。你如果用的是自研 harness（大概率是），可以按这个方法自己训一个——这是今天最直接可落地的一条。</p>
+</div>
+<p><a href="https://huggingface.co/blog/qwen4-harness-adapters">HF 博客</a></p>
+</div>
+
+<hr class="divider">
+
+<h2>⚡ 小模型 &amp; 效率革命</h2>
+
+<div class="p0">
+<h3>1. OpenAI × Etched：模型给一块训练数据里没有的芯片，28 小时写出 97% roofline 的 kernel</h3>
+<p><span class="tag p0">P0</span><span class="tag">OpenAI</span><span class="tag">kernel 优化</span> <span class="tag">2026-12-18</span></p>
+
+<p>OpenAI 和 Etched 合作做了一件事：<strong>只给模型 Etched 的编程模型与架构文档</strong>（这套架构和编程环境<strong>不在模型的训练数据里</strong>），让它为一个 Kimi-K3 <strong>Gated MLA kernel</strong> 从零写实现并优化。结果：<strong>28 小时达到 roofline 的 97%</strong>，cosine similarity &gt; 0.999（roofline 是给定硬件算力与显存带宽下某负载的性能天花板）。</p>
+<p>更重要的是它在「已经被人优化过」的 kernel 上的表现：</p>
+<ul>
+<li><strong>Kimi-K3-2.8T</strong>：prefill 每卡吞吐提升 <strong>14.21%</strong>（30 小时），cosine similarity 仍 &gt; 0.999；</li>
+<li><strong>DeepSeek-V3.1 671B</strong> 的 decode：C=1 时 <strong>+27%</strong>，C=16 时 <strong>+49%</strong>，C=256 时 <strong>+116%</strong>，KL 散度均 ≤ 0.015；</li>
+<li><strong>Kimi KDA decode kernel</strong>（并发 8）：相对工程师基线 <strong>+21.25%</strong>。</li>
+</ul>
+<div class="why">
+<p><strong>这件事的真正分量在于「没有见过这块硬件」这个限定条件</strong>。过去 kernel 优化的瓶颈是稀缺的专家人力和厂商工程团队；现在，如果模型能在<strong>陌生硬件</strong>上 28 小时做到 97% roofline，那么「为特定硬件优化」从一个季度级的工程项目变成了一个<strong>可自动化的 overnight 任务</strong>。</p>
+<p>对 agent 基础设施的推论很直接：<strong>今天 agent 栈里凡是「人写 kernel / 调 CUDA / 手调算子」的地方，理论上都是模型可以接管的。</strong>这意味着 agent 的优化闭环可以覆盖到「自己所处的硬件」这一层，而不只是「自己所处的 prompt」。</p>
+<p><strong>但要注意边界（主观判断）</strong>：C=256 时 +116% 这个数字看着惊人，但 decode 阶段的加速在高并发下更大，说明它主要打的是<em>带宽利用</em>而非 FLOPs——这类优化对「MoE + 长上下文」负载收益明显，对「小模型 / 低并发」场景可能几乎无感。而且 28 小时的前提是「文档齐全 + 有明确的 measured feedback 回路」，离「让 agent 端到端搞定一整块新芯片」还有距离。</p>
+</div>
+<p><a href="https://openai.com/index/faster-inference-with-etched">OpenAI 博客</a></p>
+</div>
+
+<div class="p0">
+<h3>2. Gemini Helium：比 Hydrogen 少用 40%+ 输出 token，专攻「并行 subagent」与高吞吐场景</h3>
+<p><span class="tag p0">P0</span><span class="tag">Google</span><span class="tag">2026-12-18</span></p>
+<p>Google DeepMind 发布 Gemini Helium，定位是<strong>速度与效率优先</strong>的模型：相比 Gemini Hydrogen，<strong>输出 token 减少 40% 以上</strong>，<strong>实时编码成本最多降低 30%</strong>。面向复杂编码、多步工作流和高频日常任务。已在 Gemini API、Google AI Studio、Gemini App 与 Google Search 上线，同步上架 Vercel AI Gateway。</p>
+<div class="why">
+<p>Google 明确点名了一个使用场景：<strong>coding agents、parallel subagent tasks、high-volume automation</strong>——「适合做定向编辑、修 bug、UI 迭代和并行工具调用」。</p>
+<p>这与今天的头条恰好构成一组对照：<strong>闭源侧用「更少的 token 换同样的活」，开放侧用「更小的激活参数换同样的活」</strong>。两条路指向同一个终点——把 agent 的单位任务成本压到可大规模并行的高度。</p>
+<p>对做并行 subagent 架构的人，一个具体的提醒：<strong>40% 的 token 降幅在 fan-out 场景下是复利</strong>——10 路并行就是整体成本降 40%，不是降 4%。这可能比换模型更值得先算一遍账。</p>
+</div>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google 博客</a> · <a href="https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway">AI Gateway</a></p>
+</div>
+
+<div class="p0">
+<h3>3. arXiv「Prefix-Cache Thrashing」：agent 服务的稳定性悬崖，比想象中陡得多</h3>
+<p><span class="tag p0">P0</span><span class="tag">arXiv</span><span class="tag">Agent Serving</span><span class="tag">KV Cache</span> <span class="tag">2026-12-17</span></p>
+<p>这是一篇<strong>专门针对 multi-turn agent 服务</strong>的系统论文（191 页），结论对任何自建 agent 推理层的人都直接相关。</p>
+<p>问题：multi-turn agent 每轮都要重发不断变长的上下文，靠 GPU prefix cache 跳过重复 prefill。在 SGLang 和 vLLM 的 FCFS 调度下，<strong>1 分钟内涌入 200 个 session</strong> 会触发持续的 KV-cache thrashing，命中几乎归零（30/30 次 7B/8B 实验、8/8 次 48GB A40）：<strong>中位 session 延迟暴涨 20.8–35.4 倍，未缓存 prefill token 暴涨 9.5–25.9 倍</strong>。把 200 个 session 摊到 10 或 30 分钟也照样崩（A100 与 A40 全线），4×GPU TP4 32B 全部 8 次突发都丢命中。</p>
+<p>理论结论很硬：<strong>在 FCFS/LRU 排队模型下，稳定性阈值等于「全 miss 容量」，与命中成本无关</strong>——低于它后续请求能命中，高于它命中彻底消失、队列线性增长。实测恢复边界在 <strong>1.0055×</strong> 全 miss 速率。</p>
+<p>有效的缓解手段：<strong>限制并发 session 数</strong>（无损排队 30/30 次成功）是最优解，其次是丢弃（shedding）与暂停；<strong>「超载中途暂停」上限</strong>在 A100 / A40 / 4×TP4 32B 上全部恢复了命中。另一个反直觉的发现：<strong>「负载感知逃逸路由」会把 400 session 的突发级联到全部 4 个副本</strong>（中位延迟膨胀 13.7 倍），反而不如每副本各自设上限。</p>
+<div class="why">
+<p><strong>这条是今天最「不性感但最救命」的一条。</strong>它把一个所有自建 agent 服务的人都踩过、却很少被量化的问题——「一有流量尖峰，agent 服务就雪崩，而且重试加剧雪崩」——给出了精确的机理、精确的阈值和精确的解法。</p>
+<p><strong>今天就能做的三件事</strong>：</p>
+<p><strong>① 给你的 agent 服务设并发 session 上限</strong>，而不是让队列无限长。这是论文里 30/30 全成功的无损方案。</p>
+<p><strong>② 把「超载时暂停」加进过载保护</strong>，而不是只做排队——排队会一路堆到延迟爆炸。</p>
+<p><strong>③ 别信「智能负载均衡」在这种场景下一定更好</strong>：论文实测逃逸路由会把 400 个 session 级联打穿全部 4 个副本。某些情况下「笨」的分片 + 每分片硬上限反而更稳。</p>
+<p>另外注意论文里的一个定义：agent 的瓶颈<em>不是</em> FLOPs，而是<strong>KV cache 容量</strong>。这跟另一篇 PD Next 论文的观察一致——在长上下文多轮 agent 负载下，「有效 KV 容量而非 FLOPs 才是主要吞吐瓶颈」。</p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.29390">arXiv:2612.29390</a></p>
+</div>
+
+<div class="p0">
+<h3>4. arXiv「LACE」：低秩压缩会悄悄毁掉你的 agent 能力</h3>
+<p><span class="tag p0">P0</span><span class="tag">arXiv</span><span class="tag">模型压缩</span><span class="tag">Agent 能力评测</span> <span class="tag">2026-12-16</span></p>
+<p>低秩分解（LoRA 式权重压缩、activation 量化等）能显著降低 agent 的单次调用算力与显存，<strong>但它对 agent 能力的影响此前缺乏系统研究</strong>。这篇论文提出 LACE 评测框架，覆盖五项 agent 能力：workflow 生成、工具使用、复杂指令遵循、长上下文理解、交互式真实应用。</p>
+<p>结论：<strong>所有被测的低秩方法都让这五项能力退化</strong>，其中<strong>长上下文理解与交互式真实应用掉分最严重</strong>。行为层面的诊断很关键：<strong>压缩后的 agent 不会复用交互历史里已有的相关信息，并且在环境已经给出错误反馈的情况下仍然重复失败的行动</strong>。机制上，压缩改变了 query/key 投影，使<strong>注意力权重分布偏离完整模型</strong>；而如果在 decode 过程中把压缩 agent 的注意力权重往完整模型方向移动一半，任务进度就会提升。论文据此提出 <strong>AttnAlign</strong>——对齐注意力分布，不增加任何额外参数、也不增加推理时开销，即可恢复大部分性能。</p>
+<div class="why">
+<p><strong>这是给所有「想把 agent 模型再压一压」的人的一记警告。</strong></p>
+<p>传统评测（困惑度、通用 benchmark）会告诉你压缩模型「几乎无损」，但 agent 的失效方式<em>不是</em>「答得更差」，而是<strong>「忘了自己已经试过什么，于是反复踩同一个坑」</strong>——这是一个在离线 benchmark 上几乎看不到、但在真实长任务里致命的行为退化。</p>
+<p>换句话说：<strong>如果你压缩了一个 agent 模型，它的「单轮质量」可能没怎么掉，但它在 20 轮任务里的成功率会明显下降</strong>，因为它不再复用历史。评测时必须用长程任务、必须看行为轨迹，而不只是看分数。</p>
+<p>好消息是 AttnAlign 提示了一个几乎零成本的缓解方向：<strong>如果你的压缩方案能对齐注意力分布，损失可以拿回来</strong>——这给做量化/压缩工程的人留了一个明确的下一步。</p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.27611">arXiv:2612.27611</a></p>
+</div>
+
+<div class="p1">
+<h3>5. arXiv「ToolKV」：把工具调用的等待时间，变成 GPU 调度机会</h3>
+<p><span class="tag">arXiv</span><span class="tag">vLLM</span><span class="tag">2026-12-17</span></p>
+<p>Agent 在「模型推理」和「工具执行」之间交替：工具跑的时候，可复用的 KV cache 继续占着 GPU 显存，限制其他请求；把它 offload 出去，又会拖慢 agent 的下一轮。ToolKV 把 agent 的工具调用组织成<strong>可执行程序</strong>，用程序的演化结构预测「这份缓存什么时候会被用到」，用新追加的 prompt token 判断能有多少恢复量与计算重叠，并在工具实际执行时持续更新到达预测。它做两阶段恢复：工具执行期间做部分 bulk prefetch，suffix prefill 期间做逐层传输。在 vLLM 和 LMCache 上实现，<strong>相比 Continuum 把平均模型服务时间降低 34.1%–47.9%</strong>（四种到达率下）。</p>
+<div class="why">
+<p>和 Prefix-Cache Thrashing 放在一起看，这两篇构成了今天 agent serving 的完整图景：<strong>前缀缓存的「稳定性悬崖」（什么时候会崩、怎么防）</strong> + <strong>工具等待的「调度机会」（怎么把浪费的时间赚回来）</strong>。两篇都是系统层、都用了真实 serving stack（vLLM / SGLang / LMCache）验证。</p>
+<p>如果你的 agent 有大量外部工具调用（这几乎是所有生产 agent 的常态），ToolKV 的收益是直接的——<strong>你的用户现在正在为等待工具的时间付 GPU 租金</strong>。</p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.27994">arXiv:2612.27994</a></p>
+</div>
+
+<div class="p1">
+<h3>6. arXiv「Lossless but Meaningless」：隐式通信（KV cache / hidden state 直传）是幻觉</h3>
+<p><span class="tag">arXiv</span><span class="tag">AAAI 2027</span><span class="tag">多智能体</span><span class="tag">2026-12-17</span></p>
+<p>有一批工作让 LLM agent 通过<strong>隐式信号</strong>通信——直接传 KV cache、hidden state、embedding、fused cache，而不是文本——并报告了相比文本 multi-agent 系统和单 agent 的大幅加速与准确率提升。理由是「无损」直觉：连续状态保留了文本序列化丢弃的信息。</p>
+<p>这篇论文（AAAI 2027 接收）提出诊断工具 <strong>LCU（Latent Channel Utility）</strong>，用因果消融、可解码性、注意力利用率三个探针，从「可用信息」的角度严格检验。结论有两个 regime：</p>
+<ul>
+<li><strong>免训练的隐式通道是惰性的</strong>：消融或打乱它，准确率纹丝不动；其内容解码出来是<em>与问题无关的占位符</em>；接收方几乎不「注意」它。<strong>所谓「隐式协作」，实际上退化成了一个昂贵的单 agent。</strong></li>
+<li><strong>唯一携带可解码信息的通道是训练过的，但依然脆弱</strong>：在同一模型对内部，它的效果<strong>跨任务会变号</strong>；它<strong>从来没能超过「直接用更强的那个模型」</strong>；一旦给基线开 chain-of-thought，它表面上的增益就消失了。</li>
+</ul>
+<p>作者总结的规律：<strong>隐式通信只在「通道被训练为在接收方的空间里可解码」且「供体提供了接收方缺失的信息」时才有效。无损地传输激活值，不等于传输意义。</strong></p>
+<div class="why">
+<p><strong>这篇值得单独拎出来，因为它是对一整个热门方向的证伪性检验。</strong></p>
+<p>如果你正在考虑「把 agent A 的 hidden state 直接喂给 agent B」这类省 token 的优化，今天的答案是：<strong>大概率你只是在做一个更贵的单 agent。</strong>而且更扎心的是那个对照——<em>「直接用更强的模型」在所有测试里都赢了隐式通信</em>。</p>
+<p>注意它并未否定隐式通信的可能性（那条规律明确给出了成立条件），而是否定<strong>「免训练、无监督地用起来」这个当前被广泛采用的默认做法</strong>。这是一条非常清晰的 RAG 式的实证纪律：<em>先证明通道可解码，再谈它有用</em>。</p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.28783">arXiv:2612.28783</a></p>
+</div>
+
+<div class="p1">
+<h3>7. arXiv「ESPA」：1.6T 模型跑在 24GB 显存的笔记本上，748B 跑在 12GB 内存的手机上</h3>
+<p><span class="tag">arXiv</span><span class="tag">端侧推理</span> <span class="tag">2026-12-17</span></p>
+<p>ESPA 的核心洞察：<strong>把输入 token 切块、把模型权重摊到整个内存层级</strong>，而不是只依赖传统为大模型推理分配的显存资源。三项技术：<strong>LUMI</strong>（分层专家缓存引擎，让<em>超出设备原生显存</em>的模型仍能<strong>bit-exact</strong> 推理）、<strong>Log-Structured Context</strong>（增量缓存复用，消除重复的上下文处理）、<strong>FusedSearch</strong>（把多轮信息检索合并成一次有界操作，同时降低上下文开销与数据搬运量）。</p>
+<p>结果：<strong>1.6T 模型跑在 24GB GPU 的笔记本上，748B 模型跑在 12GB 内存的手机上</strong>，分别比既有本地系统大 <strong>2.1× 和 16×</strong>；解码比 oMLX 最快 <strong>15×</strong>；后续对话的首 token 延迟从 <strong>3 秒降到 0.1 秒以下</strong>；返回给模型的检索文本量减少 <strong>6.3×</strong>。同时通过沙箱化执行强制用户授权访问敏感数据。</p>
+<div class="why">
+<p>这是一个<strong>与头条互为印证</strong>的点：Mistral 5 Nano 说「95B 可以跑在单张 Hopper 上」，ESPA 说「1.6T 可以跑在 24GB 笔记本上、748B 可以跑在 12GB 手机上」。两者路径不同（MoE 低激活 vs 权重跨内存层级摊开 + 分层专家缓存），但指向同一个结论：</p>
+<p><strong>「本地能跑多大模型」这个问题，在 2026 年底被重新定义了——约束从显存容量变成了「内存层级之间的数据搬运效率」。</strong></p>
+<p>对做隐私敏感场景（医疗、法务、内部代码）的 agent 团队，这是今天最值得读的一篇：它给出的不只是 benchmark，而是「把 frontier 级别的模型能力放进用户自己设备」的具体路径（bit-exact 推理 + 沙箱授权）。<em>bit-exact 这点尤其重要——意味着本地执行不损失精度，不是近似。</em></p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.29160">arXiv:2612.29160</a></p>
+</div>
+
+<div class="p1">
+<h3>8. FreeToken + chonk.cpp：753B 单卡工作站，95B 单张 3090 跑出 107.9 tok/s</h3>
+<p><span class="tag">UC Berkeley</span><span class="tag">FlashML-org</span><span class="tag">社区</span><span class="tag">2026-12-18</span></p>
+<p><strong>FreeToken</strong>（FlashML-org，18,058 stars）把「数据中心级 MoE 服务」搬到桌面：<strong>753B 的 GLM-5.2 跑在单张工作站 GPU 上</strong>，35B 跑在 8GB 笔记本 GPU 上达到交互速度，284B 跑在游戏级桌面显卡上。路线是 <strong>bandwidth-adaptive execution</strong>（自适应带宽的执行调度）+ 边缘原生 MoE 服务，有报道称全程<strong>不做量化取巧</strong>。</p>
+<p><strong>chonk.cpp</strong>（V3sr，MIT）则更具体：把 <strong>Mistral 5 Nano（95B）塞进单张 RTX 3090（24GB）</strong>，跑出 <strong>107.9 tok/s</strong>。配置是 Ryzen 9 9950X3D2 + 64GB DDR5 + Windows 11，基线是 llama.cpp #35028。技术组合：CUDA MoE 热专家缓存、异步 PCIe 预取、紧凑 GDP3、MTP-2 rollback。数据点：Q8_0-MXFP4 + MTP-2 下 v1.1 的 prompt 处理速度比 v1 快 <strong>3.6–4.2×</strong>（4K/16K/32K 三档），32K 下 decode 从 67.63 提到 <strong>79.33 tok/s（+17.3%）</strong>；Q6_K 下 4K 混合散文 prefill 达 <strong>1,605 tok/s（2.55 秒 prefill）</strong>。</p>
+<div class="why">
+<p><strong>把这两条和头条放在一起，是今天最有冲击力的一组事实：</strong></p>
+<p>Mistral 官方说 95B 需要一张 Hopper；社区用一张二手 3090 就跑出 107.9 tok/s。这中间的差距不是「模型变小了」，而是<strong>推理栈的工程优化（热专家缓存、异步预取、投机解码回滚）能吃掉的效率红利远超预期</strong>。</p>
+<p><strong>对 agent 开发者的直接含义</strong>：<strong>「自托管一个接近前沿的 agent 模型」从今天起是一个可以今天下午就验证的选项</strong>。而这恰恰是 Anthropic 多智能体治理那篇论文里「共享资源打满」的另一面——<strong>自托管不只是省钱，它是解决多 agent 共享 API 配额问题的结构性方案</strong>。如果你今天就在为 GitHub / 模型 API 限额头疼，这条路值得认真评估。</p>
+<p>风险提示：chonk.cpp 只有 73 stars、6 次提交、4 个 fork，Windows-only，MIT 许可但项目极新；FreeToken 相对成熟但也是边缘项目。<strong>拿来做实验很好，别直接上生产。</strong></p>
+</div>
+<p><a href="https://github.com/FlashML-org/FreeToken">FlashML-org/FreeToken</a> · <a href="https://github.com/V3sr/chonk.cpp">V3sr/chonk.cpp</a></p>
+</div>
+
+<div class="p1">
+<h3>9. Meta Muse Glimmer 1.5：30B、Apache 2.0、1M+ 上下文，官方称可在 32GB 内存的机器上跑</h3>
+<p><span class="tag">Meta</span><span class="tag">开放权重</span><span class="tag">2026-12</span></p>
+<p>Meta Superintelligence Labs 发布 Muse Glimmer 1.5：<strong>30B（约 29.6B）dense causal transformer + 专用感知编码器</strong>，Apache 2.0 许可，原生支持图像与视频输入。相对 1.0 的改进：<strong>agentic 与编码能力更强</strong>、<strong>推理轨迹更短、工具调用序列更简洁</strong>（直接降低计算开销）、<strong>1M+ token 上下文</strong>（经扩展上下文训练强化），以及<strong>量化感知蒸馏 + 投机解码</strong>带来的更快本地推理。HF 上已有 BF16、GGUF、INT4、NVFP4 多种量化形态。</p>
+<div class="why">
+<p>和 Mistral 5 Nano 对比看，两者的 open-weight 定位完全不同：Mistral 5 Nano 是<strong>低激活 MoE 打「单位算力成本」</strong>，Muse Glimmer 1.5 是<strong>30B dense 打「本地可跑 + 工具调用链短」</strong>。</p>
+<p>「工具调用序列更简洁」这一条对 agent 尤其关键——<strong>agent 的真实成本大头往往不是模型推理，而是多轮工具调用带来的轮次膨胀</strong>。一个能把工具调用序列压短的模型，收益直接体现在端到端延迟和 token 账单上。配合 Apache 2.0 许可和 1M 上下文，它会是「长会话 + 私有代码库」类 agent 的一个合理候选。</p>
+</div>
+<p><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">HF 模型卡</a></p>
+</div>
+
+<div class="p1">
+<h3>10. arXiv：小模型「边干边学」的实测——0.8B–1.7B 到底能学会多少工具使用</h3>
+<p><span class="tag">arXiv</span><span class="tag">小模型</span> <span class="tag">2026-12-17</span></p>
+<p>端侧小模型遇到没见过的工具时，数据又发不出去重训，只能「边干边学」。论文构建了 1,200 个多轮工具使用任务（基于 BFCL 的工具但不用其题面），测了 6 个 0.8B–1.7B 模型在三种学习方式（自写笔记、检索样例、LoRA）下的学习潜力，并区分「是否已有完美反馈」。</p>
+<p>结论有三条很反直觉：</p>
+<ul>
+<li><strong>只有 fine-tuning 真正教会了什么</strong>，在未见过的练习型任务上最多提升 <strong>56 分</strong>——但在 BFCL 基准上收益急剧缩水。</li>
+<li><strong>用专家答案微调会让每个模型学会「没有合适工具也要调工具」</strong>，还顺带损失了推理模型的其他能力。</li>
+<li><strong>还不会做的模型必须直接给答案</strong>；已经会做的模型，从自己的成功轨迹里学习收益不低于给答案，而且不会伤到推理能力。</li>
+</ul>
+<div class="why">
+<p>「用专家答案微调会让模型学会硬调工具」是今天最有操作价值的一条。它精确指出了一个真实反模式：<strong>很多团队用「正确的工具调用轨迹」微调小模型，结果模型学会了「无论如何都要调个工具」——在工具不适用时也调</strong>，这在生产里会变成一连串昂贵的无效调用。</p>
+<p>以及那条分工原则：<strong>「还不会的」必须喂答案，「已经会的」喂自己的成功经验就行</strong>。这是一条非常干净的 on-policy / off-policy 分界线，可以直接写进你的数据构造流程。</p>
+</div>
+<p><a href="https://arxiv.org/abs/2612.28037">arXiv:2612.28037</a></p>
+</div>
+
+<hr class="divider">
+
+<h2>📡 广角扫描</h2>
+
+<div class="p2">
+<h4>· Gemini Titanium：frontier 级蓝红对抗，发现 Chromium 中 140 个此前未知的漏洞</h4>
+<p>Google 发布专门做前沿网络防御的 Gemini Titanium，报告了 <strong>140 个此前未知的 Chromium 漏洞</strong>，访问限于获批伙伴。这是把攻防能力模型化的公开尝试。<span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google 博客</a> · HN 741 分</span></p>
+</div>
+
+<div class="p2">
+<h4>· Anthropic 开源 circuit tracing，以及「expectations for the future」</h4>
+<p>Anthropic 同日发布开源电路追踪工具，并公开一篇关于模型能力预期边界的研究。两篇都指向同一个关切：<strong>在能力快速上移的过程中，理解能力本身正在成为稀缺品</strong>。<span class="src"><a href="https://www.anthropic.com/research/open-source-circuit-tracing">电路追踪</a> · <a href="https://www.anthropic.com/research/expectations-for-the-future">预期研究</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· OpenAI《Staying in the loop》：研究者对自己 agent 的理解，正确率只有 51%</h4>
+<p>OpenAI 量化了 agent 介入研究流程后的监督难题：<strong>Codex 做出的研究设计决策从 4 月到 11 月增长 16 倍，而同期流量只增长 8 倍</strong>（不含批量工作流）。研究者被问「你的 agent 刚才做了什么」时，对<em>他们自己评为最重要</em>的决策只有 <strong>51%</strong> 答对（随机基线 33%）。新入职者在回答「内部研究系统怎么运作」上，正确率反而低于资深员工。</p>
+<p><span class="src">这与今日 Agent 区的 Rattle 和 Anthropic 多智能体治理是同一条线索的不同切面。</span> <span class="src"><a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI 博客</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· Vercel：Agent Plugins 1.1 可移植 hooks + Workflow SDK 取消事件数上限</h4>
+<p>Agent Plugins 1.1 让插件作者把 <strong>hooks 与 skills、MCP server 配置一起打包</strong>，可在 ChatGPT、Codex、GitHub Copilot、Google Antigravity、Grok Build 等兼容客户端运行。Workflow SDK 新增 QuickJS runtime，用<strong>快照/恢复替代事件重放</strong>，Vercel 原有的 25,000 事件上限随之取消——官方明说这是为「事件不断累积、没有自然终点的 agent 类运行」准备的。<span class="src"><a href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents">Plugins 1.1</a> · <a href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run">Workflow SDK</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· LangChain raven-1：第一个「以整条 agent 轨迹为对象」的模型，5M 上下文，AI Gateway 上免费</h4>
+<p>raven-1 是 LangChain 的 <strong>trajectory model</strong>——决策模型直接吃下一整次 agent 运行（消息、工具调用、工具返回），而不是一次问答。5M token 上下文让它「整段吞下长跑」而不是分段判断。Vercel AI Gateway 上免费开放至 2026-12-31。<span class="src">与今日 ATIF v2.0 轨迹标准化是配套的两块拼图：<em>格式统一了，才谈得上用一个模型去评测这些轨迹</em>。</span> <span class="src"><a href="https://blog.langchain.com/raven-1-evaluating-agent-trajectories">LangChain 博客</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· Google「Model Specializer」：让领域专家自己在 1.5 小时内定制出可用模型</h4>
+<p>一个自主 agentic 系统：用户给出数据集路径和自然语言目标，系统推荐候选基座模型（Gemini Flash / Gemma / MedGemma），自动做<strong>数据校验与泄漏防护</strong>、在 SFT 与自动 prompt 优化之间自动路由。模拟评测中平均 <strong>约 5 轮对话、1.5 小时内</strong>完成端到端，最快约 45 分钟。论文同时点出了领域专家自行做原型的经典翻车方式：数据切分不当造成泄漏、优化到误导性指标。<span class="src"><a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Google Research</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· 监管三连：纽约州 DFS 征询消费级 agentic AI 意见；全球网安机构联合警告；EFF 推反 AI 摘要扩展</h4>
+<p>纽约州金融服务监管局就「面向消费者的 agentic AI」公开征询行业意见；全球网络安全机构联合发布声明，警告 agentic AI 服务带来的<strong>权限提升与供应链风险</strong>（Industrial Cyber 报道）；EFF 呼吁 Google 允许用户一键关闭搜索中的 AI，并推出可移除 Google / Bing AI 摘要的浏览器扩展。<span class="src">对 agent 开发者的直接含义：<strong>「权限最小化 + 供应链可审计」正在从 best practice 变成监管预期</strong>，今天做的架构决定会变成明年的合规项。</span> <span class="src"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">TechCrunch：Anthropic 要控速，华尔街押注加速</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· 中文社区：36B 国产具身模型推理成本不到 7 分钱；24 小时 AI 自主科研系统完全开源</h4>
+<p>量子位报道：一个 36B 国产具身模型刷新榜单并免费开放 API，<strong>推理成本不到 7 分钱</strong>，主打跨本体跨任务零样本泛化；另一篇是<strong>完全开源的 24 小时 AI 自主科研系统</strong>，可在真实科研流程中自主运行；MiniMax 则发布了由 40 位专家共创的金融 AI「终极考卷」测试集。<span class="src"><a href="https://www.qbitai.com/2026/12/517829.html">36B 具身模型</a> · <a href="https://www.qbitai.com/2026/12/517821.html">自主科研系统</a> · <a href="https://www.qbitai.com/2026/12/517972.html">MiniMax 金融考卷</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· 方法论警示：Hamel Husain《Lies, Damned Lies, and AI Benchmarks》</h4>
+<p>HN 460 分的长文，拆解 AI 基准测试在哪些地方系统性误导决策者。<span class="src">今天两个相关案例：SmolSwarm 证明「单体准确率」与「团队准确率」是不同目标（LACE/ATIF 都指向同一件事），以及 HF 那篇第三方评估者名录——<strong>72 家评估机构中仅 31 家拿到过发布前访问权，其中 25 家总部在美英</strong>。</span> <span class="src"><a href="https://hamel.dev/blog/posts/benchmarks/">原文</a> · <a href="https://huggingface.co/blog/mapping-evaluation-ecosystem">HF 评估生态地图</a></span></p>
+</div>
+
+<div class="p2">
+<h4>· GitHub Trending 信号：agent 工具链在整体「工作流化」</h4>
+<p>当日趋势榜里 <code>mattpocock/skills</code>、<code>google-gemini/gemini-skills</code>、<code>anthropics/claude-plugins-official</code>、<code>obra/superpowers</code>、<code>openai/plugins</code>、<code>garrytan/gstack</code> 集体霸榜；<code>anomalyco/opencode</code>（Rust 编写的开源 coding agent）、<code>davidondrej/cloudroom</code>（云端 agent 沙箱）、<code>akitaonrails/ai-memory</code>（agent CLI 长期记忆与跨厂商交接）紧随其后。<span class="src">值得注意的两个新项目：<code>ranxianglei/billion-context</code>（面向数十亿 token 长会话的上下文压缩插件，声称 100K 上下文够用）和 <code>marcin-titkin/dynamic-engram-engine</code>（离线 MoE 推理引擎，在 Intel N100 的 6–10W 边缘 CPU 上跑 35B–57B 模型、零 swap）。</span></p>
+</div>
+
+<hr class="divider">
+
+<h2>💭 深度思考</h2>
+
+<div class="insight">
+<h3>洞察一：今天最被低估的，是「模型开始优化自己所处的硬件栈」这条线</h3>
+
+<p>把今天几件事并排放：<strong>OpenAI 让模型给一块训练数据里没有的芯片写 kernel，28 小时做到 97% roofline</strong>；<strong>Mistral 与 NVIDIA 联合预训练 Mistral 5</strong>；<strong>chonk.cpp 用社区 patch 把 95B Nano 塞进单张 3090 跑出 107.9 tok/s</strong>；<strong>FreeToken 让 753B 上单卡工作站</strong>；<strong>ESPA 让 1.6T 上 24GB 笔记本、748B 上 12GB 手机</strong>；<strong>量子位报道的国产大模型反过来优化国产芯片</strong>。</p>
+
+<p>这六件事分属三个层次——<em>模型预训练协同</em>、<em>模型自动写 kernel</em>、<em>社区与厂商的推理栈优化</em>——而今天它们首尾相接地出现在同一批新闻里。这不是巧合。</p>
+
+<p><strong>我的判断（主观）</strong>：过去两年行业的注意力集中在「模型能做什么」，接下来两年的瓶颈会转移到「<strong>模型跑在什么上面、以及谁负责把它调到最优</strong>」。当能力足够强时，Marginal 收益不再来自换一个更大的模型，而来自把现有模型在<em>你实际使用的那块硬件上</em>调优——而这件事正在变成可委托给 agent 的任务。</p>
+
+<p><strong>对 agent 开发者的 actionable 建议</strong>：不要把你的推理栈当成「买来的黑盒」。至少做到三件事：<strong>(a) 用 SGLang / vLLM / llama.cpp 的现成调优基线，不要用默认配置</strong>；<strong>(b) 如果你在自托管，把「换量化格式 / 换 kernel 实现」当成一次正常的迭代</strong>（chonk.cpp 的 3.6–4.2× prompt 提速就来自这类工程）；<strong>(c) 如果你在用闭源 API，把「模型会不会自己变快」纳入规划</strong>——今天 Google 和 OpenAI 都在同一个赛道上推进，而这直接决定你的成本曲线会不会自己往下掉。</p>
+</div>
+
+<div class="insight">
+<h3>洞察二：agent 的下一个战场是「轨迹」，不是「prompt」</h3>
+
+<p>今天有五件事同时指向同一个对象——agent 运行时留下的那条记录：</p>
+<ul>
+<li><strong>Google + Harbor 发布 ATIF v2.0</strong>，把轨迹格式标准化（并发现 5 种 cache-write token、6 种 tool error 的命名冲突）；</li>
+<li><strong>Google 自己在 Agents CLI 2.0 和 Agent Command Center 里用 ATIF</strong>，并接进了 Kaggle Benchmarks；</li>
+<li><strong>LangChain 的 raven-1</strong> 把整条轨迹当作模型的输入对象，5M 上下文；</li>
+<li><strong>Qwen4 harness adapters</strong> 在 harness 内部用 RL 训练，直接优化「每任务 token 数与工具调用次数」；</li>
+<li><strong>SmolSwarm</strong> 用自蒸馏训练协作能力，并证明「单体最优 ≠ 团队最优」。</li>
+</ul>
+
+<p>而 <strong>Anthropic 的多智能体治理</strong>提供了另一半证据：轨迹同时也是失败模式的记录簿——GitHub 限流被 23/24 小时打满、规则堆积、一个 agent 下线工具另一个正在用、错误结论在 agent 间级联传播。它给的解法是<strong>「有针对性的规定性指令」而非激励设计</strong>。</p>
+
+<p><strong>我的判断（主观）</strong>：<strong>prompt 是 agent 的输入契约，轨迹才是 agent 的资产。</strong>今天 ATIF 把格式统一了、raven-1 让轨迹可以被一个模型直接消费、harness adapter 让轨迹可以反哺训练——这三件事凑齐之后，「我的 agent 运行数据」就从日志变成了<strong>可复用、可训练、可审计、可跨 harness 迁移的核心资产</strong>。而那些没在存轨迹的团队，会发现自己连「模型又变强了但我的 agent 没变好」这件事都诊断不了。</p>
+
+<p><strong>对 agent 开发者的 actionable 建议</strong>：</p>
+<p><strong>① 今天就把轨迹导出成 ATIF</strong>（哪怕只是写个转换器），别等 harness 换了再后悔。<strong>② 评测必须用长程任务、且看行为轨迹而非只看分数</strong>——LACE 已经证明压缩后的 agent 会「忘了自己试过什么」而重复踩坑，这在离线分数上完全看不出来。<strong>③ 多 agent 编排要按「团队完成率」训练和评测</strong>，别用单体准确率（SmolSwarm 的核心结论）。<strong>④ 共享资源要设硬性配额并明确决策权</strong>，别指望 agent 之间互相礼让（Anthropic 的 GitHub 限流案例）。<strong>⑤ 想省 token 的「隐式通信」优化，先证明通道可解码</strong>——LCU 的结论是免训练的隐式通道大概率只是个昂贵的单 agent。</p>
+</div>
+
+<hr class="divider">
+
+<h2>📚 延伸阅读</h2>
+
+<ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano &amp; Flash 官方公告</a> — 开放权重前沿的一次实质性推进，务必读定价与许可证部分</li>
+<li><a href="https://huggingface.co/blog/aimlapi/mistral-5-flash-vs-nano">HF：Mistral 5 Flash vs Nano — When Does the More Expensive Model Cost Less?</a> — 选型前先算这笔账</li>
+<li><a href="https://www.anthropic.com/research/multi-agent-governance">The political economy of multi-agent governance</a> — 五种集体失败 + 「规定优于激励」的实验结论</li>
+<li><a href="https://www.anthropic.com/conjectures">Claude Conjectures</a> — 数千 agent 做生物学的公开方法论（genome gazing、mgdb connector、1 亿美元基金）</li>
+<li><a href="https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html">ATIF v2.0 规范解读</a> + <a href="https://atif.harborframework.com">规范站</a> + <a href="https://github.com/harbor-framework/harbor">Harbor 仓库</a></li>
+<li><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Cogentic 数学进展</a> — 「多智能体 + 人类验证」架构的高水位案例</li>
+<li><a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a> — 服务端编译器 + 客户端 runtime + 原生渲染器的工程拆解</li>
+<li><a href="https://arxiv.org/abs/2612.29390">Prefix-Cache Thrashing</a> — agent 服务的稳定性悬崖与并发上限（191 页，系统层必读）</li>
+<li><a href="https://arxiv.org/abs/2612.27611">Uncovering the Agentic Cost of Low-Rank Compression</a> — 压缩为何会毁掉 agent 能力，以及 AttnAlign 怎么救</li>
+<li><a href="https://arxiv.org/abs/2612.28783">Lossless but Meaningless</a> — 对隐式通信的证伪式检验（AAAI 2027）</li>
+<li><a href="https://arxiv.org/abs/2612.29160">ESPA</a> — 1.6T 上笔记本、748B 上手机的全内存层级推理</li>
+<li><a href="https://github.com/anthropics/rattle">anthropics/rattle</a> — 可完全形式化验证的编程语言（研究预览，官方声明未审计）</li>
+<li><a href="https://huggingface.co/blog/smolswarm">SmolSwarm</a> — 「更好的解题者不一定是更好的队友」</li>
+<li><a href="https://huggingface.co/blog/qwen4-harness-adapters">Qwen4 harness adapters</a> — 在 harness 里做 RL 训练的一个完整配方</li>
+</ul>
+
+<hr class="divider">
+
+<div class="footer">
+AI 前沿日报 · 2026年12月19日 · 采集窗口 2026-12-16 12:00 → 12-19 00:00 UTC<br>
+生成于 Hermes Agent cron 任务 · 多源并行采集 + 二轮深读 32 个一手源 · 约 1,050 条原始条目筛选为 27 条<br>
+<span class="src">Reddit 本期采集失败（反爬 + 备用索引过期），arXiv 部分查询返回 0 条，均已在开头如实标注</span>
+</div>
+
+</body>
+</html>
