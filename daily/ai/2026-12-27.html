@@ -44,7 +44,7 @@ code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 0.9
 <div class="meta">
 <b>今日采集：</b>46 个官方 RSS 源（窗口内有更新 8 个 / 32 条）· Anthropic sitemap + 研究/新闻列表页逐篇核对 <code>datePublished</code> · 19 组 Google News 查询（243 条）· arXiv 9 组串行补跑（169 篇，另 9 组并发被限流部分）· GitHub Trending 6 个语言榜（84 仓）+ API 搜索 7 组（75 仓）· Hacker News 20 组查询（两轮约 121 条）· HF Daily Papers API（220 篇）· HF 社区博客 36 篇 · 官网列表页直抓 13 源 · 累计原始条目 <b>约 1050</b> 条，筛出 <b>20</b> 条进入正文。<br>
 <b>时间窗：</b>2026-12-24 12:00 UTC → 2026-12-27 00:00 UTC（约 60 小时）。12-25 与 12-26 两期未出刊，本期一并补齐。<br>
-<b>采集备注：</b>Reddit 本轮基本失灵（<code>old.reddit</code> RSS 与 JSON 均被反爬拦截），Reddit 维度缺失；arXiv 首次并发查询被限流返回 0，已用<b>串行 + 加长 timeout</b> 补回。Anthropic 的 sitemap <code>lastmod</code> 依旧不可信（多篇 lastmod 是今日但实际为旧文），本刊所有 Anthropic 条目均已逐篇打开核对 <code>Published</code> 字段，并按真实日期标注。
+<b>采集备注：</b>Reddit 本轮缺失，原因是<b>两个叠加问题</b>——① 补采脚本里 Reddit worker 有一个参数 bug（把 url 字符串当 tuple 解包，10 个 subreddit 全部抛异常），已定位并修复；② 修复后重测发现 reddit.com 对本机已基本全量反爬（<code>.json</code> 与 <code>.rss</code> 均返回 189KB Web UI HTML 或空 body），主脚本仅从 r/LocalLLaMA 拿到 1 条。<b>故 Reddit 维度本期基本缺失，未用其他来源顶替</b>。arXiv 首次并发查询被限流返回 0，已用<b>串行 + 加长 timeout</b> 补回。Anthropic 的 sitemap <code>lastmod</code> 依旧不可信（多篇 lastmod 是今日但实际为旧文），本刊所有 Anthropic 条目均已逐篇打开核对 <code>Published</code> 字段，并按真实日期标注。
 </div>
 
 <h2>🔥 今日头条</h2>
