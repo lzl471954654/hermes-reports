@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI产业链美股收盘与A股映射早报 | 2026年12月30日</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #1a1d2e;
+    --border: #2a2d3e;
+    --text: #e1e4ed;
+    --text-secondary: #8b8fa3;
+    --green: #00c853;
+    --red: #ff3d4f;
+    --blue: #448aff;
+    --orange: #ff9100;
+    --gold: #ffd740;
+    --purple: #b388ff;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; padding:24px; max-width:960px; margin:0 auto; line-height:1.6; }
+  .header { text-align:center; padding:32px 0 24px; border-bottom:1px solid var(--border); margin-bottom:32px; }
+  .header h1 { font-size:28px; font-weight:700; margin-bottom:8px; }
+  .header .date { color:var(--text-secondary); font-size:15px; }
+  .header .tag { display:inline-block; background:var(--blue); color:#fff; padding:4px 14px; border-radius:20px; font-size:13px; margin-top:12px; }
+
+  .section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:20px; }
+  .section h2 { font-size:20px; font-weight:700; margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section h2 .icon { font-size:24px; }
+  .section h2 .note { margin-left:auto; font-size:12px; color:var(--text-secondary); font-weight:400; }
+
+  .index-row { display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.04); }
+  .index-row:last-child { border-bottom:none; }
+  .index-name { font-weight:600; font-size:15px; }
+  .index-value { text-align:right; }
+  .index-price { font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .index-change { font-size:14px; margin-left:8px; font-variant-numeric:tabular-nums; }
+  .up { color:var(--green); }
+  .down { color:var(--red); }
+  .flat { color:var(--text-secondary); }
+
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:680px) { .two-col { grid-template-columns:1fr; } }
+
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; color:var(--text-secondary); font-weight:500; padding:8px 12px; border-bottom:1px solid var(--border); font-size:13px; }
+  td { padding:9px 12px; border-bottom:1px solid rgba(255,255,255,0.04); font-variant-numeric:tabular-nums; }
+  tr:last-child td { border-bottom:none; }
+  .stock-name { font-weight:600; }
+  .stock-symbol { color:var(--text-secondary); font-size:12px; margin-left:4px; }
+  td.num { text-align:right; }
+  th.num { text-align:right; }
+
+  .news-item { padding:12px 0; border-bottom:1px solid rgba(255,255,255,0.04); }
+  .news-item:last-child { border-bottom:none; }
+  .news-tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:11px; font-weight:600; margin-right:8px; vertical-align:2px; }
+  .tag-bullish { background:rgba(0,200,83,0.15); color:var(--green); }
+  .tag-bearish { background:rgba(255,61,79,0.15); color:var(--red); }
+  .tag-neutral { background:rgba(255,145,0,0.15); color:var(--orange); }
+  .tag-blue { background:rgba(68,138,255,0.15); color:var(--blue); }
+  .news-item p { margin-top:5px; font-size:13.5px; color:#b9c0d0; }
+
+  .mapping-table td:first-child { font-weight:600; white-space:nowrap; }
+  .comment { font-size:13px; color:var(--text-secondary); }
+
+  .highlight { background:rgba(68,138,255,0.08); padding:14px 16px; border-radius:8px; border-left:3px solid var(--blue); margin:16px 0; font-size:14px; }
+  .highlight.warn { background:rgba(255,145,0,0.07); border-left-color:var(--orange); }
+  .highlight.risk { background:rgba(255,61,79,0.07); border-left-color:var(--red); }
+
+  .disclaimer { text-align:center; color:var(--text-secondary); font-size:12px; padding:24px 0; border-top:1px solid var(--border); margin-top:32px; }
+  .badge { display:inline-block; background:var(--gold); color:#000; padding:1px 8px; border-radius:4px; font-size:11px; font-weight:700; margin-left:6px; }
+  .badge.blue { background:var(--blue); color:#fff; }
+  .badge.red { background:var(--red); color:#fff; }
+  .badge.purple { background:var(--purple); color:#12081f; }
+  .cal { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:10px; margin-top:6px; }
+  .cal-i { background:rgba(255,255,255,0.03); border:1px solid var(--border); border-radius:9px; padding:11px 13px; font-size:13px; }
+  .cal-i b { display:block; color:var(--gold); font-size:12.5px; margin-bottom:3px; }
+  .kv { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid rgba(255,255,255,0.05); font-size:13.5px; }
+  .kv:last-child { border-bottom:none; }
+  .kv span { color:var(--text-secondary); }
+  .kv b { font-variant-numeric:tabular-nums; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🌐 AI产业链美股收盘与A股映射早报</h1>
+  <div class="date">2026年12月30日（周三）| 覆盖 12月29日（周二）美股收盘</div>
+  <div class="tag">AI产业链 · 美股映射 · A股前瞻</div>
+</div>
+
+<!-- ===== 核心结论 ===== -->
+<div class="section">
+  <h2><span class="icon">🎯</span>今日核心结论</h2>
+  <div class="highlight">
+    <strong>🔑 一句话：</strong>美股<strong>连续第二个交易日收跌</strong>，AI交易再遭冲击——但这次杀跌的三个原因全部<strong>不在AI基本面</strong>：①<strong>Google两款Gemini 4模型代码被窃</strong>（业界首例AI模型源码失窃，FBI已介入调查）引发"AI安全"叙事；②<strong>10年美债收益率升破5%</strong>（5.064%），高估值成长股被利率压制；③<strong>《AI芯片出口管制现代化法案》</strong>在特朗普不签字的情况下自动成法，中概科技链承压。纳指 <span class="down">-0.61%</span>，<strong>SOX 费城半导体 -1.94%</strong> 领跌，<strong>美光单日 -4.54%</strong> 为全场最弱。
+  </div>
+  <div class="highlight warn">
+    <strong>⚠️ 关键错位（今日最重要线索）：</strong><strong>美股跌的，恰好是 A股昨天涨的；美股涨的，恰好是 A股昨天没涨的。</strong>美股杀的是<strong>存储 + 半导体设备 + AI硬件Beta</strong>（美光 -4.54%、Teradyne -3.40%、Ichor -5.37%、ACM Research -2.88%）；而 A股 12/29 领涨的恰恰是<strong>光模块CPO（源杰 +6.10%、中际旭创 +3.60%、天孚 +3.15%）、国产算力（海光 +4.48%）、网络安全（锐捷 +12.34%、恒为 +10.03%）</strong>。美股<strong>唯一逆势走强的是网络安全</strong>（Okta +4.99%、Palo Alto +1.52%、CrowdStrike +1.48%），与 A 股昨日的网络安全主线<strong>方向一致</strong>。
+  </div>
+  <div class="highlight">
+    <strong>🇨🇳 A股映射（今日 12/30 预判）：</strong>结论是<strong>结构性分化，而非全面杀跌</strong>。①<strong>存储链是最大压力源</strong>——美光 -4.54% + 机构确认 NAND 合约价<strong>四季度见顶、明年Q1转跌 0%–5%</strong>，兆易创新/江波龙/佰维存储今日承压最大；②<strong>光模块CPO韧性最强</strong>——海外光链（Coherent -1.51%、Lumentum -1.04%、Ciena -0.50%）跌幅<strong>显著小于</strong>半导体，且 A 股有<strong>独立的涨价实锤逻辑</strong>（800G涨10%、1.6T涨25%–30%），具备脱钩基础；③<strong>网络安全是今日最确定的方向</strong>——美股映射 + 公安部刑侦局通报"银企直联遭AI攻击"，中美同向；④<strong>今日晚间最大变量</strong>是<strong>北京时间今晚 22:00 美联储12月会议纪要</strong>（19位委员中8位主张2027年加息3次，高于市场预期的2次），这将决定 A 股周四早盘的定价。
+  </div>
+</div>
+
+<!-- ===== 美股三大指数 ===== -->
+<div class="section">
+  <h2><span class="icon">📊</span>美股三大指数收盘 <span class="note">12/29（周二）· 连续第二日收跌</span></h2>
+  <div class="index-row">
+    <span class="index-name">纳斯达克综合 IXIC</span>
+    <span class="index-value">
+      <span class="index-price">24,936.33</span>
+      <span class="index-change down">-0.61%</span>
+      <span class="badge red">AI交易再遭冲击</span>
+    </span>
+  </div>
+  <div class="index-row">
+    <span class="index-name">标普500 SPX</span>
+    <span class="index-value">
+      <span class="index-price">7,393.40</span>
+      <span class="index-change down">-0.34%</span>
+    </span>
+  </div>
+  <div class="index-row">
+    <span class="index-name">道琼斯工业 DJI</span>
+    <span class="index-value">
+      <span class="index-price">50,455.94</span>
+      <span class="index-change down">-25.98 点 / -0.05%</span>
+      <span class="comment">最抗跌</span>
+    </span>
+  </div>
+  <div class="index-row">
+    <span class="index-name">费城半导体 SOX</span>
+    <span class="index-value">
+      <span class="index-price">9,634.80</span>
+      <span class="index-change down">-1.94%</span>
+      <span class="badge red">全市场最弱主线</span>
+    </span>
+  </div>
+  <div class="index-row">
+    <span class="index-name">VIX 恐慌指数</span>
+    <span class="index-value">
+      <span class="index-price">15.55</span>
+      <span class="index-change up">+0.78%</span>
+      <span class="comment">温和抬升，未失控</span>
+    </span>
+  </div>
+  <div class="index-row">
+    <span class="index-name">美债 10Y 收益率</span>
+    <span class="index-value">
+      <span class="index-price">5.064%</span>
+      <span class="index-change up">+2 bp（升破5%）</span>
+      <span class="badge red">本轮下跌的核心压制</span>
+    </span>
+  </div>
+
+  <div style="margin-top:16px;">
+    <div class="kv"><span>2026 年内涨跌幅</span><b>标普 <span class="up">+8.00%</span> ｜ 纳指 <span class="up">+7.29%</span> ｜ 道指 <span class="up">+4.98%</span> ｜ SOX <span class="up">+36.02%</span></b></div>
+    <div class="kv"><span>距 52 周高点（10/06）</span><b class="down">标普 -5.44% ｜ 纳指 -9.65% ｜ 道指 -7.16%（高点 8/05）</b></div>
+    <div class="kv"><span>SOX 距 52 周高点（06/22）</span><b class="down">-34.16%（半导体是本轮跌得最惨的主线）</b></div>
+    <div class="kv"><span>美债 2Y / 30Y</span><b>4.889% ／ 5.484%（曲线长端抬升最明显）</b></div>
+    <div class="kv"><span>标普500 年内四连涨纪录</span><b class="up">有望延续至 2026 年（2007年以来最长）</b></div>
+  </div>
+</div>
+
+<!-- ===== AI产业链个股 ===== -->
+<div class="two-col">
+  <div class="section">
+    <h2><span class="icon">🧠</span>AI算力芯片 <span class="note">全线承压</span></h2>
+    <table>
+      <tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr>
+      <tr><td><span class="stock-name">NVIDIA</span><span class="stock-symbol">NVDA</span></td><td class="num">140.11</td><td class="num down">-1.23%</td></tr>
+      <tr><td><span class="stock-name">Micron</span><span class="stock-symbol">MU</span></td><td class="num">712.35</td><td class="num down">-4.54% 🔥</td></tr>
+      <tr><td><span class="stock-name">Broadcom</span><span class="stock-symbol">AVGO</span></td><td class="num">397.98</td><td class="num down">-1.52%</td></tr>
+      <tr><td><span class="stock-name">AMD</span><span class="stock-symbol">AMD</span></td><td class="num">476.95</td><td class="num down">-1.48%</td></tr>
+      <tr><td><span class="stock-name">台积电</span><span class="stock-symbol">TSM</span></td><td class="num">342.59</td><td class="num down">-1.56%</td></tr>
+      <tr><td><span class="stock-name">ARM</span><span class="stock-symbol">ARM</span></td><td class="num">179.79</td><td class="num down">-3.92% 🔥</td></tr>
+      <tr><td><span class="stock-name">Intel</span><span class="stock-symbol">INTC</span></td><td class="num">57.50</td><td class="num down">-1.61%</td></tr>
+      <tr><td><span class="stock-name">Marvell</span><span class="stock-symbol">MRVL</span></td><td class="num">159.62</td><td class="num down">-1.41%</td></tr>
+      <tr><td><span class="stock-name">Super Micro</span><span class="stock-symbol">SMCI</span></td><td class="num">26.34</td><td class="num down">-1.46%</td></tr>
+      <tr><td><span class="stock-name">高通</span><span class="stock-symbol">QCOM</span></td><td class="num">163.08</td><td class="num down">-0.81%</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;">美光单日 -4.54% 领跌全场：叠加 NAND 合约价<strong>四季度见顶、Q1 转跌</strong>的机构确认，存储链从"AI Beta"切换为<strong>周期定价</strong>。ARM -3.92% 次之。</div>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🛠️</span>半导体设备 / 封测 <span class="note">跌幅更深</span></h2>
+    <table>
+      <tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr>
+      <tr><td><span class="stock-name">Ichor</span><span class="stock-symbol">ICHR</span></td><td class="num">27.29</td><td class="num down">-5.37% 🔥</td></tr>
+      <tr><td><span class="stock-name">Teradyne</span><span class="stock-symbol">TER</span></td><td class="num">220.31</td><td class="num down">-3.40%</td></tr>
+      <tr><td><span class="stock-name">Cohu</span><span class="stock-symbol">COHU</span></td><td class="num">38.25</td><td class="num down">-3.63%</td></tr>
+      <tr><td><span class="stock-name">FormFactor</span><span class="stock-symbol">FORM</span></td><td class="num">71.81</td><td class="num down">-3.05%</td></tr>
+      <tr><td><span class="stock-name">Veeco</span><span class="stock-symbol">VICR</span></td><td class="num">125.81</td><td class="num down">-2.89%</td></tr>
+      <tr><td><span class="stock-name">ACM Research</span><span class="stock-symbol">ACMR</span></td><td class="num">36.13</td><td class="num down">-2.88%</td></tr>
+      <tr><td><span class="stock-name">Amkor</span><span class="stock-symbol">AMKR</span></td><td class="num">30.24</td><td class="num down">-2.94%</td></tr>
+      <tr><td><span class="stock-name">Lam Research</span><span class="stock-symbol">LRCX</span></td><td class="num">181.22</td><td class="num down">-2.53%</td></tr>
+      <tr><td><span class="stock-name">ASML</span><span class="stock-symbol">ASML</span></td><td class="num">1,375.28</td><td class="num down">-1.91%</td></tr>
+      <tr><td><span class="stock-name">Applied Materials</span><span class="stock-symbol">AMAT</span></td><td class="num">298.04</td><td class="num down">-1.96%</td></tr>
+      <tr><td><span class="stock-name">KLA</span><span class="stock-symbol">KLAC</span></td><td class="num">139.43</td><td class="num down">-1.64%</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;">设备链是全场杀跌最狠的分支（Ichor -5.37%、Teradyne -3.40%）。12月单月 ACMR -23.5%、AMKR -18.2%、VICR -14.2%、TER -11.4% —— <strong>设备端已经在交易"晶圆厂扩产减速"</strong>，这是对 A 股北方华创/中微/拓荆的直接负面映射。</div>
+  </div>
+</div>
+
+<div class="two-col">
+  <div class="section">
+    <h2><span class="icon">🔗</span>光模块 / 光器件 <span class="note">跌幅显著小于半导体</span></h2>
+    <table>
+      <tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr>
+      <tr><td><span class="stock-name">Ciena</span><span class="stock-symbol">CIEN</span></td><td class="num">264.99</td><td class="num down">-0.50% ✅</td></tr>
+      <tr><td><span class="stock-name">Lumentum</span><span class="stock-symbol">LITE</span></td><td class="num">626.93</td><td class="num down">-1.04% ✅</td></tr>
+      <tr><td><span class="stock-name">Coherent</span><span class="stock-symbol">COHR</span></td><td class="num">248.20</td><td class="num down">-1.51% ✅</td></tr>
+      <tr><td><span class="stock-name">Arista</span><span class="stock-symbol">ANET</span></td><td class="num">232.72</td><td class="num down">-0.84%</td></tr>
+      <tr><td><span class="stock-name">Celestica</span><span class="stock-symbol">CLS</span></td><td class="num">228.64</td><td class="num up">+0.21%</td></tr>
+      <tr><td><span class="stock-name">Flex</span><span class="stock-symbol">FLEX</span></td><td class="num">87.39</td><td class="num up">+2.39% ✅</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;"><strong>这是今日 A 股最值得注意的"抗跌"信号</strong>：光链跌幅（Ciena -0.50%、Lumentum -1.04%）<strong>不到</strong>半导体设备（-3%~-5%）的一半，而 A 股光模块有独立的<strong>涨价实锤</strong>逻辑（800G现货涨10%、1.6T涨25%–30%）。光模块具备<strong>脱钩基础</strong>。</div>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">☁️</span>AI应用 / 云计算 / 安全 <span class="note">软件走强、安全领涨</span></h2>
+    <table>
+      <tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr>
+      <tr><td><span class="stock-name">Okta</span><span class="stock-symbol">OKTA</span></td><td class="num">242.50</td><td class="num up">+4.99% 🔥</td></tr>
+      <tr><td><span class="stock-name">Palantir</span><span class="stock-symbol">PLTR</span></td><td class="num">208.53</td><td class="num up">+0.83%</td></tr>
+      <tr><td><span class="stock-name">Palo Alto</span><span class="stock-symbol">PANW</span></td><td class="num">507.71</td><td class="num up">+1.52% 🔥</td></tr>
+      <tr><td><span class="stock-name">CrowdStrike</span><span class="stock-symbol">CRWD</span></td><td class="num">263.13</td><td class="num up">+1.48%</td></tr>
+      <tr><td><span class="stock-name">IBM</span><span class="stock-symbol">IBM</span></td><td class="num">284.51</td><td class="num up">+0.97%</td></tr>
+      <tr><td><span class="stock-name">Microsoft</span><span class="stock-symbol">MSFT</span></td><td class="num">461.84</td><td class="num down">-0.41%</td></tr>
+      <tr><td><span class="stock-name">Amazon</span><span class="stock-symbol">AMZN</span></td><td class="num">273.99</td><td class="num down">-0.02%</td></tr>
+      <tr><td><span class="stock-name">Meta</span><span class="stock-symbol">META</span></td><td class="num">722.07</td><td class="num down">-0.97%</td></tr>
+      <tr><td><span class="stock-name">Alphabet</span><span class="stock-symbol">GOOGL</span></td><td class="num">285.55</td><td class="num down">-1.59%</td></tr>
+      <tr><td><span class="stock-name">Oracle</span><span class="stock-symbol">ORCL</span></td><td class="num">115.26</td><td class="num down">-2.08%</td></tr>
+      <tr><td><span class="stock-name">Anthropic</span><span class="stock-symbol">ANT</span></td><td class="num">150.34</td><td class="num down">-2.48%</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;">软件 ETF IGV <span class="up">+0.43%</span> 逆势收涨。Dan Ives：<strong>"2027年是 AI 用例和变现从试点走向生产的年份"</strong>，看多微软/Palantir/苹果/CrowdStrike/亚马逊。网络安全 ETF BUG 创 52 周新高、年内翻倍。</div>
+  </div>
+</div>
+
+<div class="two-col">
+  <div class="section">
+    <h2><span class="icon">⚡</span>算力基建 / 电力 / 服务器</h2>
+    <table>
+      <tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr>
+      <tr><td><span class="stock-name">Eaton</span><span class="stock-symbol">ETN</span></td><td class="num">333.16</td><td class="num down">-0.87%</td></tr>
+      <tr><td><span class="stock-name">Vertiv</span><span class="stock-symbol">VRT</span></td><td class="num">183.45</td><td class="num down">-2.20%</td></tr>
+      <tr><td><span class="stock-name">PWR</span><span class="stock-symbol">PWR</span></td><td class="num">669.21</td><td class="num flat">+0.01%</td></tr>
+      <tr><td><span class="stock-name">Dell</span><span class="stock-symbol">DELL</span></td><td class="num">357.18</td><td class="num down">-0.13%</td></tr>
+      <tr><td><span class="stock-symbol">HPE</span><span class="stock-symbol">HPE</span></td><td class="num">49.10</td><td class="num down">-1.64%</td></tr>
+      <tr><td><span class="stock-name">Synopsys</span><span class="stock-symbol">SNPS</span></td><td class="num">419.66</td><td class="num down">-0.18%</td></tr>
+      <tr><td><span class="stock-name">Cadence</span><span class="stock-symbol">CDNS</span></td><td class="num">279.02</td><td class="num up">+0.22%</td></tr>
+      <tr><td><span class="stock-name">CoreWeave</span><span class="stock-symbol">CRWV</span></td><td class="num">56.46</td><td class="num down">-2.30%</td></tr>
+      <tr><td><span class="stock-name">Nebius</span><span class="stock-symbol">NBIS</span></td><td class="num">91.11</td><td class="num down">-2.93%</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;">neocloud 继续失血（CRWV -2.30%、NBIS -2.93%），电力设备小幅回调。EDA（SNPS/CDNS）几乎不动，说明<strong>杀跌集中在"卖铲子的半导体"，而非"买铲子的软件/设计"</strong>。</div>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🌏</span>中概 / 商品 / 汇率</h2>
+    <table>
+      <tr><th>资产</th><th class="num">最新</th><th class="num">变动</th></tr>
+      <tr><td>纳斯达克中国金龙 KWEB</td><td class="num">21.68</td><td class="num down">-1.63%</td></tr>
+      <tr><td>阿里巴巴 BABA</td><td class="num">81.68</td><td class="num down">-1.90%</td></tr>
+      <tr><td>京东 JD</td><td class="num">26.69</td><td class="num down">-2.68%</td></tr>
+      <tr><td>拼多多 PDD</td><td class="num">88.15</td><td class="num down">-1.33%</td></tr>
+      <tr><td>小鹏 XPEV</td><td class="num">9.31</td><td class="num up">+2.65%</td></tr>
+      <tr><td>WTI 原油（2月）</td><td class="num">$78.72</td><td class="num down">-1.46%</td></tr>
+      <tr><td>COMEX 黄金</td><td class="num">$3,555.30</td><td class="num down">-1.33%</td></tr>
+      <tr><td>美元指数 DXY</td><td class="num">106.77</td><td class="num up">+0.35%</td></tr>
+      <tr><td>比特币 BTC</td><td class="num">$48,041</td><td class="num down">-1.89%</td></tr>
+      <tr><td>恒生指数（12/29）</td><td class="num">22,496.09</td><td class="num up">+0.50%</td></tr>
+      <tr><td>恒生科技指数（12/29）</td><td class="num">3,512.56</td><td class="num up">+0.48%</td></tr>
+    </table>
+    <div class="comment" style="margin-top:12px;">中概普跌与《AI芯片出口管制现代化法案》自动成法直接相关。油价/黄金同步回落，"地缘+避险"溢价消退 —— 对 A 股输入性通胀压力下降是好事。</div>
+  </div>
+</div>
+
+<!-- ===== 盘后动态 ===== -->
+<div class="section">
+  <h2><span class="icon">🌙</span>盘后重大动态 &amp; 隔夜要闻</h2>
+
+  <div class="news-item">
+    <span class="news-tag tag-bearish">🔓 核心事件</span>
+    <strong>谷歌两款 Gemini 4 模型代码被窃——业界首例 AI 模型源码失窃案</strong>
+    <p>攻击者于 <strong>12月24日、25日</strong>利用员工凭证漏洞侵入云端测试环境，窃取 <strong>Gemini 4 Hydrogen</strong> 与 <strong>Gemini 4 Carbon</strong> 的代码副本（代码权重尚未确认是否涉及）。谷歌已在 <strong>12/29 提交 8-K</strong> 披露，<strong>FBI 已介入调查</strong>。Alphabet 股价 <span class="down">-1.59%</span>，带动整个科技板块走弱。对 A 股的含义：<strong>利好网络安全（攻击面扩大）、利空"AI模型即护城河"的叙事</strong>，但对算力需求本身无影响。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-bearish">📉 利率压制</span>
+    <strong>10年美债收益率升破5%，美联储12月会议纪要今晚公布</strong>
+    <p>10Y 报 <strong>5.064%</strong>（+2bp），30Y 报 5.484%，2Y 报 4.889%。美联储12月已<strong>加息25bp至 4.00%–4.25%</strong>，点阵图分歧明显：<strong>19位委员中8位主张2027年加息3次</strong>（市场共识为2次）。SimCorp 首席 <strong>Melissa Brown</strong>："我看不到 rally 所需的基础条件已经到位。" CNY 财联社口径：<strong>今晚 22:00（北京时间）</strong>公布纪要——这是 A 股周四早盘最大外部变量。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-bearish">🚫 出口管制</span>
+    <strong>特朗普不签《AI芯片出口管制现代化法案》，但该法案将不经签署自动成法</strong>
+    <p>众议院以 <strong>331-0</strong> 全票通过，限制行政部门向中国出售先进 AI 芯片并施压盟友配合。特朗普称不签署"没必要"且"严重损害中美关系"。结果是<strong>法案照样生效</strong>。直接后果：中概科技股承压（BABA -1.90%、JD -2.68%、KWEB -1.63%），并强化了"AI供应链脱钩"叙事。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-blue">💾 存储拐点</span>
+    <strong>NAND 合约价四季度见顶，明年Q1转跌 0%–5%；DRAM 涨幅收敛</strong>
+    <p>市场人士确认 <strong>NAND 合约价预计今年Q4见顶，Q1 起下跌 0%–5%</strong>；兆易创新确认利基型 DRAM 涨幅收敛、SLC NAND 供应短缺未显著缓解。叠加美光单日 <span class="down">-4.54%</span>，存储链从"AI需求Beta"正式切换为<strong>周期股定价</strong>。同日传<strong>三星、SK海力士拟暂停扩产、转向产线升级</strong>（若落地则是中期利好）。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-bullish">🚀 英伟达新牌</span>
+    <strong>英伟达研发 2 万亿参数旗舰级 Nemotron 模型，预计2027年末发布</strong>
+    <p>预训练研究员 George Grigorev 透露：总参数约 <strong>2 万亿</strong>、激活参数 <strong>1000 亿</strong>（稀疏 MoE 架构），定位开放权重前沿模型。叠加此前 Nemotron 4 Super 吞吐提升 5 倍，这是<strong>对英伟达"卖铲子"逻辑的直接强化</strong>——模型更大 → 算力需求更大 → 对 A 股光模块/服务器/电源链是中期需求支撑。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-bullish">🛡️ 安全主线</span>
+    <strong>美国众议院 AI 安全听证会今日召开，马斯克等五大科技 CEO 出席</strong>
+    <p>作证方包括 OpenAI CEO 奥尔特曼、马斯克（SpaceX）、黄仁勋（英伟达）等。这是"AI 监管风向"可能转变的窗口。同时<strong>公安部刑侦局</strong>通报：近日黑客借助 AI 攻击全球金融系统，多家支付机构<strong>银企直联业务端口遭入侵</strong> —— <strong>中美安全主线形成明确共振</strong>。Coinbase 圣诞被黑损失约 <strong>8,600 万美元</strong>，BTIG 下调其目标价 29%。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-bullish">📰 A股自身催化</span>
+    <strong>光模块"涨价实锤" + 上海"攀峰"计划 + 三笔AI硬件扩产大单</strong>
+    <p>①<strong>800G 光模块涨价10%、1.6T涨价25%–30%</strong>，多家厂商确认（此前"砍单"传闻已被中际旭创澄清，行业叙事从"需求是否还在"翻转为<strong>"量价齐升"</strong>）；②上海出台智能经济方案，实施前沿模型<strong>"攀峰"计划</strong>攻关十万亿参数级基础模型，加大算力券/模型券支持；③<strong>超颖电子拟70.4亿投建泰国AI算力高阶PCB二期</strong>、<strong>TCL中环子公司拟82亿投建12英寸硅片</strong>、<strong>生益科技子公司拟68.8亿投建高性能覆铜板</strong>。④截至11月底全国日均 Token 调用量超 1200 万亿，较年中翻倍。</p>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag tag-neutral">🌍 地缘 / 其他</span>
+    <strong>美国对古巴实施"精确打击"；Waymo 获准在宾夕法尼亚运营；量子计算股逆势</strong>
+    <p>特朗普称美军周一凌晨对古巴无人机与导弹项目实施<strong>"精确打击"</strong>，多国政府谴责（市场反应温和，油价反而跌1.46%）。Waymo 获准在宾夕法尼亚州启动运营。<strong>量子计算逆势走强</strong>：SoundHound <span class="up">+5.10%</span>、Rigetti <span class="up">+3.23%</span>、IonQ 盘前 <span class="up">+6%</span>（1月4日纳入标普中盘400）。</p>
+  </div>
+</div>
+
+<!-- ===== 本周日历 ===== -->
+<div class="section">
+  <h2><span class="icon">📅</span>本周关键日程（风险时点）</h2>
+  <div class="cal">
+    <div class="cal-i"><b>12/30（周三）今日</b>A股开盘承接美股二连跌；<strong style="color:var(--gold)">今晚 22:00 北京时间 美联储12月会议纪要</strong>；美众议院 AI 安全听证会</div>
+    <div class="cal-i"><b>12/31（周四）</b><strong style="color:var(--gold)">美股 2026 年最后交易日</strong>（1/1 周五新年休市）<br>年末最后一批结账效应</div>
+    <div class="cal-i"><b>1/4（周一）</b>IonQ 正式纳入标普中盘400；美股恢复正常交易日节奏<br>新年行情开启</div>
+    <div class="cal-i"><b>贯穿全年</b><strong style="color:var(--gold)">AI芯片出口管制法案已生效</strong>，中国先进制程/AI芯片采购持续受限</div>
+    <div class="cal-i"><b>进行中</b>美债10Y站上5%后的估值消化期；SimCorp：<strong>看不到"圣诞老人行情"的基础条件</strong></div>
+    <div class="cal-i"><b>2027 展望</b>高盛预计超大规模数据中心2027 capex超 <strong>1.4万亿美元（+58%）</strong>；摩根大通预警2028年初资本开支增速大幅放缓</div>
+  </div>
+</div>
+
+<!-- ===== A股映射 ===== -->
+<div class="section">
+  <h2><span class="icon">🇨🇳</span>A股映射与前瞻（12月30日）</h2>
+
+  <div class="highlight">
+    <strong>📌 总体判断：</strong><strong>"美股跌存储与设备、A股涨光模块与国产算力"——这个错位决定了今日 A 股大概率是结构分化而非普跌。</strong>12/29 美股 SOX -1.94%（美光 -4.54%、设备链 -3%~-5.37%），而 A 股 12/29 却全线收红（沪指 +0.25%、深成指 +0.42%、创业板指 +0.23%、科创50 +0.38%，两市成交 1.16 万亿放量 299 亿，超 3400 股上涨）。<strong>这意味着 A 股昨日的上涨是"内生驱动"（CPO涨价实锤、上海攀峰计划、国产GPU发布、公安部AI安全催化），而非跟随美股</strong>——因此美股今日的下跌对 A 股的杀伤力<strong>被昨日的强势部分抵消</strong>，但昨日涨幅越大、今日获利了结压力也越大。
+  </div>
+
+  <h3 style="font-size:16px;margin:20px 0 10px;color:var(--text);">A 股 AI 产业链昨日表现（12/29 收盘）</h3>
+  <table class="mapping-table">
+    <tr>
+      <th>方向</th><th class="num">代表个股（12/29 涨跌）</th><th>美股映射逻辑</th>
+    </tr>
+    <tr>
+      <td>🔴 存储 / 半导体设备</td>
+      <td class="num">江波龙 <span class="flat">-0.08%</span>、佰维存储 <span class="down">-1.61%</span>、中微公司 <span class="down">-0.91%</span>、拓荆科技 <span class="down">-1.93%</span>、沪硅产业 <span class="down">-2.14%</span>、兆易创新 <span class="up">+1.17%</span></td>
+      <td>美光 <span class="down">-4.54%</span>、Ichor <span class="down">-5.37%</span>、TER <span class="down">-3.40%</span>、ACMR <span class="down">-2.88%</span> + NAND 合约价 Q4 见顶/ Q1 转跌 —— <strong>今日最大压力源，"存储/设备"是首选回避方向</strong></td>
+    </tr>
+    <tr>
+      <td>🟢 光模块 / 光器件</td>
+      <td class="num">源杰科技 <span class="up">+6.10%</span>、中际旭创 <span class="up">+3.60%</span>、天孚通信 <span class="up">+3.15%</span>、新易盛 <span class="up">+2.04%</span>、光迅科技 <span class="up">+1.31%</span>、太辰光 <span class="up">+0.84%</span>、仕佳光子 <span class="down">-0.72%</span></td>
+      <td>海外光链 CIEN <span class="down">-0.50%</span>、LITE <span class="down">-1.04%</span>、COHR <span class="down">-1.51%</span> —— <strong>跌幅远小于半导体</strong>，且 A 股有独立涨价实锤逻辑（800G +10%、1.6T +25%~30%）。<strong>今日最具"脱钩"资格的分支，但需警惕昨日涨幅后的获利回吐</strong></td>
+    </tr>
+    <tr>
+      <td>🟢 网络安全 / AI安全</td>
+      <td class="num">锐捷网络 <span class="up">+12.34%</span>、慧为智能 <span class="up">+15.86%</span>、恒为科技 <span class="up">+10.03%</span>、紫光股份 <span class="up">+7.16%</span>、胜蓝股份 <span class="up">+5.75%</span></td>
+      <td>Okta <span class="up">+4.99%</span>、PANW <span class="up">+1.52%</span>、CRWD <span class="up">+1.48%</span> + 公安部刑侦局通报银企直联遭 AI 攻击 + 谷歌模型代码失窃 —— <strong>中美唯一同向共振的主线，今日确定性最高</strong></td>
+    </tr>
+    <tr>
+      <td>🟢 国产算力 / 芯片设计</td>
+      <td class="num">紫光国微 <span class="up">+5.49%</span>、海光信息 <span class="up">+4.48%</span>、澜起科技 <span class="up">+2.18%</span>、芯原股份 <span class="up">+2.25%</span>、圣邦股份 <span class="up">+2.49%</span>、寒武纪 <span class="up">+0.18%</span>、中科曙光 <span class="up">+3.19%</span></td>
+      <td>出口管制法案落地 <strong>对国产替代是利空中的利好</strong>（倒逼自主可控）；摩尔线程发布 MTT S6000 及国产"庐山"工程；高盛看多 2027 capex 1.4万亿美元。<strong>与美股脱钩度最高</strong></td>
+    </tr>
+    <tr>
+      <td>🟡 PCB / 覆铜板</td>
+      <td class="num">沪电股份 <span class="up">+1.52%</span>、生益科技 <span class="up">+0.99%</span>、深南电路 <span class="up">+0.79%</span>、胜宏科技 <span class="down">-0.53%</span></td>
+      <td>超颖电子 70.4 亿泰国 AI 算力 PCB 二期 + 生益科技 68.8 亿覆铜板项目 —— <strong>产业资本开支是"内生的"，不依赖美股情绪，但美股PCB链（AMAT/TER）走弱会压制短线情绪</strong></td>
+    </tr>
+    <tr>
+      <td>🟡 AI服务器 / 交换机</td>
+      <td class="num">浪潮信息 <span class="up">+2.94%</span>、浪潮软件 <span class="up">+2.98%</span>、光环新网 <span class="up">+1.26%</span></td>
+      <td>ANET <span class="down">-0.84%</span>、CRWV <span class="down">-2.30%</span>、NBIS <span class="down">-2.93%</span>、DELL <span class="down">-0.13%</span> —— <strong>美股 neocloud 与服务器链偏弱，A股高位股今日或受压</strong></td>
+    </tr>
+    <tr>
+      <td>🟡 AI应用 / 软件</td>
+      <td class="num">同花顺 <span class="down">-0.83%</span>、金山办公 <span class="down">-1.72%</span>、海天瑞声 <span class="flat">-0.02%</span></td>
+      <td>美股软件 IGV <span class="up">+0.43%</span> 逆势收涨，Dan Ives 看多 2027 AI 变现落地 —— <strong>A 股应用昨日已在调整，今日有跟随修复空间，但弹性弱于硬件</strong></td>
+    </tr>
+    <tr>
+      <td>⚪ 其他市场（参考）</td>
+      <td class="num">恒生指数 <span class="up">+0.50%</span>、恒生科技 <span class="up">+0.48%</span>、纳斯达克中国金龙 <span class="down">-1.63%</span>、BABA <span class="down">-1.90%</span>、JD <span class="down">-2.68%</span></td>
+      <td>港股逆势收红（联想、华虹等 AI 相关股强势），但美股中概普跌，源于出口管制法案生效 —— <strong>对港股科技/中概短线偏空</strong>，也会间接压制 A 股科技情绪（但国产替代方向相反受益）</td>
+    </tr>
+  </table>
+
+  <div class="highlight warn">
+    <strong>🎯 今日操作框架（12/30 A股）：</strong>
+    <ul style="margin:8px 0 0 18px; font-size:14px;">
+      <li><strong>指数：震荡为主，下跌空间有限</strong>。昨日 A 股已放量 1.16 万亿且 3400 股上涨，赚钱效应在；美股二连跌但 VIX 仅 15.55、并非系统性风险，预计沪指窄幅震荡（-0.5%~+0.5%）。</li>
+      <li><strong>回避：存储 + 半导体设备</strong>。美光 -4.54% + NAND 见顶拐点 + 设备链集体 -3%~-5.37%，这是今日最确定的方向性压力。兆易、江波龙、佰维、北方华创、中微、拓荆短期需消化外盘映射。</li>
+      <li><strong>重点观察：光模块能否抗住</strong>。海外光链跌幅只有半导体的一半，且 A 股有涨价实锤的独立逻辑。若中际旭创/新易盛今日<strong>低开后收复</strong>，说明"内生逻辑 &gt; 外盘情绪"，可作为 AI 硬件 Beta 修复的确认信号；若<strong>高开低走</strong>，则是昨日获利盘主导，减仓。</li>
+      <li><strong>进攻：网络安全 + 国产算力</strong>。网络安全是中美共振（Okta +4.99%、公安部通报），国产算力受益于出口管制倒逼自主可控（海光、紫光国微、寒武纪）。这两个方向昨日已启动，今日若能延续放量则主线成立。</li>
+      <li><strong>事件驱动：量子计算</strong>。IonQ 1/4 纳入标普中盘400、盘前 +6%，可关注国内量子概念映射（国盾量子等），但属于事件交易、非趋势。</li>
+      <li><strong>今日晚间最大变量</strong>：22:00 美联储纪要。若确认"2027加息3次"，明日 A 股成长股整体承压、高股息/红利受益；若确认"两次加息"，则利空出尽。</li>
+    </ul>
+  </div>
+
+  <div class="highlight risk">
+    <strong>⚠️ 风险提示（务必重视）：</strong>
+    <ul style="margin:8px 0 0 18px; font-size:14px;">
+      <li><strong>利率是本轮下跌的第一推手，不是AI基本面</strong>。10Y 突破 5% 且 2Y 逼近 2026 年高点（4.889%），NewEdge Wealth  Cameron Dawson："如果 2 年期创新高，说明美联储的加息次数不止两次"——这是对全球成长股估值的持续压制，与 AI 需求无关，但杀伤力可能更大。</li>
+      <li><strong>SOX 已距 6 月高点 -34.16%</strong>，而 2026 年内仍 +36.02% —— 半导体从"单边上涨"进入"高波动双向博弈"。设备链 12 月单月 ACMR -23.5%、AMKR -18.2%，趋势明显走坏，不宜按"超跌反弹"对待。</li>
+      <li><strong>存储是真正的周期拐点</strong>，不是情绪。NAND 合约价四季度见顶、Q1 转跌 0%–5% 已获市场确认；兆易创新自己也承认 DRAM 涨幅收敛。存储链的"AI 永动机"叙事正在被证伪。</li>
+      <li><strong>AI 模型代码失窃打开新的监管风险</strong>。谷歌事件是业界首例，FBI 已介入；叠加今晚美国众议院 AI 安全听证会（马斯克、奥尔特曼、黄仁勋等出席），"AI 安全监管"正在成为科技股的新风险因子——这对 A 股网络安全是主题利好，但对"AI 应用"是估值折价因子。</li>
+      <li><strong>地缘不可忽视</strong>：美军对古巴实施"精确打击"，多国谴责。虽然市场反应温和（油价反跌1.46%），但年末流动性稀薄、地缘消息对风险资产是放大器。</li>
+      <li><strong>交易结构提示</strong>：年末最后两个交易日（12/30、12/31），A 股同样面临跨年资金博弈与获利了结双重压力；美股 12/31 是 2026 年最后一个交易日，1/1 休市，节前效应会放大波动。</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2><span class="icon">🌏</span>全球其他市场 &amp; 盘前快照（12/30 亚洲盘）</h2>
+  <table>
+    <tr><th>资产</th><th class="num">最新</th><th class="num">变动</th><th>备注</th></tr>
+    <tr><td>日经225（12/29）</td><td class="num">60,755.81</td><td class="num up">+1.35%</td><td>12/30 早盘 -0.22%</td></tr>
+    <tr><td>韩国 KOSPI（12/29）</td><td class="num">5,238.44</td><td class="num up">+1.93%</td><td>12/30 早盘 <span class="down">-1.79%</span>，跟随美股科技</td></tr>
+    <tr><td>台湾加权</td><td class="num">—</td><td class="num flat">—</td><td>台积电 ADR -1.56%</td></tr>
+    <tr><td>标普500期货 ES</td><td class="num">—</td><td class="num down">-0.10%</td><td>12/29 盘后微跌</td></tr>
+    <tr><td>纳指期货 NQ</td><td class="num">—</td><td class="num down">-0.10%</td><td>12/29 盘后微跌</td></tr>
+    <tr><td>道指期货</td><td class="num">+8 点</td><td class="num flat">+0.02%</td><td>几乎持平</td></tr>
+    <tr><td>恒生指数期货</td><td class="num">22,435</td><td class="num down">-0.27%</td><td>前收 22,496</td></tr>
+    <tr><td>美元指数 DXY</td><td class="num">106.77</td><td class="num up">+0.35%</td><td>避险+鹰派双双支撑</td></tr>
+    <tr><td>COMEX 黄金</td><td class="num">$3,555.30</td><td class="num down">-1.33%</td><td>避险溢价回落</td></tr>
+    <tr><td>WTI 原油（2月）</td><td class="num">$78.72</td><td class="num down">-1.46%</td><td>缓解通胀担忧</td></tr>
+  </table>
+</div>
+
+<div class="disclaimer">
+  <p>⚠️ 免责声明：本报告基于公开信息（Yahoo Finance v8 API、东方财富行情 API、CNBC、Bloomberg、Reuters、财联社、财联社早报等）整理，仅供研究参考，不构成任何投资建议。市场有风险，投资需谨慎。</p>
+  <p style="margin-top:4px;">数据截止：2026-12-29 美股收盘 / 2026-12-29 A股收盘 / 2026-12-30 08:45 北京时间 | 生成时间：2026-12-30 亚洲盘前</p>
+</div>
+
+</body>
+</html>
