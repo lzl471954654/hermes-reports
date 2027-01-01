@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>港股收盘总结 · AI产业链深度版 | 2026年12月24日（周四）</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#c9d1d9;--dim:#8b949e;
+  --green:#3fb950;--red:#f85149;--blue:#58a6ff;--purple:#bc8cff;--orange:#d2991d;--teal:#39c5cf}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.68;padding:24px;max-width:1240px;margin:0 auto}
+h1{font-size:1.95em;background:linear-gradient(135deg,var(--green),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px}
+.subtitle{color:var(--dim);font-size:.86em;margin-bottom:20px}
+.index-row{display:flex;gap:13px;margin-bottom:20px;flex-wrap:wrap}
+.index-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:15px 20px;flex:1;min-width:224px}
+.index-card .name{font-size:.8em;color:var(--dim);margin-bottom:3px}
+.index-card .price{font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums}
+.index-card .chg{font-size:.95em;margin-top:2px;font-variant-numeric:tabular-nums}
+.index-card .extra{font-size:.76em;color:var(--dim);margin-top:6px}
+.green{color:var(--green)} .red{color:var(--red)} .orange{color:var(--orange)} .blue{color:var(--blue)}
+.section{margin-bottom:30px}
+.stitle{font-size:1.16em;font-weight:600;color:var(--blue);border-left:3px solid var(--blue);padding-left:12px;margin-bottom:13px}
+.stitle.p{color:var(--purple);border-left-color:var(--purple)}
+.stitle.o{color:var(--orange);border-left-color:var(--orange)}
+.stitle.g{color:var(--green);border-left-color:var(--green)}
+.stitle.t{color:var(--teal);border-left-color:var(--teal)}
+table{width:100%;border-collapse:collapse;font-size:.875em}
+thead th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);color:var(--dim);font-weight:500;font-size:.79em;letter-spacing:.4px}
+thead th.num{text-align:right}
+tbody td{padding:6.5px 10px;border-bottom:1px solid rgba(48,54,61,.5)}
+tbody td.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody td.range{font-size:.83em;color:var(--dim);font-variant-numeric:tabular-nums}
+tbody tr:hover{background:rgba(88,166,255,.04)}
+tbody tr.up td:first-child{box-shadow:inset 3px 0 0 var(--green)}
+tbody tr.down td:first-child{box-shadow:inset 3px 0 0 var(--red)}
+.code{font-family:"SF Mono","Fira Code",monospace;color:var(--dim);font-size:.81em}
+.nm{font-weight:600}
+.box{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:15px 19px;margin-bottom:14px}
+.box.warn{border-left:3px solid var(--orange)}
+.box.good{border-left:3px solid var(--green)}
+.box.info{border-left:3px solid var(--blue)}
+.box.p{border-left:3px solid var(--purple)}
+.box.t{border-left:3px solid var(--teal)}
+.box.red{border-left:3px solid var(--red)}
+.box h4{font-size:.95em;margin-bottom:6px;color:var(--text)}
+.box p{font-size:.88em;color:var(--dim)}
+.box p b{color:var(--text)}
+ul{margin:6px 0 0 18px} li{font-size:.87em;margin-bottom:4px;color:var(--dim)}
+li b{color:var(--text)}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:.86em}
+.bar-label{width:170px;flex-shrink:0;text-align:right;color:var(--text)}
+.bar-track{flex:1;background:rgba(48,54,61,.4);border-radius:4px;height:18px;position:relative}
+.bar-fill{height:100%;border-radius:4px;position:absolute}
+.bar-val{width:78px;flex-shrink:0;font-variant-numeric:tabular-nums}
+.hr{border:none;border-top:1px solid var(--border);margin:24px 0}
+.foot{color:var(--dim);font-size:.79em;text-align:center;margin-top:32px;padding-top:16px;border-top:1px solid var(--border)}
+a{color:var(--blue)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:9px}
+.sec-name{font-weight:600;font-size:.95em;color:var(--purple)}
+.sec-stat{font-size:.81em;color:var(--dim)}
+.sec-stat b{color:var(--text)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.mini{font-size:.83em;color:var(--dim)}
+.kv{display:flex;gap:11px;flex-wrap:wrap;margin:13px 0}
+.kv div{flex:1;min-width:140px;background:var(--card);border:1px solid var(--border);border-radius:9px;padding:11px 15px;font-size:.82em;color:var(--dim)}
+.kv b{display:block;font-size:1.28em;color:var(--text);font-variant-numeric:tabular-nums;margin-top:2px}
+.chain{font-size:.87em;color:var(--dim);background:var(--card);border:1px solid var(--border);border-radius:9px;padding:13px 16px}
+.chain b{color:var(--text)}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:.77em;border:1px solid}
+.tag.up{color:var(--green);border-color:rgba(63,185,80,.4)}
+.tag.dn{color:var(--red);border-color:rgba(248,81,73,.4)}
+.tag.ai{color:var(--purple);border-color:rgba(188,140,255,.4)}
+</style>
+</head>
+<body>
+<h1>港股收盘总结 · AI产业链深度版</h1>
+<div class="subtitle">2026年12月24日（周四）· <b style="color:var(--orange)">平安夜半日市</b> · 恒指 22,697.41（+0.46%）· 恒生科技 3,621.78（+0.81%）· 全市场成交 934 亿港元（半日市，较昨日 -48.8%）· 数据源：新浪 rt_hk 收市结算价 + 腾讯日K + 东财资金流</div>
+
+<div class="index-row">
+<div class="index-card">
+<div class="name">恒生指数</div>
+<div class="price green">22,697.41</div>
+<div class="chg green">+103.92 (+0.46%)</div>
+<div class="extra">成交 934亿（-48.8%） · 日内 22,512.29~22,697.41（收于区间 100% 位） · 年内 -11.4% · 距52周高 -19.1%</div>
+</div>
+<div class="index-card">
+<div class="name">恒生科技指数</div>
+<div class="price green">3,621.78</div>
+<div class="chg green">+29.20 (+0.81%)</div>
+<div class="extra">成交 304亿（-55.1%） · 日内 3,579.24~3,639.24（收于区间 71% 位） · 年内 -34.3% · 距52周高 -39.6%</div>
+</div>
+<div class="index-card">
+<div class="name">恒生国企指数</div>
+<div class="price green">7,748.94</div>
+<div class="chg green">+42.67 (+0.55%)</div>
+<div class="extra">成交 330亿（-58.2%） · 日内 7,668.23~7,748.94（收于区间 100% 位） · 年内 -13.1% · 距52周高 -19.2%</div>
+</div>
+</div>
+<div class="section">
+<div class="stitle">一、今日核心结论</div>
+<div class="box good">
+<h4>① 三大指数集体收涨，且<b>全部收在全天最高点</b>——低开高走是今天的基调</h4>
+<p>恒生指数收报 <b>22,697.41</b>，涨 <b>+103.92</b> 点（+0.46%）；恒生科技指数 <b>3,621.78</b>（<b class="green">+0.81%</b>）；恒生国企指数 <b>7,748.94</b>（+0.55%）。
+更关键的是日内形态：<b>恒指开盘 22,512.29 恰为全天最低价、收盘 22,697.41 恰为全天最高价</b>（收于日内区间 100% 位），国企指数同样如此；恒科收于区间 70.9% 位。
+全天走出单边抬升，说明<b>承接盘是在持续买、而非尾盘拉升</b>。三大指数日内涨幅分别为 +0.82% / +1.19% / +1.05%。</p>
+</div>
+<div class="box warn">
+<h4>② 先把「成交腰斩」说清楚：<b>这是平安夜半日市的制度性结果，不是恐慌</b></h4>
+<p>恒指口径全市场成交 <b>934 亿港元</b>，较昨日 -48.8%；恒生科技成交 <b>304 亿</b>（-55.1%），国企指数 <b>330 亿</b>（-58.2%）。
+<b>今日港交所因平安夜休市半日（南向交易同步半日）</b>，成交天然只有全日市的一半左右——参照近五个交易日：12/17 1504 亿、12/18 2135 亿、12/21 1796 亿、12/22 1699 亿、12/23 1826 亿，今日 934 亿。
+<b>因此今日所有「量能萎缩」的读数都应做半日化折算后再比较</b>，不能直接解读为资金离场。</p>
+</div>
+<div class="box good">
+<h4>③ AI 链整体反弹，但<b>成交加权（+2.08%）明显强于等权（+0.84%）</b>——资金只买权重，不买小票</h4>
+<p>AI 链 83 只标的等权 <b class="green">+0.84%</b>、成交加权 <b class="green">+2.08%</b>，49 涨 / 30 跌 / 4 平，成交 <b>296 亿港元</b>；非 AI 对照组等权 <b>+1.09%</b>、成交加权约 <b>+1.73%</b>。
+等权口径 AI 链跑输对照组 <b>-0.25 个百分点</b>，但成交加权口径 AI 链<b class="green">反超 +0.35 个百分点</b>。
+两者之差说明了一个很具体的事实：<b>今天买 AI 链的钱高度集中在少数权重股上</b>——MINIMAX-W 成交 44.61 亿涨 +7.39%、智谱成交 30.99 亿涨 +4.07%，两只就吃掉 AI 链今日 296 亿成交中的约 26%；而小市值 AI 股并未同步跟涨。</p>
+</div>
+<div class="box good">
+<h4>④ 资金面反转：<b>主力与散户今日双向净流入</b>，不再是「机构派发、散户接盘」</h4>
+<p>AI 链主力（超大单+大单）合计净额 <b class="green">+7.45 亿港元</b>，散户（中单+小单）<b class="green">+6.82 亿港元</b>（口径覆盖 47 只）。
+这是本轮调整以来首次出现<b>两类资金同向净买入</b>——即增量资金入场，而非存量博弈。
+全市场口径下，主力净流入居前的是<b>小米集团-W（+3.69 亿）、MINIMAX-W（+1.39 亿）、中国移动（+0.82 亿）、中国联通（+0.82 亿）、禾赛-W（+0.73 亿）、智谱（+0.58 亿）</b>。</p>
+</div>
+<div class="box red">
+<h4>⑤ 结构分化极端：<b>机器人 + AI 应用领涨，互联网平台独弱</b></h4>
+<p>八大细分中 <b>光通信/光学</b> 以 <b class="green">+1.58%</b> 居首（纳真科技 +5.09%），<b>互联网平台</b> 是<b class="red">唯一收跌</b>的细分（腾讯音乐－ＳＷ -1.41%）。
+今日全市场涨幅前列几乎被<b>人形机器人产业链</b>包揽：<b>凯乐士科技 +32.55%</b>（成交 9.19 亿）、云迹 +9.22%、优必选 +7.84%、深演智能 +6.67%、三花智控 +6.35%、兆威机电 +6.23%。
+而<b>互联网平台是唯一走弱的细分</b>：腾讯控股 -0.44%（成交 36.22 亿，全市场个股成交第 2）、阿里巴巴-W -0.12%、哔哩哔哩-W -1.07%、腾讯音乐-SW -1.41%。
+<b>资金从「平台权重」流向「机器人 + AI 应用 + 算力」，这是今天最清晰的边际变化</b>。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle p">二、AI 产业链全览：等权 <span class="green">+0.84%</span>，成交加权 <span class="green">+2.08%</span>，八细分分化明显</div>
+<div class="split">
+<div class="box">
+<div class="sec-head"><span class="sec-name">光通信/光学</span>
+<span class="sec-stat">8 只 · <b class="green">+1.58%</b></span></div>
+<p>成交加权 <b class="red">-0.26%</b> · 成交额 <b>21.1亿</b> · 涨/跌 <b>4/4</b> · 主力净额 <b class="green">+0.60亿</b></p>
+<p>领涨 <b>纳真科技</b> <span class="green">+5.09%</span> ｜ 领跌 <b>长飞光纤光缆</b> <span class="red">-1.24%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">运营商/云</span>
+<span class="sec-stat">3 只 · <b class="green">+1.37%</b></span></div>
+<p>成交加权 <b class="green">+1.34%</b> · 成交额 <b>11.8亿</b> · 涨/跌 <b>2/1</b> · 主力净额 <b class="green">+1.69亿</b></p>
+<p>领涨 <b>中国联通</b> <span class="green">+3.55%</span> ｜ 领跌 <b>中国移动</b> <span class="red">-0.13%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">算力/IDC/服务器</span>
+<span class="sec-stat">13 只 · <b class="green">+1.36%</b></span></div>
+<p>成交加权 <b class="green">+3.52%</b> · 成交额 <b>13.7亿</b> · 涨/跌 <b>8/5</b> · 主力净额 <b class="green">+0.43亿</b></p>
+<p>领涨 <b>兆威机电</b> <span class="green">+6.23%</span> ｜ 领跌 <b>思格新能</b> <span class="red">-1.32%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">AI应用/软件</span>
+<span class="sec-stat">20 只 · <b class="green">+1.05%</b></span></div>
+<p>成交加权 <b class="green">+4.73%</b> · 成交额 <b>115.0亿</b> · 涨/跌 <b>10/7</b> · 主力净额 <b class="green">+2.21亿</b></p>
+<p>领涨 <b>优必选</b> <span class="green">+7.84%</span> ｜ 领跌 <b>友谊时光</b> <span class="red">-6.15%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">PCB/CCL</span>
+<span class="sec-stat">7 只 · <b class="green">+0.71%</b></span></div>
+<p>成交加权 <b class="green">+0.97%</b> · 成交额 <b>6.0亿</b> · 涨/跌 <b>6/1</b> · 主力净额 <b class="green">+0.25亿</b></p>
+<p>领涨 <b>景旺电子</b> <span class="green">+1.68%</span> ｜ 领跌 <b>罗博特科</b> <span class="red">-0.08%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">AI芯片/智驾</span>
+<span class="sec-stat">8 只 · <b class="green">+0.48%</b></span></div>
+<p>成交加权 <b class="green">+1.64%</b> · 成交额 <b>18.6亿</b> · 涨/跌 <b>7/1</b> · 主力净额 <b class="green">+0.71亿</b></p>
+<p>领涨 <b>禾赛－Ｗ</b> <span class="green">+4.89%</span> ｜ 领跌 <b>海光芯正</b> <span class="red">-7.84%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">半导体制造/设备</span>
+<span class="sec-stat">16 只 · <b class="green">+0.44%</b></span></div>
+<p>成交加权 <b class="red">-0.29%</b> · 成交额 <b>36.2亿</b> · 涨/跌 <b>9/6</b> · 主力净额 <b class="green">+0.56亿</b></p>
+<p>领涨 <b>高伟电子</b> <span class="green">+2.71%</span> ｜ 领跌 <b>澜起科技</b> <span class="red">-2.96%</span></p>
+</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">互联网平台</span>
+<span class="sec-stat">8 只 · <b class="red">-0.17%</b></span></div>
+<p>成交加权 <b class="red">-0.21%</b> · 成交额 <b>73.2亿</b> · 涨/跌 <b>3/5</b> · 主力净额 <b class="green">+1.00亿</b></p>
+<p>领涨 <b>网易云音乐</b> <span class="green">+1.07%</span> ｜ 领跌 <b>腾讯音乐－ＳＷ</b> <span class="red">-1.41%</span></p>
+</div>
+</div>
+<div class="box">
+<h4>八大细分板块涨跌幅（等权 vs 成交加权）</h4>
+<div class="bar-row">
+<div class="bar-label">光通信/光学</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:50.0%;background:var(--green)"></div></div>
+<div class="bar-val green">+1.58% <span style="color:var(--dim)">/ -0.26%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">运营商/云</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:43.129520052596966%;background:var(--green)"></div></div>
+<div class="bar-val green">+1.37% <span style="color:var(--dim)">/ +1.34%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">算力/IDC/服务器</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:42.95797299347595%;background:var(--green)"></div></div>
+<div class="bar-val green">+1.36% <span style="color:var(--dim)">/ +3.52%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">AI应用/软件</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:33.22445759368835%;background:var(--green)"></div></div>
+<div class="bar-val green">+1.05% <span style="color:var(--dim)">/ +4.73%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">PCB/CCL</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:22.307128768667226%;background:var(--green)"></div></div>
+<div class="bar-val green">+0.71% <span style="color:var(--dim)">/ +0.97%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">AI芯片/智驾</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:15.045364891518739%;background:var(--green)"></div></div>
+<div class="bar-val green">+0.48% <span style="color:var(--dim)">/ +1.64%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">半导体制造/设备</div>
+<div class="bar-track"><div class="bar-fill" style="left:50%;width:13.757396449704142%;background:var(--green)"></div></div>
+<div class="bar-val green">+0.44% <span style="color:var(--dim)">/ -0.29%</span></div>
+</div>
+<div class="bar-row">
+<div class="bar-label">互联网平台</div>
+<div class="bar-track"><div class="bar-fill" style="left:44.710059171597635%;width:5.289940828402367%;background:var(--red)"></div></div>
+<div class="bar-val red">-0.17% <span style="color:var(--dim)">/ -0.21%</span></div>
+</div>
+<p class="mini" style="margin-top:8px">左值 = 等权涨跌幅，右值（灰色）= 成交加权涨跌幅。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle p">三、AI 产业链八大细分板块逐一拆解（83 只标的）</div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">光通信/光学（★ 今日 AI 链相对最强）</span>
+<span class="sec-stat">等权 <b class="green">+1.58%</b> · 成交加权 <b class="red">-0.26%</b> · 成交 <b>21.1亿</b> · 主力净额 <b class="green">+0.60亿</b> · 涨/跌 <b>4/4</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">纳真科技</span> <span class="code">09856</span></td>
+<td class="num green"><b>+5.09%</b></td>
+<td class="num">19.400</td>
+<td class="num range">18.480 ~ 19.950</td>
+<td class="num range">7.96%</td>
+<td class="num green">+1.84%</td>
+<td class="num green">+3.19%</td>
+<td class="num">0.48</td>
+<td class="num ">—</td>
+<td class="num range">-51.3%</td></tr>
+<tr class="up"><td><span class="nm">汇聚科技</span> <span class="code">01729</span></td>
+<td class="num green"><b>+4.42%</b></td>
+<td class="num">9.460</td>
+<td class="num range">9.165 ~ 9.620</td>
+<td class="num range">5.02%</td>
+<td class="num green">+3.75%</td>
+<td class="num green">+0.64%</td>
+<td class="num">0.88</td>
+<td class="num red">-0.04</td>
+<td class="num range">-61.5%</td></tr>
+<tr class="up"><td><span class="nm">丘钛科技</span> <span class="code">01478</span></td>
+<td class="num green"><b>+3.91%</b></td>
+<td class="num">3.855</td>
+<td class="num range">3.710 ~ 3.950</td>
+<td class="num range">6.47%</td>
+<td class="num green">+1.48%</td>
+<td class="num green">+2.39%</td>
+<td class="num">0.25</td>
+<td class="num green">+0.01</td>
+<td class="num range">-60.6%</td></tr>
+<tr class="up"><td><span class="nm">舜宇光学科技</span> <span class="code">02382</span></td>
+<td class="num green"><b>+2.53%</b></td>
+<td class="num">66.850</td>
+<td class="num range">65.050 ~ 68.100</td>
+<td class="num range">4.68%</td>
+<td class="num red">-0.15%</td>
+<td class="num green">+2.69%</td>
+<td class="num">1.99</td>
+<td class="num green">+0.27</td>
+<td class="num range">-22.6%</td></tr>
+<tr class="down"><td><span class="nm">康耐特光学</span> <span class="code">02276</span></td>
+<td class="num red"><b>-0.31%</b></td>
+<td class="num">38.880</td>
+<td class="num range">38.540 ~ 39.440</td>
+<td class="num range">2.31%</td>
+<td class="num ">+0.00%</td>
+<td class="num red">-0.31%</td>
+<td class="num">0.20</td>
+<td class="num green">+0.08</td>
+<td class="num range">-40.9%</td></tr>
+<tr class="down"><td><span class="nm">中际旭创</span> <span class="code">03308</span></td>
+<td class="num red"><b>-0.77%</b></td>
+<td class="num">437.600</td>
+<td class="num range">434.000 ~ 452.000</td>
+<td class="num range">4.08%</td>
+<td class="num green">+1.41%</td>
+<td class="num red">-2.15%</td>
+<td class="num">6.50</td>
+<td class="num green">+0.28</td>
+<td class="num range">-66.9%</td></tr>
+<tr class="down"><td><span class="nm">剑桥科技</span> <span class="code">06166</span></td>
+<td class="num red"><b>-0.95%</b></td>
+<td class="num">49.920</td>
+<td class="num range">49.420 ~ 51.300</td>
+<td class="num range">3.73%</td>
+<td class="num green">+0.30%</td>
+<td class="num red">-1.25%</td>
+<td class="num">2.17</td>
+<td class="num ">—</td>
+<td class="num range">-71.1%</td></tr>
+<tr class="down"><td><span class="nm">长飞光纤光缆</span> <span class="code">06869</span></td>
+<td class="num red"><b>-1.24%</b></td>
+<td class="num">75.650</td>
+<td class="num range">75.150 ~ 77.800</td>
+<td class="num range">3.46%</td>
+<td class="num green">+1.50%</td>
+<td class="num red">-2.70%</td>
+<td class="num">8.61</td>
+<td class="num ">—</td>
+<td class="num range">-75.0%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">运营商/云</span>
+<span class="sec-stat">等权 <b class="green">+1.37%</b> · 成交加权 <b class="green">+1.34%</b> · 成交 <b>11.8亿</b> · 主力净额 <b class="green">+1.69亿</b> · 涨/跌 <b>2/1</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">中国联通</span> <span class="code">00762</span></td>
+<td class="num green"><b>+3.55%</b></td>
+<td class="num">5.105</td>
+<td class="num range">4.910 ~ 5.120</td>
+<td class="num range">4.26%</td>
+<td class="num green">+0.10%</td>
+<td class="num green">+3.44%</td>
+<td class="num">4.53</td>
+<td class="num green">+0.82</td>
+<td class="num range">-37.1%</td></tr>
+<tr class="up"><td><span class="nm">中国电信</span> <span class="code">00728</span></td>
+<td class="num green"><b>+0.68%</b></td>
+<td class="num">4.465</td>
+<td class="num range">4.425 ~ 4.470</td>
+<td class="num range">1.01%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+0.68%</td>
+<td class="num">0.76</td>
+<td class="num green">+0.05</td>
+<td class="num range">-19.6%</td></tr>
+<tr class="down"><td><span class="nm">中国移动</span> <span class="code">00941</span></td>
+<td class="num red"><b>-0.13%</b></td>
+<td class="num">79.200</td>
+<td class="num range">78.650 ~ 79.300</td>
+<td class="num range">0.82%</td>
+<td class="num red">-0.44%</td>
+<td class="num green">+0.32%</td>
+<td class="num">6.47</td>
+<td class="num green">+0.82</td>
+<td class="num range">-3.9%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">算力/IDC/服务器</span>
+<span class="sec-stat">等权 <b class="green">+1.36%</b> · 成交加权 <b class="green">+3.52%</b> · 成交 <b>13.7亿</b> · 主力净额 <b class="green">+0.43亿</b> · 涨/跌 <b>8/5</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">兆威机电</span> <span class="code">02692</span></td>
+<td class="num green"><b>+6.23%</b></td>
+<td class="num">38.880</td>
+<td class="num range">36.540 ~ 40.960</td>
+<td class="num range">12.08%</td>
+<td class="num green">+0.87%</td>
+<td class="num green">+5.31%</td>
+<td class="num">2.30</td>
+<td class="num green">+0.01</td>
+<td class="num range">-58.7%</td></tr>
+<tr class="up"><td><span class="nm">联想集团</span> <span class="code">00992</span></td>
+<td class="num green"><b>+4.47%</b></td>
+<td class="num">18.930</td>
+<td class="num range">18.380 ~ 18.990</td>
+<td class="num range">3.37%</td>
+<td class="num green">+1.55%</td>
+<td class="num green">+2.88%</td>
+<td class="num">6.50</td>
+<td class="num green">+0.37</td>
+<td class="num range">-49.8%</td></tr>
+<tr class="up"><td><span class="nm">蓝思科技</span> <span class="code">06613</span></td>
+<td class="num green"><b>+4.25%</b></td>
+<td class="num">13.240</td>
+<td class="num range">12.780 ~ 13.800</td>
+<td class="num range">8.03%</td>
+<td class="num green">+0.87%</td>
+<td class="num green">+3.36%</td>
+<td class="num">1.16</td>
+<td class="num ">—</td>
+<td class="num range">-58.2%</td></tr>
+<tr class="up"><td><span class="nm">FIT HON TENG</span> <span class="code">06088</span></td>
+<td class="num green"><b>+2.44%</b></td>
+<td class="num">2.310</td>
+<td class="num range">2.265 ~ 2.340</td>
+<td class="num range">3.33%</td>
+<td class="num green">+0.44%</td>
+<td class="num green">+1.99%</td>
+<td class="num">0.24</td>
+<td class="num ">—</td>
+<td class="num range">-78.8%</td></tr>
+<tr class="up"><td><span class="nm">联想控股</span> <span class="code">03396</span></td>
+<td class="num green"><b>+2.15%</b></td>
+<td class="num">11.850</td>
+<td class="num range">11.620 ~ 11.940</td>
+<td class="num range">2.76%</td>
+<td class="num green">+0.86%</td>
+<td class="num green">+1.28%</td>
+<td class="num">0.10</td>
+<td class="num ">+0.00</td>
+<td class="num range">-54.8%</td></tr>
+<tr class="up"><td><span class="nm">比亚迪电子</span> <span class="code">00285</span></td>
+<td class="num green"><b>+1.83%</b></td>
+<td class="num">18.350</td>
+<td class="num range">17.870 ~ 18.430</td>
+<td class="num range">3.11%</td>
+<td class="num green">+1.28%</td>
+<td class="num green">+0.55%</td>
+<td class="num">0.56</td>
+<td class="num green">+0.03</td>
+<td class="num range">-49.5%</td></tr>
+<tr class="up"><td><span class="nm">中兴通讯</span> <span class="code">00763</span></td>
+<td class="num green"><b>+0.30%</b></td>
+<td class="num">19.840</td>
+<td class="num range">19.660 ~ 20.080</td>
+<td class="num range">2.12%</td>
+<td class="num green">+0.10%</td>
+<td class="num green">+0.20%</td>
+<td class="num">0.42</td>
+<td class="num green">+0.01</td>
+<td class="num range">-37.0%</td></tr>
+<tr class="up"><td><span class="nm">万国数据－ＳＷ</span> <span class="code">09698</span></td>
+<td class="num green"><b>+0.23%</b></td>
+<td class="num">13.300</td>
+<td class="num range">13.190 ~ 13.770</td>
+<td class="num range">4.37%</td>
+<td class="num red">-0.60%</td>
+<td class="num green">+0.83%</td>
+<td class="num">0.26</td>
+<td class="num ">—</td>
+<td class="num range">-71.7%</td></tr>
+<tr class="down"><td><span class="nm">新意网集团</span> <span class="code">01686</span></td>
+<td class="num red"><b>-0.24%</b></td>
+<td class="num">4.075</td>
+<td class="num range">4.075 ~ 4.160</td>
+<td class="num range">2.08%</td>
+<td class="num green">+1.10%</td>
+<td class="num red">-1.33%</td>
+<td class="num">0.05</td>
+<td class="num red">-0.01</td>
+<td class="num range">-46.9%</td></tr>
+<tr class="down"><td><span class="nm">华勤技术</span> <span class="code">03296</span></td>
+<td class="num red"><b>-0.58%</b></td>
+<td class="num">48.000</td>
+<td class="num range">47.660 ~ 49.180</td>
+<td class="num range">3.15%</td>
+<td class="num green">+1.53%</td>
+<td class="num red">-2.08%</td>
+<td class="num">0.26</td>
+<td class="num green">+0.02</td>
+<td class="num range">-52.5%</td></tr>
+<tr class="down"><td><span class="nm">金山云</span> <span class="code">03896</span></td>
+<td class="num red"><b>-0.83%</b></td>
+<td class="num">3.580</td>
+<td class="num range">3.540 ~ 3.665</td>
+<td class="num range">3.46%</td>
+<td class="num ">+0.00%</td>
+<td class="num red">-0.83%</td>
+<td class="num">1.43</td>
+<td class="num ">—</td>
+<td class="num range">-63.3%</td></tr>
+<tr class="down"><td><span class="nm">协鑫科技</span> <span class="code">03800</span></td>
+<td class="num red"><b>-1.24%</b></td>
+<td class="num">0.400</td>
+<td class="num range">0.400 ~ 0.415</td>
+<td class="num range">3.70%</td>
+<td class="num red">-1.23%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.37</td>
+<td class="num ">—</td>
+<td class="num range">-68.8%</td></tr>
+<tr class="down"><td><span class="nm">思格新能</span> <span class="code">06656</span></td>
+<td class="num red"><b>-1.32%</b></td>
+<td class="num">18.710</td>
+<td class="num range">18.500 ~ 19.920</td>
+<td class="num range">7.49%</td>
+<td class="num green">+0.16%</td>
+<td class="num red">-1.47%</td>
+<td class="num">0.08</td>
+<td class="num ">—</td>
+<td class="num range">-74.6%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">AI应用/软件</span>
+<span class="sec-stat">等权 <b class="green">+1.05%</b> · 成交加权 <b class="green">+4.73%</b> · 成交 <b>115.0亿</b> · 主力净额 <b class="green">+2.21亿</b> · 涨/跌 <b>10/7</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">优必选</span> <span class="code">09880</span></td>
+<td class="num green"><b>+7.84%</b></td>
+<td class="num">79.100</td>
+<td class="num range">73.800 ~ 80.050</td>
+<td class="num range">8.52%</td>
+<td class="num green">+0.82%</td>
+<td class="num green">+6.96%</td>
+<td class="num">8.24</td>
+<td class="num ">—</td>
+<td class="num range">-49.4%</td></tr>
+<tr class="up"><td><span class="nm">MINIMAX-W</span> <span class="code">00100</span></td>
+<td class="num green"><b>+7.39%</b></td>
+<td class="num">258.800</td>
+<td class="num range">249.200 ~ 263.800</td>
+<td class="num range">6.06%</td>
+<td class="num green">+5.39%</td>
+<td class="num green">+1.89%</td>
+<td class="num">44.61</td>
+<td class="num green">+1.39</td>
+<td class="num range">-80.5%</td></tr>
+<tr class="up"><td><span class="nm">明略科技－Ｗ</span> <span class="code">02718</span></td>
+<td class="num green"><b>+5.61%</b></td>
+<td class="num">21.460</td>
+<td class="num range">20.720 ~ 23.280</td>
+<td class="num range">12.60%</td>
+<td class="num green">+2.36%</td>
+<td class="num green">+3.17%</td>
+<td class="num">1.85</td>
+<td class="num green">+0.04</td>
+<td class="num range">-94.0%</td></tr>
+<tr class="up"><td><span class="nm">声通科技</span> <span class="code">02495</span></td>
+<td class="num green"><b>+5.26%</b></td>
+<td class="num">8.505</td>
+<td class="num range">7.895 ~ 8.850</td>
+<td class="num range">11.82%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+5.26%</td>
+<td class="num">0.00</td>
+<td class="num green">+0.00</td>
+<td class="num range">-89.0%</td></tr>
+<tr class="up"><td><span class="nm">智谱</span> <span class="code">02513</span></td>
+<td class="num green"><b>+4.07%</b></td>
+<td class="num">471.000</td>
+<td class="num range">458.200 ~ 481.600</td>
+<td class="num range">5.17%</td>
+<td class="num green">+3.62%</td>
+<td class="num green">+0.43%</td>
+<td class="num">30.99</td>
+<td class="num green">+0.58</td>
+<td class="num range">-84.2%</td></tr>
+<tr class="up"><td><span class="nm">快手－Ｗ</span> <span class="code">01024</span></td>
+<td class="num green"><b>+1.93%</b></td>
+<td class="num">23.200</td>
+<td class="num range">22.800 ~ 23.940</td>
+<td class="num range">5.01%</td>
+<td class="num green">+0.53%</td>
+<td class="num green">+1.40%</td>
+<td class="num">12.80</td>
+<td class="num green">+0.13</td>
+<td class="num range">-72.3%</td></tr>
+<tr class="up"><td><span class="nm">阅文集团</span> <span class="code">00772</span></td>
+<td class="num green"><b>+1.20%</b></td>
+<td class="num">21.960</td>
+<td class="num range">21.440 ~ 22.060</td>
+<td class="num range">2.86%</td>
+<td class="num green">+0.92%</td>
+<td class="num green">+0.27%</td>
+<td class="num">0.54</td>
+<td class="num green">+0.05</td>
+<td class="num range">-50.9%</td></tr>
+<tr class="up"><td><span class="nm">千百度</span> <span class="code">01028</span></td>
+<td class="num green"><b>+1.02%</b></td>
+<td class="num">0.495</td>
+<td class="num range">0.475 ~ 0.520</td>
+<td class="num range">9.18%</td>
+<td class="num red">-2.04%</td>
+<td class="num green">+3.12%</td>
+<td class="num">0.00</td>
+<td class="num ">+0.00</td>
+<td class="num range">-73.0%</td></tr>
+<tr class="up"><td><span class="nm">商汤－Ｗ</span> <span class="code">00020</span></td>
+<td class="num green"><b>+0.51%</b></td>
+<td class="num">0.995</td>
+<td class="num range">0.985 ~ 1.005</td>
+<td class="num range">2.02%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+0.51%</td>
+<td class="num">1.59</td>
+<td class="num green">+0.15</td>
+<td class="num range">-64.5%</td></tr>
+<tr class="up"><td><span class="nm">网易</span> <span class="code">09999</span></td>
+<td class="num green"><b>+0.06%</b></td>
+<td class="num">176.100</td>
+<td class="num range">172.600 ~ 176.300</td>
+<td class="num range">2.10%</td>
+<td class="num red">-1.48%</td>
+<td class="num green">+1.56%</td>
+<td class="num">4.97</td>
+<td class="num ">—</td>
+<td class="num range">-22.4%</td></tr>
+<tr class=""><td><span class="nm">阜博集团</span> <span class="code">03738</span></td>
+<td class="num "><b>-0.00%</b></td>
+<td class="num">2.225</td>
+<td class="num range">2.210 ~ 2.280</td>
+<td class="num range">3.15%</td>
+<td class="num ">+0.00%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.13</td>
+<td class="num ">—</td>
+<td class="num range">-66.7%</td></tr>
+<tr class=""><td><span class="nm">禅游科技</span> <span class="code">02660</span></td>
+<td class="num "><b>+0.00%</b></td>
+<td class="num">2.220</td>
+<td class="num range">0.000 ~ 0.000</td>
+<td class="num range">0.00%</td>
+<td class="num red">-100.00%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.00</td>
+<td class="num ">—</td>
+<td class="num range">-16.2%</td></tr>
+<tr class=""><td><span class="nm">枫叶教育</span> <span class="code">01317</span></td>
+<td class="num "><b>-0.00%</b></td>
+<td class="num">0.130</td>
+<td class="num range">0.000 ~ 0.000</td>
+<td class="num range">0.00%</td>
+<td class="num red">-100.00%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.00</td>
+<td class="num ">—</td>
+<td class="num range">-67.1%</td></tr>
+<tr class="down"><td><span class="nm">金蝶国际</span> <span class="code">00268</span></td>
+<td class="num red"><b>-0.46%</b></td>
+<td class="num">8.715</td>
+<td class="num range">8.655 ~ 8.850</td>
+<td class="num range">2.23%</td>
+<td class="num green">+1.09%</td>
+<td class="num red">-1.53%</td>
+<td class="num">0.78</td>
+<td class="num red">-0.01</td>
+<td class="num range">-48.9%</td></tr>
+<tr class="down"><td><span class="nm">百度集团－Ｗ</span> <span class="code">09888</span></td>
+<td class="num red"><b>-0.80%</b></td>
+<td class="num">62.050</td>
+<td class="num range">61.450 ~ 62.350</td>
+<td class="num range">1.44%</td>
+<td class="num red">-0.80%</td>
+<td class="num ">+0.00%</td>
+<td class="num">3.04</td>
+<td class="num ">—</td>
+<td class="num range">-61.5%</td></tr>
+<tr class="down"><td><span class="nm">百融智能－Ｗ</span> <span class="code">06608</span></td>
+<td class="num red"><b>-0.82%</b></td>
+<td class="num">3.620</td>
+<td class="num range">3.510 ~ 3.750</td>
+<td class="num range">6.58%</td>
+<td class="num red">-0.82%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.02</td>
+<td class="num ">—</td>
+<td class="num range">-73.5%</td></tr>
+<tr class="down"><td><span class="nm">迅策</span> <span class="code">03317</span></td>
+<td class="num red"><b>-1.74%</b></td>
+<td class="num">53.700</td>
+<td class="num range">53.300 ~ 58.600</td>
+<td class="num range">9.70%</td>
+<td class="num green">+4.30%</td>
+<td class="num red">-5.79%</td>
+<td class="num">3.59</td>
+<td class="num red">-0.11</td>
+<td class="num range">-86.0%</td></tr>
+<tr class="down"><td><span class="nm">五一视界</span> <span class="code">06651</span></td>
+<td class="num red"><b>-1.87%</b></td>
+<td class="num">35.620</td>
+<td class="num range">35.000 ~ 37.300</td>
+<td class="num range">6.34%</td>
+<td class="num green">+2.75%</td>
+<td class="num red">-4.50%</td>
+<td class="num">0.68</td>
+<td class="num ">—</td>
+<td class="num range">-75.8%</td></tr>
+<tr class="down"><td><span class="nm">金山软件</span> <span class="code">03888</span></td>
+<td class="num red"><b>-1.97%</b></td>
+<td class="num">19.860</td>
+<td class="num range">19.600 ~ 20.220</td>
+<td class="num range">3.06%</td>
+<td class="num red">-0.20%</td>
+<td class="num red">-1.78%</td>
+<td class="num">1.17</td>
+<td class="num ">—</td>
+<td class="num range">-40.7%</td></tr>
+<tr class="down"><td><span class="nm">友谊时光</span> <span class="code">06820</span></td>
+<td class="num red"><b>-6.15%</b></td>
+<td class="num">0.305</td>
+<td class="num range">0.300 ~ 0.320</td>
+<td class="num range">6.15%</td>
+<td class="num red">-1.54%</td>
+<td class="num red">-4.69%</td>
+<td class="num">0.00</td>
+<td class="num ">—</td>
+<td class="num range">-52.4%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">PCB/CCL</span>
+<span class="sec-stat">等权 <b class="green">+0.71%</b> · 成交加权 <b class="green">+0.97%</b> · 成交 <b>6.0亿</b> · 主力净额 <b class="green">+0.25亿</b> · 涨/跌 <b>6/1</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">景旺电子</span> <span class="code">03228</span></td>
+<td class="num green"><b>+1.68%</b></td>
+<td class="num">37.440</td>
+<td class="num range">36.820 ~ 38.300</td>
+<td class="num range">4.02%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+1.68%</td>
+<td class="num">0.30</td>
+<td class="num red">-0.00</td>
+<td class="num range">-57.5%</td></tr>
+<tr class="up"><td><span class="nm">建滔集团</span> <span class="code">00148</span></td>
+<td class="num green"><b>+1.05%</b></td>
+<td class="num">34.600</td>
+<td class="num range">34.360 ~ 35.080</td>
+<td class="num range">2.10%</td>
+<td class="num green">+0.41%</td>
+<td class="num green">+0.64%</td>
+<td class="num">1.74</td>
+<td class="num green">+0.03</td>
+<td class="num range">-76.8%</td></tr>
+<tr class="up"><td><span class="nm">广合科技</span> <span class="code">01989</span></td>
+<td class="num green"><b>+0.97%</b></td>
+<td class="num">41.600</td>
+<td class="num range">41.200 ~ 42.820</td>
+<td class="num range">3.93%</td>
+<td class="num green">+1.21%</td>
+<td class="num red">-0.24%</td>
+<td class="num">0.28</td>
+<td class="num red">-0.01</td>
+<td class="num range">-81.2%</td></tr>
+<tr class="up"><td><span class="nm">建滔积层板</span> <span class="code">01888</span></td>
+<td class="num green"><b>+0.96%</b></td>
+<td class="num">20.960</td>
+<td class="num range">20.600 ~ 21.280</td>
+<td class="num range">3.28%</td>
+<td class="num red">-0.77%</td>
+<td class="num green">+1.75%</td>
+<td class="num">3.22</td>
+<td class="num green">+0.24</td>
+<td class="num range">-80.2%</td></tr>
+<tr class="up"><td><span class="nm">东山精密</span> <span class="code">02384</span></td>
+<td class="num green"><b>+0.31%</b></td>
+<td class="num">65.500</td>
+<td class="num range">64.900 ~ 66.700</td>
+<td class="num range">2.76%</td>
+<td class="num red">-0.38%</td>
+<td class="num green">+0.69%</td>
+<td class="num">0.23</td>
+<td class="num red">-0.01</td>
+<td class="num range">-40.3%</td></tr>
+<tr class="up"><td><span class="nm">环球新材国际</span> <span class="code">06616</span></td>
+<td class="num green"><b>+0.06%</b></td>
+<td class="num">9.085</td>
+<td class="num range">8.900 ~ 9.130</td>
+<td class="num range">2.53%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+0.06%</td>
+<td class="num">0.07</td>
+<td class="num ">—</td>
+<td class="num range">-19.2%</td></tr>
+<tr class="down"><td><span class="nm">罗博特科</span> <span class="code">03757</span></td>
+<td class="num red"><b>-0.08%</b></td>
+<td class="num">121.900</td>
+<td class="num range">120.700 ~ 127.200</td>
+<td class="num range">5.33%</td>
+<td class="num green">+1.64%</td>
+<td class="num red">-1.69%</td>
+<td class="num">0.13</td>
+<td class="num ">—</td>
+<td class="num range">-72.6%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">AI芯片/智驾</span>
+<span class="sec-stat">等权 <b class="green">+0.48%</b> · 成交加权 <b class="green">+1.64%</b> · 成交 <b>18.6亿</b> · 主力净额 <b class="green">+0.71亿</b> · 涨/跌 <b>7/1</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">禾赛－Ｗ</span> <span class="code">02525</span></td>
+<td class="num green"><b>+4.89%</b></td>
+<td class="num">18.020</td>
+<td class="num range">16.870 ~ 18.720</td>
+<td class="num range">10.77%</td>
+<td class="num red">-1.51%</td>
+<td class="num green">+6.50%</td>
+<td class="num">5.34</td>
+<td class="num green">+0.73</td>
+<td class="num range">-37.5%</td></tr>
+<tr class="up"><td><span class="nm">地平线机器人－Ｗ</span> <span class="code">09660</span></td>
+<td class="num green"><b>+2.40%</b></td>
+<td class="num">3.620</td>
+<td class="num range">3.520 ~ 3.740</td>
+<td class="num range">6.22%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+2.40%</td>
+<td class="num">3.26</td>
+<td class="num ">—</td>
+<td class="num range">-63.1%</td></tr>
+<tr class="up"><td><span class="nm">黑芝麻智能</span> <span class="code">02533</span></td>
+<td class="num green"><b>+2.25%</b></td>
+<td class="num">5.000</td>
+<td class="num range">4.905 ~ 5.165</td>
+<td class="num range">5.32%</td>
+<td class="num green">+1.23%</td>
+<td class="num green">+1.01%</td>
+<td class="num">0.15</td>
+<td class="num red">-0.01</td>
+<td class="num range">-78.6%</td></tr>
+<tr class="up"><td><span class="nm">壁仞科技</span> <span class="code">06082</span></td>
+<td class="num green"><b>+0.94%</b></td>
+<td class="num">15.060</td>
+<td class="num range">14.920 ~ 15.340</td>
+<td class="num range">2.82%</td>
+<td class="num green">+0.54%</td>
+<td class="num green">+0.40%</td>
+<td class="num">2.54</td>
+<td class="num ">—</td>
+<td class="num range">-78.7%</td></tr>
+<tr class="up"><td><span class="nm">长光辰芯</span> <span class="code">03277</span></td>
+<td class="num green"><b>+0.82%</b></td>
+<td class="num">50.350</td>
+<td class="num range">49.940 ~ 52.000</td>
+<td class="num range">4.12%</td>
+<td class="num green">+0.22%</td>
+<td class="num green">+0.60%</td>
+<td class="num">0.56</td>
+<td class="num red">-0.01</td>
+<td class="num range">-56.8%</td></tr>
+<tr class="up"><td><span class="nm">小鹏集团－Ｗ</span> <span class="code">09868</span></td>
+<td class="num green"><b>+0.26%</b></td>
+<td class="num">38.480</td>
+<td class="num range">37.060 ~ 38.620</td>
+<td class="num range">4.06%</td>
+<td class="num red">-1.56%</td>
+<td class="num green">+1.85%</td>
+<td class="num">3.57</td>
+<td class="num ">—</td>
+<td class="num range">-54.5%</td></tr>
+<tr class="up"><td><span class="nm">天数智芯</span> <span class="code">09903</span></td>
+<td class="num green"><b>+0.09%</b></td>
+<td class="num">45.360</td>
+<td class="num range">44.800 ~ 47.100</td>
+<td class="num range">5.08%</td>
+<td class="num green">+1.46%</td>
+<td class="num red">-1.35%</td>
+<td class="num">2.24</td>
+<td class="num ">—</td>
+<td class="num range">-84.7%</td></tr>
+<tr class="down"><td><span class="nm">海光芯正</span> <span class="code">01191</span></td>
+<td class="num red"><b>-7.84%</b></td>
+<td class="num">44.220</td>
+<td class="num range">42.660 ~ 49.000</td>
+<td class="num range">13.21%</td>
+<td class="num green">+0.04%</td>
+<td class="num red">-7.87%</td>
+<td class="num">0.97</td>
+<td class="num green">+0.00</td>
+<td class="num range">-79.9%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">半导体制造/设备</span>
+<span class="sec-stat">等权 <b class="green">+0.44%</b> · 成交加权 <b class="red">-0.29%</b> · 成交 <b>36.2亿</b> · 主力净额 <b class="green">+0.56亿</b> · 涨/跌 <b>9/6</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">高伟电子</span> <span class="code">01415</span></td>
+<td class="num green"><b>+2.71%</b></td>
+<td class="num">20.500</td>
+<td class="num range">19.620 ~ 20.700</td>
+<td class="num range">5.41%</td>
+<td class="num green">+0.20%</td>
+<td class="num green">+2.50%</td>
+<td class="num">0.31</td>
+<td class="num green">+0.01</td>
+<td class="num range">-38.7%</td></tr>
+<tr class="up"><td><span class="nm">天岳先进</span> <span class="code">02631</span></td>
+<td class="num green"><b>+2.60%</b></td>
+<td class="num">34.680</td>
+<td class="num range">33.860 ~ 35.500</td>
+<td class="num range">4.85%</td>
+<td class="num green">+1.42%</td>
+<td class="num green">+1.17%</td>
+<td class="num">0.34</td>
+<td class="num green">+0.03</td>
+<td class="num range">-75.0%</td></tr>
+<tr class="up"><td><span class="nm">上海复旦</span> <span class="code">01385</span></td>
+<td class="num green"><b>+1.91%</b></td>
+<td class="num">21.300</td>
+<td class="num range">21.100 ~ 21.540</td>
+<td class="num range">2.11%</td>
+<td class="num green">+1.34%</td>
+<td class="num green">+0.57%</td>
+<td class="num">0.15</td>
+<td class="num ">+0.00</td>
+<td class="num range">-62.5%</td></tr>
+<tr class="up"><td><span class="nm">晶合集成</span> <span class="code">02249</span></td>
+<td class="num green"><b>+1.55%</b></td>
+<td class="num">22.200</td>
+<td class="num range">21.700 ~ 22.400</td>
+<td class="num range">3.20%</td>
+<td class="num ">+0.00%</td>
+<td class="num green">+1.56%</td>
+<td class="num">0.05</td>
+<td class="num green">+0.00</td>
+<td class="num range">-40.0%</td></tr>
+<tr class="up"><td><span class="nm">华虹宏力</span> <span class="code">01347</span></td>
+<td class="num green"><b>+1.42%</b></td>
+<td class="num">67.750</td>
+<td class="num range">66.100 ~ 68.900</td>
+<td class="num range">4.19%</td>
+<td class="num green">+0.90%</td>
+<td class="num green">+0.52%</td>
+<td class="num">8.92</td>
+<td class="num green">+0.14</td>
+<td class="num range">-69.1%</td></tr>
+<tr class="up"><td><span class="nm">江波龙</span> <span class="code">09976</span></td>
+<td class="num green"><b>+1.33%</b></td>
+<td class="num">106.400</td>
+<td class="num range">105.300 ~ 107.700</td>
+<td class="num range">2.29%</td>
+<td class="num green">+0.67%</td>
+<td class="num green">+0.66%</td>
+<td class="num">0.18</td>
+<td class="num ">—</td>
+<td class="num range">-54.0%</td></tr>
+<tr class="up"><td><span class="nm">英诺赛科</span> <span class="code">02577</span></td>
+<td class="num green"><b>+1.31%</b></td>
+<td class="num">21.660</td>
+<td class="num range">21.460 ~ 22.320</td>
+<td class="num range">4.02%</td>
+<td class="num green">+0.37%</td>
+<td class="num green">+0.93%</td>
+<td class="num">0.62</td>
+<td class="num green">+0.06</td>
+<td class="num range">-75.9%</td></tr>
+<tr class="up"><td><span class="nm">ASMPT</span> <span class="code">00522</span></td>
+<td class="num green"><b>+1.15%</b></td>
+<td class="num">79.350</td>
+<td class="num range">78.250 ~ 79.800</td>
+<td class="num range">1.98%</td>
+<td class="num green">+0.25%</td>
+<td class="num green">+0.89%</td>
+<td class="num">1.38</td>
+<td class="num red">-0.06</td>
+<td class="num range">-67.3%</td></tr>
+<tr class="up"><td><span class="nm">赛晶科技</span> <span class="code">00580</span></td>
+<td class="num green"><b>+0.71%</b></td>
+<td class="num">0.705</td>
+<td class="num range">0.695 ~ 0.710</td>
+<td class="num range">2.14%</td>
+<td class="num green">+1.43%</td>
+<td class="num red">-0.70%</td>
+<td class="num">0.00</td>
+<td class="num ">+0.00</td>
+<td class="num range">-77.2%</td></tr>
+<tr class=""><td><span class="nm">宏光半导体</span> <span class="code">06908</span></td>
+<td class="num "><b>-0.00%</b></td>
+<td class="num">0.138</td>
+<td class="num range">0.138 ~ 0.138</td>
+<td class="num range">0.00%</td>
+<td class="num ">+0.00%</td>
+<td class="num ">+0.00%</td>
+<td class="num">0.00</td>
+<td class="num ">—</td>
+<td class="num range">-75.4%</td></tr>
+<tr class="down"><td><span class="nm">君正股份</span> <span class="code">03223</span></td>
+<td class="num red"><b>-0.25%</b></td>
+<td class="num">78.800</td>
+<td class="num range">78.750 ~ 80.650</td>
+<td class="num range">2.41%</td>
+<td class="num green">+1.27%</td>
+<td class="num red">-1.50%</td>
+<td class="num">0.02</td>
+<td class="num red">-0.00</td>
+<td class="num range">-27.4%</td></tr>
+<tr class="down"><td><span class="nm">兆易创新</span> <span class="code">03986</span></td>
+<td class="num red"><b>-0.35%</b></td>
+<td class="num">228.200</td>
+<td class="num range">226.200 ~ 235.400</td>
+<td class="num range">4.02%</td>
+<td class="num green">+0.61%</td>
+<td class="num red">-0.95%</td>
+<td class="num">1.37</td>
+<td class="num ">—</td>
+<td class="num range">-81.7%</td></tr>
+<tr class="down"><td><span class="nm">三环集团</span> <span class="code">06951</span></td>
+<td class="num red"><b>-0.37%</b></td>
+<td class="num">48.760</td>
+<td class="num range">48.200 ~ 49.480</td>
+<td class="num range">2.62%</td>
+<td class="num green">+0.57%</td>
+<td class="num red">-0.93%</td>
+<td class="num">0.28</td>
+<td class="num ">—</td>
+<td class="num range">-68.1%</td></tr>
+<tr class="down"><td><span class="nm">中芯国际</span> <span class="code">00981</span></td>
+<td class="num red"><b>-0.94%</b></td>
+<td class="num">44.060</td>
+<td class="num range">43.700 ~ 44.940</td>
+<td class="num range">2.79%</td>
+<td class="num green">+0.22%</td>
+<td class="num red">-1.17%</td>
+<td class="num">19.58</td>
+<td class="num green">+0.39</td>
+<td class="num range">-52.6%</td></tr>
+<tr class="down"><td><span class="nm">芯碁微装</span> <span class="code">09630</span></td>
+<td class="num red"><b>-2.86%</b></td>
+<td class="num">142.700</td>
+<td class="num range">142.000 ~ 149.900</td>
+<td class="num range">5.38%</td>
+<td class="num green">+0.75%</td>
+<td class="num red">-3.58%</td>
+<td class="num">0.79</td>
+<td class="num ">—</td>
+<td class="num range">-74.3%</td></tr>
+<tr class="down"><td><span class="nm">澜起科技</span> <span class="code">06809</span></td>
+<td class="num red"><b>-2.96%</b></td>
+<td class="num">154.300</td>
+<td class="num range">153.600 ~ 160.600</td>
+<td class="num range">4.40%</td>
+<td class="num red">-1.38%</td>
+<td class="num red">-1.59%</td>
+<td class="num">2.25</td>
+<td class="num ">—</td>
+<td class="num range">-71.5%</td></tr>
+</tbody></table></div>
+<div class="box">
+<div class="sec-head"><span class="sec-name">互联网平台（★ 今日 AI 链最弱）</span>
+<span class="sec-stat">等权 <b class="red">-0.17%</b> · 成交加权 <b class="red">-0.21%</b> · 成交 <b>73.2亿</b> · 主力净额 <b class="green">+1.00亿</b> · 涨/跌 <b>3/5</b></span></div>
+<table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th>
+<th class="num">日内区间</th><th class="num">振幅</th><th class="num">开盘</th>
+<th class="num">开盘→收盘</th><th class="num">成交额(亿)</th>
+<th class="num">主力净额(亿)</th><th class="num">距52周高</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">网易云音乐</span> <span class="code">09899</span></td>
+<td class="num green"><b>+1.07%</b></td>
+<td class="num">99.000</td>
+<td class="num range">96.800 ~ 99.850</td>
+<td class="num range">3.11%</td>
+<td class="num red">-0.10%</td>
+<td class="num green">+1.18%</td>
+<td class="num">0.26</td>
+<td class="num ">—</td>
+<td class="num range">-50.9%</td></tr>
+<tr class="up"><td><span class="nm">美团－Ｗ</span> <span class="code">03690</span></td>
+<td class="num green"><b>+0.56%</b></td>
+<td class="num">71.350</td>
+<td class="num range">70.050 ~ 71.900</td>
+<td class="num range">2.61%</td>
+<td class="num red">-1.27%</td>
+<td class="num green">+1.86%</td>
+<td class="num">9.43</td>
+<td class="num green">+0.52</td>
+<td class="num range">-33.9%</td></tr>
+<tr class="up"><td><span class="nm">京东集团－ＳＷ</span> <span class="code">09618</span></td>
+<td class="num green"><b>+0.19%</b></td>
+<td class="num">107.200</td>
+<td class="num range">105.700 ~ 108.400</td>
+<td class="num range">2.52%</td>
+<td class="num red">-0.93%</td>
+<td class="num green">+1.13%</td>
+<td class="num">5.55</td>
+<td class="num ">—</td>
+<td class="num range">-19.1%</td></tr>
+<tr class="down"><td><span class="nm">携程集团－Ｓ</span> <span class="code">09961</span></td>
+<td class="num red"><b>-0.12%</b></td>
+<td class="num">338.000</td>
+<td class="num range">333.800 ~ 338.800</td>
+<td class="num range">1.48%</td>
+<td class="num red">-0.95%</td>
+<td class="num green">+0.84%</td>
+<td class="num">2.20</td>
+<td class="num ">—</td>
+<td class="num range">-44.9%</td></tr>
+<tr class="down"><td><span class="nm">阿里巴巴－Ｗ</span> <span class="code">09988</span></td>
+<td class="num red"><b>-0.12%</b></td>
+<td class="num">83.750</td>
+<td class="num range">82.700 ~ 83.900</td>
+<td class="num range">1.43%</td>
+<td class="num red">-0.42%</td>
+<td class="num green">+0.30%</td>
+<td class="num">16.56</td>
+<td class="num ">—</td>
+<td class="num range">-51.5%</td></tr>
+<tr class="down"><td><span class="nm">腾讯控股</span> <span class="code">00700</span></td>
+<td class="num red"><b>-0.44%</b></td>
+<td class="num">359.000</td>
+<td class="num range">355.800 ~ 361.600</td>
+<td class="num range">1.61%</td>
+<td class="num red">-1.05%</td>
+<td class="num green">+0.62%</td>
+<td class="num">36.22</td>
+<td class="num green">+0.43</td>
+<td class="num range">-43.2%</td></tr>
+<tr class="down"><td><span class="nm">哔哩哔哩－Ｗ</span> <span class="code">09626</span></td>
+<td class="num red"><b>-1.07%</b></td>
+<td class="num">101.600</td>
+<td class="num range">100.200 ~ 103.500</td>
+<td class="num range">3.21%</td>
+<td class="num red">-0.10%</td>
+<td class="num red">-0.97%</td>
+<td class="num">2.43</td>
+<td class="num ">—</td>
+<td class="num range">-64.4%</td></tr>
+<tr class="down"><td><span class="nm">腾讯音乐－ＳＷ</span> <span class="code">01698</span></td>
+<td class="num red"><b>-1.41%</b></td>
+<td class="num">41.900</td>
+<td class="num range">41.720 ~ 42.500</td>
+<td class="num range">1.84%</td>
+<td class="num ">+0.00%</td>
+<td class="num red">-1.41%</td>
+<td class="num">0.55</td>
+<td class="num green">+0.04</td>
+<td class="num range">-40.9%</td></tr>
+</tbody></table></div>
+</div>
+<div class="section">
+<div class="stitle o">四、全市场涨跌幅前列（活跃股 225 只，成交额 &gt; 0.5 亿，已剔除 ETF/债/杠杆产品）</div>
+<div class="split">
+<div class="box"><h4>涨幅 TOP 15</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th><th class="num">成交额(亿)</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">凯乐士科技</span> <span class="code">02729</span></td>
+<td class="num green"><b>+32.55%</b></td><td class="num">7.860</td>
+<td class="num">9.19</td></tr>
+<tr class="up"><td><span class="nm">云迹</span> <span class="code">02670</span></td>
+<td class="num green"><b>+9.22%</b></td><td class="num">3.020</td>
+<td class="num">2.39</td></tr>
+<tr class="up"><td><span class="nm">优必选</span> <span class="code">09880</span></td>
+<td class="num green"><b>+7.84%</b></td><td class="num">79.100</td>
+<td class="num">8.24</td></tr>
+<tr class="up"><td><span class="nm">MINIMAX-W</span> <span class="code">00100</span></td>
+<td class="num green"><b>+7.39%</b></td><td class="num">258.800</td>
+<td class="num">44.61</td></tr>
+<tr class="up"><td><span class="nm">深演智能</span> <span class="code">02723</span></td>
+<td class="num green"><b>+6.67%</b></td><td class="num">71.950</td>
+<td class="num">8.86</td></tr>
+<tr class="up"><td><span class="nm">经纬天地</span> <span class="code">02477</span></td>
+<td class="num green"><b>+6.67%</b></td><td class="num">0.080</td>
+<td class="num">2.57</td></tr>
+<tr class="up"><td><span class="nm">三花智控</span> <span class="code">02050</span></td>
+<td class="num green"><b>+6.35%</b></td><td class="num">23.460</td>
+<td class="num">3.07</td></tr>
+<tr class="up"><td><span class="nm">兆威机电</span> <span class="code">02692</span></td>
+<td class="num green"><b>+6.23%</b></td><td class="num">38.880</td>
+<td class="num">2.30</td></tr>
+<tr class="up"><td><span class="nm">禾赛－Ｗ</span> <span class="code">02525</span></td>
+<td class="num green"><b>+4.89%</b></td><td class="num">18.020</td>
+<td class="num">5.34</td></tr>
+<tr class="up"><td><span class="nm">联想集团</span> <span class="code">00992</span></td>
+<td class="num green"><b>+4.47%</b></td><td class="num">18.930</td>
+<td class="num">6.50</td></tr>
+<tr class="up"><td><span class="nm">群核科技</span> <span class="code">00068</span></td>
+<td class="num green"><b>+4.41%</b></td><td class="num">3.315</td>
+<td class="num">3.14</td></tr>
+<tr class="up"><td><span class="nm">瑞声科技</span> <span class="code">02018</span></td>
+<td class="num green"><b>+4.33%</b></td><td class="num">36.640</td>
+<td class="num">2.26</td></tr>
+<tr class="up"><td><span class="nm">智谱</span> <span class="code">02513</span></td>
+<td class="num green"><b>+4.07%</b></td><td class="num">471.000</td>
+<td class="num">30.99</td></tr>
+<tr class="up"><td><span class="nm">药明生物</span> <span class="code">02269</span></td>
+<td class="num green"><b>+3.65%</b></td><td class="num">52.500</td>
+<td class="num">10.78</td></tr>
+<tr class="up"><td><span class="nm">中国联通</span> <span class="code">00762</span></td>
+<td class="num green"><b>+3.55%</b></td><td class="num">5.105</td>
+<td class="num">4.53</td></tr>
+</tbody></table></div>
+<div class="box"><h4>跌幅 TOP 15</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th><th class="num">成交额(亿)</th></tr></thead><tbody>
+<tr class="down"><td><span class="nm">趣致集团</span> <span class="code">00917</span></td>
+<td class="num red"><b>-13.31%</b></td><td class="num">5.375</td>
+<td class="num">6.31</td></tr>
+<tr class="down"><td><span class="nm">英矽智能</span> <span class="code">03696</span></td>
+<td class="num red"><b>-9.03%</b></td><td class="num">27.400</td>
+<td class="num">6.11</td></tr>
+<tr class="down"><td><span class="nm">澜起科技</span> <span class="code">06809</span></td>
+<td class="num red"><b>-2.96%</b></td><td class="num">154.300</td>
+<td class="num">2.25</td></tr>
+<tr class="down"><td><span class="nm">中国中车</span> <span class="code">01766</span></td>
+<td class="num red"><b>-2.51%</b></td><td class="num">5.635</td>
+<td class="num">3.13</td></tr>
+<tr class="down"><td><span class="nm">中国宏桥</span> <span class="code">01378</span></td>
+<td class="num red"><b>-2.40%</b></td><td class="num">17.050</td>
+<td class="num">3.27</td></tr>
+<tr class="down"><td><span class="nm">银诺医药－Ｂ</span> <span class="code">02591</span></td>
+<td class="num red"><b>-2.16%</b></td><td class="num">3.165</td>
+<td class="num">2.25</td></tr>
+<tr class="down"><td><span class="nm">迅策</span> <span class="code">03317</span></td>
+<td class="num red"><b>-1.74%</b></td><td class="num">53.700</td>
+<td class="num">3.59</td></tr>
+<tr class="down"><td><span class="nm">ＸＩ二南方恒科</span> <span class="code">07552</span></td>
+<td class="num red"><b>-1.45%</b></td><td class="num">2.576</td>
+<td class="num">3.62</td></tr>
+<tr class="down"><td><span class="nm">中国海洋石油</span> <span class="code">00883</span></td>
+<td class="num red"><b>-1.27%</b></td><td class="num">21.780</td>
+<td class="num">5.11</td></tr>
+<tr class="down"><td><span class="nm">中国铝业</span> <span class="code">02600</span></td>
+<td class="num red"><b>-1.26%</b></td><td class="num">5.855</td>
+<td class="num">2.05</td></tr>
+<tr class="down"><td><span class="nm">长飞光纤光缆</span> <span class="code">06869</span></td>
+<td class="num red"><b>-1.24%</b></td><td class="num">75.650</td>
+<td class="num">8.61</td></tr>
+<tr class="down"><td><span class="nm">哔哩哔哩－Ｗ</span> <span class="code">09626</span></td>
+<td class="num red"><b>-1.07%</b></td><td class="num">101.600</td>
+<td class="num">2.43</td></tr>
+<tr class="down"><td><span class="nm">剑桥科技</span> <span class="code">06166</span></td>
+<td class="num red"><b>-0.95%</b></td><td class="num">49.920</td>
+<td class="num">2.17</td></tr>
+<tr class="down"><td><span class="nm">中芯国际</span> <span class="code">00981</span></td>
+<td class="num red"><b>-0.94%</b></td><td class="num">44.060</td>
+<td class="num">19.58</td></tr>
+<tr class="down"><td><span class="nm">ＸＬ二南方海力士</span> <span class="code">07709</span></td>
+<td class="num red"><b>-0.87%</b></td><td class="num">13.680</td>
+<td class="num">4.34</td></tr>
+</tbody></table></div>
+</div>
+<div class="box info">
+<h4>市场广度</h4>
+<p>活跃股 <b>225</b> 只：涨 <b class="green">152</b> / 跌 <b class="red">69</b> / 平 <b>4</b>，中位数 <b class="green">+0.61%</b>；
+涨超 2% <b class="green">58</b> 只 vs 跌超 2% <b class="red">20</b> 只；涨超 5% <b class="green">22</b> vs 跌超 5% <b class="red">10</b>；
+涨停 <b class="green">3</b> / 跌停 <b class="red">2</b>。
+样本 Universe 3303 只有效行情，新浪口径合计成交 <b>876 亿港元</b>。
+<b>涨超 5% 有 22 只、跌超 5% 仅 10 只</b>，配合中位数 +0.61%，今日是<b>普涨且强度不低</b>的一天（半日市背景下更值得注意）。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle t">五、成交额 TOP 20 与主力资金流向（东财 fflow，覆盖 77 只）</div>
+<div class="split">
+<div class="box"><h4>成交额 TOP 20</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">成交额(亿)</th><th class="num">主力净额(亿)</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">南方恒生科技</span> <span class="code">03033</span></td>
+<td class="num green">+0.68%</td><td class="num">52.92</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">盈富基金</span> <span class="code">02800</span></td>
+<td class="num green">+0.35%</td><td class="num">49.41</td>
+<td class="num green">+0.71</td></tr>
+<tr class="up"><td><span class="nm">MINIMAX-W</span> <span class="code">00100</span></td>
+<td class="num green">+7.39%</td><td class="num">44.61</td>
+<td class="num green">+1.39</td></tr>
+<tr class="up"><td><span class="nm">恒生中国企业</span> <span class="code">02828</span></td>
+<td class="num green">+0.68%</td><td class="num">40.09</td>
+<td class="num ">—</td></tr>
+<tr class="down"><td><span class="nm">腾讯控股</span> <span class="code">00700</span></td>
+<td class="num red">-0.44%</td><td class="num">36.22</td>
+<td class="num green">+0.43</td></tr>
+<tr class="up"><td><span class="nm">智谱</span> <span class="code">02513</span></td>
+<td class="num green">+4.07%</td><td class="num">30.99</td>
+<td class="num green">+0.58</td></tr>
+<tr class="down"><td><span class="nm">中芯国际</span> <span class="code">00981</span></td>
+<td class="num red">-0.94%</td><td class="num">19.58</td>
+<td class="num green">+0.39</td></tr>
+<tr class="down"><td><span class="nm">阿里巴巴－Ｗ</span> <span class="code">09988</span></td>
+<td class="num red">-0.12%</td><td class="num">16.56</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">小米集团－Ｗ</span> <span class="code">01810</span></td>
+<td class="num green">+2.35%</td><td class="num">16.49</td>
+<td class="num green">+3.69</td></tr>
+<tr class="up"><td><span class="nm">快手－Ｗ</span> <span class="code">01024</span></td>
+<td class="num green">+1.93%</td><td class="num">12.80</td>
+<td class="num green">+0.13</td></tr>
+<tr class="up"><td><span class="nm">汇丰控股</span> <span class="code">00005</span></td>
+<td class="num green">+0.33%</td><td class="num">11.79</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">药明生物</span> <span class="code">02269</span></td>
+<td class="num green">+3.65%</td><td class="num">10.78</td>
+<td class="num green">+0.12</td></tr>
+<tr class="up"><td><span class="nm">建设银行</span> <span class="code">00939</span></td>
+<td class="num green">+0.97%</td><td class="num">10.21</td>
+<td class="num green">+0.07</td></tr>
+<tr class="up"><td><span class="nm">美团－Ｗ</span> <span class="code">03690</span></td>
+<td class="num green">+0.56%</td><td class="num">9.43</td>
+<td class="num green">+0.52</td></tr>
+<tr class="up"><td><span class="nm">凯乐士科技</span> <span class="code">02729</span></td>
+<td class="num green">+32.55%</td><td class="num">9.19</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">华虹宏力</span> <span class="code">01347</span></td>
+<td class="num green">+1.42%</td><td class="num">8.92</td>
+<td class="num green">+0.14</td></tr>
+<tr class="up"><td><span class="nm">深演智能</span> <span class="code">02723</span></td>
+<td class="num green">+6.67%</td><td class="num">8.86</td>
+<td class="num green">+0.10</td></tr>
+<tr class="down"><td><span class="nm">长飞光纤光缆</span> <span class="code">06869</span></td>
+<td class="num red">-1.24%</td><td class="num">8.61</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">优必选</span> <span class="code">09880</span></td>
+<td class="num green">+7.84%</td><td class="num">8.24</td>
+<td class="num ">—</td></tr>
+<tr class="up"><td><span class="nm">工商银行</span> <span class="code">01398</span></td>
+<td class="num green">+1.01%</td><td class="num">7.32</td>
+<td class="num green">+0.43</td></tr>
+</tbody></table></div>
+<div class="box"><h4>主力净额 净流入 / 净流出 TOP 14</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">主力净额(亿)</th><th class="num">成交额(亿)</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">小米集团-W</span> <span class="code">01810</span></td>
+<td class="num green">+2.35%</td>
+<td class="num green"><b>+3.69</b></td><td class="num">16.49</td></tr>
+<tr class="up"><td><span class="nm">MINIMAX-W</span> <span class="code">00100</span></td>
+<td class="num green">+7.39%</td>
+<td class="num green"><b>+1.39</b></td><td class="num">44.61</td></tr>
+<tr class="down"><td><span class="nm">中国移动</span> <span class="code">00941</span></td>
+<td class="num red">-0.13%</td>
+<td class="num green"><b>+0.82</b></td><td class="num">6.47</td></tr>
+<tr class="up"><td><span class="nm">中国联通</span> <span class="code">00762</span></td>
+<td class="num green">+3.55%</td>
+<td class="num green"><b>+0.82</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">禾赛-W</span> <span class="code">02525</span></td>
+<td class="num green">+4.89%</td>
+<td class="num green"><b>+0.73</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">盈富基金</span> <span class="code">02800</span></td>
+<td class="num green">+0.35%</td>
+<td class="num green"><b>+0.71</b></td><td class="num">49.41</td></tr>
+<tr class="up"><td><span class="nm">农业银行</span> <span class="code">01288</span></td>
+<td class="num green">+2.04%</td>
+<td class="num green"><b>+0.68</b></td><td class="num">6.48</td></tr>
+<tr class="up"><td><span class="nm">美的集团</span> <span class="code">00300</span></td>
+<td class="num green">+1.15%</td>
+<td class="num green"><b>+0.60</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">智谱</span> <span class="code">02513</span></td>
+<td class="num green">+4.07%</td>
+<td class="num green"><b>+0.58</b></td><td class="num">30.99</td></tr>
+<tr class="up"><td><span class="nm">三花智控</span> <span class="code">02050</span></td>
+<td class="num green">+6.35%</td>
+<td class="num green"><b>+0.57</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">紫金黄金国际</span> <span class="code">02259</span></td>
+<td class="num green">+0.71%</td>
+<td class="num green"><b>+0.57</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">美团-W</span> <span class="code">03690</span></td>
+<td class="num green">+0.56%</td>
+<td class="num green"><b>+0.52</b></td><td class="num">9.43</td></tr>
+<tr class="up"><td><span class="nm">友邦保险</span> <span class="code">01299</span></td>
+<td class="num green">+0.20%</td>
+<td class="num green"><b>+0.47</b></td><td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">工商银行</span> <span class="code">01398</span></td>
+<td class="num green">+1.01%</td>
+<td class="num green"><b>+0.43</b></td><td class="num">7.32</td></tr>
+</tbody></table></div>
+</div>
+</div>
+<div class="section">
+<div class="stitle g">六、主力 vs 散户：今日 AI 链的资金结构拆解</div>
+<div class="split">
+<div class="box"><h4>主力净额（超大单+大单）</h4>
+<div style="font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums" class="green">+7.45 <span style="font-size:.45em">亿港元</span></div>
+<p>覆盖 AI 链 47 只标的</p></div>
+<div class="box"><h4>超大单净额</h4>
+<div style="font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums" class="green">+6.86 <span style="font-size:.45em">亿港元</span></div>
+<p>覆盖 AI 链 47 只标的</p></div>
+<div class="box"><h4>大单净额</h4>
+<div style="font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums" class="green">+0.59 <span style="font-size:.45em">亿港元</span></div>
+<p>覆盖 AI 链 47 只标的</p></div>
+<div class="box"><h4>散户净额（中单+小单）</h4>
+<div style="font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums" class="green">+6.82 <span style="font-size:.45em">亿港元</span></div>
+<p>覆盖 AI 链 47 只标的</p></div>
+</div>
+<div class="box good">
+<h4>结论：从「机构派发、散户接盘」转为<b>「双向净流入」</b></h4>
+<p>主力资金净流入 <b class="green">+7.45 亿港元</b>，散户资金净流入 <b class="green">+6.82 亿港元</b>，二者<b>方向一致且同为正值</b>。
+这与 12/22（主力净流出、散户净流入）的典型派发结构<b>方向完全相反</b>，是本轮调整以来首次出现的<b>增量资金入场</b>信号。
+落到个股上：主力净流入前三为<b>小米集团-W（+3.69 亿）、MINIMAX-W（+1.39 亿）、中国移动/中国联通（各 +0.82 亿）</b>；
+净流出端集中在<b>宽基 ETF 与高股息权重</b>（恒生中国企业 ETF -0.93、中国石油股份 -0.34、汇丰控股 -0.30、安踏体育 -0.27）——
+<b>资金从防御型权重撤出、流入 AI 弹性资产</b>，与指数低开后一路走高、收在最高点的形态互相印证。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle t">七、互联网平台与非 AI 权重股：谁在托住恒指，谁在被卖</div>
+<div class="split">
+<div class="box"><h4>互联网平台 / 大型权重（今日）</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th><th class="num">成交额(亿)</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">联想集团</span> <span class="code">00992</span></td>
+<td class="num green"><b>+4.47%</b></td><td class="num">18.930</td>
+<td class="num">6.50</td></tr>
+<tr class="up"><td><span class="nm">长城汽车</span> <span class="code">02333</span></td>
+<td class="num green"><b>+2.61%</b></td><td class="num">6.085</td>
+<td class="num">0.68</td></tr>
+<tr class="up"><td><span class="nm">小米集团－Ｗ</span> <span class="code">01810</span></td>
+<td class="num green"><b>+2.35%</b></td><td class="num">25.280</td>
+<td class="num">16.49</td></tr>
+<tr class="up"><td><span class="nm">农业银行</span> <span class="code">01288</span></td>
+<td class="num green"><b>+2.04%</b></td><td class="num">7.020</td>
+<td class="num">6.48</td></tr>
+<tr class="up"><td><span class="nm">快手－Ｗ</span> <span class="code">01024</span></td>
+<td class="num green"><b>+1.93%</b></td><td class="num">23.200</td>
+<td class="num">12.80</td></tr>
+<tr class="up"><td><span class="nm">中国银行</span> <span class="code">03988</span></td>
+<td class="num green"><b>+1.75%</b></td><td class="num">6.120</td>
+<td class="num">6.43</td></tr>
+<tr class="up"><td><span class="nm">铁货</span> <span class="code">01029</span></td>
+<td class="num green"><b>+1.61%</b></td><td class="num">0.315</td>
+<td class="num">0.00</td></tr>
+<tr class="up"><td><span class="nm">华虹宏力</span> <span class="code">01347</span></td>
+<td class="num green"><b>+1.42%</b></td><td class="num">67.750</td>
+<td class="num">8.92</td></tr>
+<tr class="up"><td><span class="nm">工商银行</span> <span class="code">01398</span></td>
+<td class="num green"><b>+1.01%</b></td><td class="num">8.010</td>
+<td class="num">7.32</td></tr>
+<tr class="up"><td><span class="nm">建设银行</span> <span class="code">00939</span></td>
+<td class="num green"><b>+0.97%</b></td><td class="num">10.450</td>
+<td class="num">10.21</td></tr>
+<tr class="up"><td><span class="nm">比亚迪股份</span> <span class="code">01211</span></td>
+<td class="num green"><b>+0.88%</b></td><td class="num">57.050</td>
+<td class="num">3.87</td></tr>
+<tr class="up"><td><span class="nm">中国石油股份</span> <span class="code">00857</span></td>
+<td class="num green"><b>+0.88%</b></td><td class="num">9.785</td>
+<td class="num">3.79</td></tr>
+<tr class="up"><td><span class="nm">海尔智家</span> <span class="code">06690</span></td>
+<td class="num green"><b>+0.72%</b></td><td class="num">22.460</td>
+<td class="num">1.11</td></tr>
+<tr class="up"><td><span class="nm">安踏体育</span> <span class="code">02020</span></td>
+<td class="num green"><b>+0.69%</b></td><td class="num">79.800</td>
+<td class="num">3.00</td></tr>
+<tr class="up"><td><span class="nm">中国平安</span> <span class="code">02318</span></td>
+<td class="num green"><b>+0.69%</b></td><td class="num">51.200</td>
+<td class="num">6.68</td></tr>
+<tr class="up"><td><span class="nm">美团－Ｗ</span> <span class="code">03690</span></td>
+<td class="num green"><b>+0.56%</b></td><td class="num">71.350</td>
+<td class="num">9.43</td></tr>
+<tr class="up"><td><span class="nm">中国人寿</span> <span class="code">02628</span></td>
+<td class="num green"><b>+0.53%</b></td><td class="num">22.820</td>
+<td class="num">2.11</td></tr>
+<tr class="up"><td><span class="nm">友邦保险</span> <span class="code">01299</span></td>
+<td class="num green"><b>+0.20%</b></td><td class="num">73.200</td>
+<td class="num">5.08</td></tr>
+<tr class="up"><td><span class="nm">京东集团－ＳＷ</span> <span class="code">09618</span></td>
+<td class="num green"><b>+0.19%</b></td><td class="num">107.200</td>
+<td class="num">5.55</td></tr>
+<tr class="up"><td><span class="nm">网易</span> <span class="code">09999</span></td>
+<td class="num green"><b>+0.06%</b></td><td class="num">176.100</td>
+<td class="num">4.97</td></tr>
+<tr class=""><td><span class="nm">中国石油化工股份</span> <span class="code">00386</span></td>
+<td class="num "><b>-0.00%</b></td><td class="num">4.640</td>
+<td class="num">1.46</td></tr>
+<tr class="down"><td><span class="nm">携程集团－Ｓ</span> <span class="code">09961</span></td>
+<td class="num red"><b>-0.12%</b></td><td class="num">338.000</td>
+<td class="num">2.20</td></tr>
+<tr class="down"><td><span class="nm">阿里巴巴－Ｗ</span> <span class="code">09988</span></td>
+<td class="num red"><b>-0.12%</b></td><td class="num">83.750</td>
+<td class="num">16.56</td></tr>
+<tr class="down"><td><span class="nm">腾讯控股</span> <span class="code">00700</span></td>
+<td class="num red"><b>-0.44%</b></td><td class="num">359.000</td>
+<td class="num">36.22</td></tr>
+</tbody></table></div>
+<div class="box"><h4>非 AI 板块对照组（成交额 TOP 20）</h4><table><thead><tr><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">成交额(亿)</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">南方恒生科技</span> <span class="code">03033</span></td>
+<td class="num green">+0.68%</td><td class="num">52.92</td></tr>
+<tr class="up"><td><span class="nm">盈富基金</span> <span class="code">02800</span></td>
+<td class="num green">+0.35%</td><td class="num">49.41</td></tr>
+<tr class="up"><td><span class="nm">恒生中国企业</span> <span class="code">02828</span></td>
+<td class="num green">+0.68%</td><td class="num">40.09</td></tr>
+<tr class="up"><td><span class="nm">小米集团－Ｗ</span> <span class="code">01810</span></td>
+<td class="num green">+2.35%</td><td class="num">16.49</td></tr>
+<tr class="up"><td><span class="nm">汇丰控股</span> <span class="code">00005</span></td>
+<td class="num green">+0.33%</td><td class="num">11.79</td></tr>
+<tr class="up"><td><span class="nm">药明生物</span> <span class="code">02269</span></td>
+<td class="num green">+3.65%</td><td class="num">10.78</td></tr>
+<tr class="up"><td><span class="nm">建设银行</span> <span class="code">00939</span></td>
+<td class="num green">+0.97%</td><td class="num">10.21</td></tr>
+<tr class="up"><td><span class="nm">凯乐士科技</span> <span class="code">02729</span></td>
+<td class="num green">+32.55%</td><td class="num">9.19</td></tr>
+<tr class="up"><td><span class="nm">深演智能</span> <span class="code">02723</span></td>
+<td class="num green">+6.67%</td><td class="num">8.86</td></tr>
+<tr class="up"><td><span class="nm">工商银行</span> <span class="code">01398</span></td>
+<td class="num green">+1.01%</td><td class="num">7.32</td></tr>
+<tr class="up"><td><span class="nm">中国平安</span> <span class="code">02318</span></td>
+<td class="num green">+0.69%</td><td class="num">6.68</td></tr>
+<tr class="up"><td><span class="nm">农业银行</span> <span class="code">01288</span></td>
+<td class="num green">+2.04%</td><td class="num">6.48</td></tr>
+</tbody></table></div>
+</div>
+<div class="box red">
+<h4>对照组 vs AI 链</h4>
+<p>非 AI 板块等权 <b class="green">+1.09%</b>（176 只，成交 355 亿），AI 链等权 <b class="green">+0.84%</b>，
+成交加权口径 AI 链 <b class="green">+2.08%</b> vs 对照组约 <b>+1.73%</b>。
+<b>互联网平台等权 -0.17% 是八大细分中唯一收跌者</b>：腾讯控股 -0.44%（成交 36.22 亿，全市场个股成交第 2）、阿里巴巴-W -0.12%、哔哩哔哩-W -1.07%、腾讯音乐-SW -1.41%、百度集团-W -0.80%。
+与此同时 A 股机器人产业链全面爆发（人形机器人概念 33 只涨停、宇树科技重返 3000 亿市值），港股机器人标的同步走强——
+<b>这是典型的「资金从平台权重搬向机器人 + AI 应用」的日内轮动</b>，而非普涨。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle p">八、A/H 对照：港股 19 对同源中 7 只跑赢，平均 H−A <b class="red">-0.13</b> 个百分点</div>
+<div class="box"><table><thead><tr><th>主体</th><th class="num">A 股</th><th class="num">H 股</th><th class="num">H−A (pct)</th><th class="num">H 成交额(亿)</th><th class="num">H 年内</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">晶合集成</span> <span class="code">02249/sh688249</span></td>
+<td class="num red">-4.63%</td>
+<td class="num green">+1.55%</td>
+<td class="num green"><b>+6.19</b></td>
+<td class="num">0.05</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">中国联通</span> <span class="code">00762/sh600050</span></td>
+<td class="num green">+0.47%</td>
+<td class="num green">+3.55%</td>
+<td class="num green"><b>+3.08</b></td>
+<td class="num">4.53</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">天岳先进</span> <span class="code">02631/sh688234</span></td>
+<td class="num green">+1.14%</td>
+<td class="num green">+2.60%</td>
+<td class="num green"><b>+1.46</b></td>
+<td class="num">0.34</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">中国移动</span> <span class="code">00941/sh600941</span></td>
+<td class="num red">-1.29%</td>
+<td class="num red">-0.13%</td>
+<td class="num green"><b>+1.16</b></td>
+<td class="num">6.47</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">景旺电子</span> <span class="code">03228/sh603228</span></td>
+<td class="num green">+0.63%</td>
+<td class="num green">+1.68%</td>
+<td class="num green"><b>+1.05</b></td>
+<td class="num">0.30</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">广合科技</span> <span class="code">01989/sz001389</span></td>
+<td class="num green">+0.53%</td>
+<td class="num green">+0.97%</td>
+<td class="num green"><b>+0.44</b></td>
+<td class="num">0.28</td><td class="num range">—</td></tr>
+<tr class="up"><td><span class="nm">东山精密</span> <span class="code">02384/sz002384</span></td>
+<td class="num red">-0.06%</td>
+<td class="num green">+0.31%</td>
+<td class="num green"><b>+0.37</b></td>
+<td class="num">0.23</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">罗博特科</span> <span class="code">03757/sz300757</span></td>
+<td class="num red">-0.02%</td>
+<td class="num red">-0.08%</td>
+<td class="num red"><b>-0.06</b></td>
+<td class="num">0.13</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">兆易创新</span> <span class="code">03986/sh603986</span></td>
+<td class="num red">-0.19%</td>
+<td class="num red">-0.35%</td>
+<td class="num red"><b>-0.16</b></td>
+<td class="num">1.37</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">中兴通讯</span> <span class="code">00763/sz000063</span></td>
+<td class="num green">+0.47%</td>
+<td class="num green">+0.30%</td>
+<td class="num red"><b>-0.17</b></td>
+<td class="num">0.42</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">中国电信</span> <span class="code">00728/sh601728</span></td>
+<td class="num green">+1.28%</td>
+<td class="num green">+0.68%</td>
+<td class="num red"><b>-0.61</b></td>
+<td class="num">0.76</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">剑桥科技</span> <span class="code">06166/sh603083</span></td>
+<td class="num red">-0.23%</td>
+<td class="num red">-0.95%</td>
+<td class="num red"><b>-0.72</b></td>
+<td class="num">2.17</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">三环集团</span> <span class="code">06951/sz300408</span></td>
+<td class="num green">+0.57%</td>
+<td class="num red">-0.37%</td>
+<td class="num red"><b>-0.94</b></td>
+<td class="num">0.28</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">君正集团</span> <span class="code">03223/sh601216</span></td>
+<td class="num green">+0.78%</td>
+<td class="num red">-0.25%</td>
+<td class="num red"><b>-1.04</b></td>
+<td class="num">0.02</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">中际旭创</span> <span class="code">03308/sz300308</span></td>
+<td class="num green">+0.47%</td>
+<td class="num red">-0.77%</td>
+<td class="num red"><b>-1.24</b></td>
+<td class="num">6.50</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">上海复旦</span> <span class="code">01385/sh688385</span></td>
+<td class="num green">+3.21%</td>
+<td class="num green">+1.91%</td>
+<td class="num red"><b>-1.30</b></td>
+<td class="num">0.15</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">长飞光纤光缆</span> <span class="code">06869/sh601869</span></td>
+<td class="num green">+0.52%</td>
+<td class="num red">-1.24%</td>
+<td class="num red"><b>-1.76</b></td>
+<td class="num">8.61</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">中芯国际</span> <span class="code">00981/sh688981</span></td>
+<td class="num green">+1.70%</td>
+<td class="num red">-0.94%</td>
+<td class="num red"><b>-2.65</b></td>
+<td class="num">19.58</td><td class="num range">—</td></tr>
+<tr class="down"><td><span class="nm">澜起科技</span> <span class="code">06809/sh688008</span></td>
+<td class="num green">+2.62%</td>
+<td class="num red">-2.96%</td>
+<td class="num red"><b>-5.58</b></td>
+<td class="num">2.25</td><td class="num range">—</td></tr>
+</tbody></table>
+<div class="box warn">
+<h4>解读</h4>
+<p>背离最大的是 <b>澜起科技</b>：H 股 <b class="red">-2.96%</b> vs A 股 <b class="green">+2.62%</b>，H−A <b class="red">-5.58</b> 个百分点；
+相对最好的是 <b>晶合集成</b>（H−A <b class="green">+6.19</b>）。
+值得注意的是<b>背离结构发生了反转</b>：此前持续落后的澜起科技、中芯国际今日仍是 H 股落后，但<b>晶合集成 H 股 +1.55% 而 A 股 -4.63%，H−A 反超 +6.19 个百分点</b>；
+中芯国际 H−A -2.65、长飞光纤光缆 -1.76。
+<b>结论：A 股在涨机器人与半导体设备，港股在涨机器人与 AI 应用，H 股的半导体链仍在被动跟随杀估值。</b></p>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="stitle o">九、隔夜美股（12/23 收盘）与今日亚洲对照</div>
+<div class="split">
+<div class="box"><h4>美股 12/23 收盘</h4><table><thead><tr><th>标的</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">NASDAQ Composite</span> <span class="code">^IXIC</span></td>
+<td class="num">25,028.96</td><td class="num green"><b>+1.14%</b></td></tr>
+<tr class="up"><td><span class="nm">S&amp;P 500</span> <span class="code">^GSPC</span></td>
+<td class="num">7,378.44</td><td class="num green"><b>+0.82%</b></td></tr>
+<tr class="up"><td><span class="nm">Dow Jones Industrial Average</span> <span class="code">^DJI</span></td>
+<td class="num">50,106.46</td><td class="num green"><b>+0.65%</b></td></tr>
+<tr class="up"><td><span class="nm">PHLX Semiconductor</span> <span class="code">^SOX</span></td>
+<td class="num">9,831.27</td><td class="num green"><b>+1.75%</b></td></tr>
+<tr class="up"><td><span class="nm">CBOE Volatility Index</span> <span class="code">^VIX</span></td>
+<td class="num">15.69</td><td class="num green"><b>+0.06%</b></td></tr>
+<tr class="up"><td><span class="nm">NVIDIA Corporation</span> <span class="code">NVDA</span></td>
+<td class="num">140.81</td><td class="num green"><b>+4.36%</b></td></tr>
+<tr class="down"><td><span class="nm">Micron Technology, Inc.</span> <span class="code">MU</span></td>
+<td class="num">771.03</td><td class="num red"><b>-0.37%</b></td></tr>
+<tr class="up"><td><span class="nm">Applied Materials, Inc.</span> <span class="code">AMAT</span></td>
+<td class="num">302.12</td><td class="num green"><b>+0.72%</b></td></tr>
+<tr class="up"><td><span class="nm">Lam Research Corporation</span> <span class="code">LRCX</span></td>
+<td class="num">181.28</td><td class="num green"><b>+0.67%</b></td></tr>
+<tr class="up"><td><span class="nm">ASML Holding N.V. - New York Re</span> <span class="code">ASML</span></td>
+<td class="num">1,365.01</td><td class="num green"><b>+1.11%</b></td></tr>
+<tr class="up"><td><span class="nm">Taiwan Semiconductor Manufactur</span> <span class="code">TSM</span></td>
+<td class="num">349.85</td><td class="num green"><b>+0.80%</b></td></tr>
+<tr class="up"><td><span class="nm">Advanced Micro Devices, Inc.</span> <span class="code">AMD</span></td>
+<td class="num">487.62</td><td class="num green"><b>+2.52%</b></td></tr>
+<tr class="up"><td><span class="nm">Broadcom Inc.</span> <span class="code">AVGO</span></td>
+<td class="num">399.65</td><td class="num green"><b>+2.75%</b></td></tr>
+<tr class="up"><td><span class="nm">Arista Networks, Inc.</span> <span class="code">ANET</span></td>
+<td class="num">231.83</td><td class="num green"><b>+2.44%</b></td></tr>
+<tr class="up"><td><span class="nm">Vertiv Holdings, LLC</span> <span class="code">VRT</span></td>
+<td class="num">186.97</td><td class="num green"><b>+2.89%</b></td></tr>
+<tr class="up"><td><span class="nm">Super Micro Computer, Inc.</span> <span class="code">SMCI</span></td>
+<td class="num">27.40</td><td class="num green"><b>+5.47%</b></td></tr>
+<tr class="down"><td><span class="nm">Alphabet Inc.</span> <span class="code">GOOGL</span></td>
+<td class="num">289.42</td><td class="num red"><b>-0.17%</b></td></tr>
+<tr class="up"><td><span class="nm">Microsoft Corporation</span> <span class="code">MSFT</span></td>
+<td class="num">460.21</td><td class="num green"><b>+0.28%</b></td></tr>
+<tr class="up"><td><span class="nm">Palantir Technologies Inc.</span> <span class="code">PLTR</span></td>
+<td class="num">207.83</td><td class="num green"><b>+1.01%</b></td></tr>
+</tbody></table>
+<p style="margin-top:10px">隔夜美股<b>全面反弹</b>：纳指 +1.14%、标普 +0.82%、道指 +0.65%，
+<b>费城半导体指数 +1.75%</b>，VIX 回落至 15.69（前一日 +0.06%）。
+个股层面<b>英伟达 +4.36%、超微 +5.47%、Vertiv +2.89%、博通 +2.75%、AMD +2.52%、Arista +2.44%</b>领涨，仅美光 -0.37% 微跌。
+<b>隔夜费半大涨是今日港股 AI 链低开高走的最直接外部催化</b>——与 12/22 费半崩塌时的镜像情形。叠加 Anthropic 单日涨近 11%、总市值重上 2 万亿美元，风险偏好明显修复。</p>
+</div>
+<div class="box"><h4>亚洲 12/24 收盘</h4><table><thead><tr><th>市场</th><th class="num">收盘</th><th class="num">涨跌幅</th></tr></thead><tbody>
+<tr class="up"><td><span class="nm">TSEC CAPITALIZATION WEIGHTED ST</span> <span class="code">^TWII</span></td>
+<td class="num">38,040.02</td><td class="num green"><b>+2.06%</b></td></tr>
+<tr class="up"><td><span class="nm">KOSPI Composite Index</span> <span class="code">^KS11</span></td>
+<td class="num">5,246.43</td><td class="num green"><b>+0.44%</b></td></tr>
+<tr class="up"><td><span class="nm">Nikkei 225</span> <span class="code">^N225</span></td>
+<td class="num">60,615.39</td><td class="num green"><b>+0.70%</b></td></tr>
+<tr class="up"><td><span class="nm">SSE Composite Index</span> <span class="code">000001.SS</span></td>
+<td class="num">3,583.72</td><td class="num green"><b>+0.14%</b></td></tr>
+<tr class="up"><td><span class="nm">Shenzhen Index</span> <span class="code">399001.SZ</span></td>
+<td class="num">10,478.06</td><td class="num green"><b>+0.39%</b></td></tr>
+<tr class="up"><td><span class="nm">ChiNext</span> <span class="code">399006.SZ</span></td>
+<td class="num">2,238.04</td><td class="num green"><b>+0.48%</b></td></tr>
+<tr class="up"><td><span class="nm">SSE Science and Technology Inno</span> <span class="code">000688.SS</span></td>
+<td class="num">1,263.06</td><td class="num green"><b>+1.35%</b></td></tr>
+</tbody></table>
+<p style="margin-top:10px">亚太今日<b>普涨</b>：台湾加权 <b class="green">+2.06%</b>（前一日 -3.61%，大幅修复）、日经 <b class="green">+0.70%</b>、韩国 KOSPI <b class="green">+0.44%</b>，
+A 股上证 <b class="green">+0.14%</b>、深成指 <b class="green">+0.39%</b>、创业板指 <b class="green">+0.48%</b>、科创 50 <b class="green">+1.35%</b>。
+<b>台股从昨日 -3.61% 直接反包至 +2.06%，是今日亚太风险偏好修复最直接的证据</b>；A 股成交额 1.2 万亿创年内新低，但指数全线收红、机器人板块涨停潮，
+说明<b>增量资金缺席、存量资金高切低</b>——这与港股今日「卖平台、买机器人」的轮动逻辑完全一致。</p>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="stitle">十、消息面时间线：今日 AI 链反弹的催化与压制</div>
+<div class="box good">
+<h4>核心催化：隔夜费半大涨 + 芯片法案松动的组合拳</h4>
+<p><b>① 隔夜美股半导体全面反弹</b>（12/23 收盘）：费城半导体指数 <b class="green">+1.75%</b>，英伟达 <b class="green">+4.36%</b>、超微 <b class="green">+5.47%</b>、Vertiv <b class="green">+2.89%</b>、博通 <b class="green">+2.75%</b>，VIX 大幅回落——
+直接为港股 AI 链提供了今日低开高走的外部动能。</p>
+<p><b>② 芯片出口管制的政策不确定性边际缓解</b>：<b>08:22 财闻</b>报道特朗普称「美国应仅限制向中国销售最先进芯片，其他芯片均可出售」；
+<b>06:24 华尔街见闻</b>报道特朗普暗示倾向否决芯片管制法案、担心引发「严重贸易战」；
+<b>15:30 澎湃</b>报道外交部敦促美方不得推动法案落地实施。
+<b>此前压制半导体设备的「MATCH 法案」阴云暂时散去，大摩关于「管制冲击半导体设备行业」的警示被部分对冲</b>（06:36 智通财经）。</p>
+<p><b>③ 需求端叙事继续强化</b>：<b>07:29 证券时报</b>报道 SpaceX 预计 2027 年采购约 <b>2500 亿美元</b>英伟达芯片、成为其最大客户；
+<b>06:47 新浪财经</b>报道 SK 海力士将于 2027 年向新成立的 AI 及芯片基金投资 <b>100 亿美元</b>；
+<b>08:51 财联社</b>报道高盛预警「AI 通胀」——明年消费电子还要涨价，内存是主要推手（对存储链是提价利好）。</p>
+</div>
+<div class="box good">
+<h4>主线催化：人形机器人 / 物理 AI 全线爆发（今日港股涨幅榜主力）</h4>
+<ul>
+<li><b>A 股侧</b>：<b>11:04 券商中国</b>——机器人概念板块「满屏涨停」，主力资金净流入超 <b>65 亿元</b>，<b>50 多只个股涨停或涨超 10%</b>；<b>11:52 数据宝</b>——双环传动创历史新高，物理 AI、减速器、外骨骼机器人多个概念指数涨超 3%；宇树科技重返 <b>3000 亿</b>市值</li>
+<li><b>政策侧</b>：工信部等九部门发布《国家人形机器人产业标准体系建设指南（2026 版）》，为板块提供中期政策锚</li>
+<li><b>技术侧</b>：<b>10:07 财联社</b>——Figure 发布全球最大强化学习设施（400 台机器人同步迭代，全天候开展家务试错）；英伟达 GEAR 团队发布人形基础模型 SuperSONIC</li>
+<li><b>港股映射</b>：<b>凯乐士科技 +32.55%</b>（成交 9.19 亿）、云迹 +9.22%、优必选 +7.84%、深演智能 +6.67%、三花智控 +6.35%、兆威机电 +6.23%、雷赛智能（智驾链）、禾赛-W +4.89%</li>
+<li><b>产业侧</b>：<b>11:14 每日经济新闻</b>——中国工业级 3D 打印企业承接海外需求；<b>02:20 每日经济新闻</b>——精测电子控股子公司引入小米智造与中电科（苏州）AI 产业基金，合计增资 2.5 亿元</li>
+</ul>
+</div>
+<div class="box warn">
+<h4>仍然存在的压制因素</h4>
+<ul>
+<li><b>互联网平台继续被抽血</b>：今日互联网平台是八大细分中<b>唯一收跌</b>者，腾讯 -0.44%（成交 36.22 亿）、B 站 -1.07%、腾讯音乐 -1.41%——平台权重在 AI 硬件/应用/机器人叙事强化的同时被系统性减持</li>
+<li><b>半导体制造链没有跟上</b>：半导体制造/设备等权 {0.44:+.2f}% 但成交加权 {0.29:+.2f}%，澜起科技 -2.96%、芯碁微装 -2.86%、中芯国际 -0.94%（成交 19.58 亿，全市场个股成交第 6）——<b>存储/设备的估值修复明显慢于应用与机器人</b></li>
+<li><b>光通信/光学内部分化</b>：等权 +1.58% 但成交加权 -0.26%——纳真科技 +5.09%、丘钛科技 +3.91% 等小票上涨，而<b>长飞光纤光缆 -1.24%（成交 8.61 亿）</b>拖累权重口径</li>
+<li><b>AI 应用的尾部风险</b>：明略科技-W +5.61% 但主力净额仅 +0.04 亿、凯乐士科技 +32.55% 主力净额反而 <b class="red">-0.08 亿</b>——<b>涨幅最猛的品种恰恰是资金结构最脆弱的</b></li>
+<li><b>制度性噪音</b>：12/24 投资日历确认<b>港交所平安夜半日市、南向交易同步半日</b>；圣诞前夕新西兰、澳交所提前收市——跨市场流动性在年末普遍转薄</li>
+</ul>
+</div>
+</div>
+<div class="section">
+<div class="stitle t">十一、南向资金与数据校验</div>
+<div class="box"><h4>南向资金（港股通，亿港元）</h4><table><thead><tr><th>日期</th><th class="num">沪港通</th><th class="num">深港通</th><th class="num">合计净额</th></tr></thead><tbody>
+<tr class="down"><td>2026-12-23</td>
+<td class="num green">+7.38</td><td class="num red">-19.23</td>
+<td class="num red"><b>-11.85</b></td></tr>
+<tr class="down"><td>2026-12-22</td>
+<td class="num red">-37.07</td><td class="num red">-14.08</td>
+<td class="num red"><b>-51.15</b></td></tr>
+<tr class="up"><td>2026-12-21</td>
+<td class="num red">-1.28</td><td class="num green">+13.51</td>
+<td class="num green"><b>+12.23</b></td></tr>
+<tr class="down"><td>2026-12-18</td>
+<td class="num red">-63.41</td><td class="num red">-126.49</td>
+<td class="num red"><b>-189.90</b></td></tr>
+<tr class="up"><td>2026-12-17</td>
+<td class="num red">-10.09</td><td class="num green">+22.35</td>
+<td class="num green"><b>+12.26</b></td></tr>
+</tbody></table>
+<p style="margin-top:10px">12/24 南向日值尚未发布（港交所 T+1 公布，且今日为半日市）。最近可见数据：<b>12/23 合计净流出 -11.85 亿港元</b>（沪港通 +7.38、深港通 -19.23），
+12/22 净流出 <b class="red">-51.15 亿港元</b>，而 12/21 曾净流入 <b class="green">+12.23 亿港元</b>。
+<b>内资在 12/22 硬件崩塌后连续两日净流出，这是观察「今日反弹是外资主导还是内资回补」的关键变量</b>——今日主力资金（东财口径）净流入居前的是小米、MINIMAX、中国移动等，说明外资/机构资金是主要买盘。</p>
+</div>
+<div class="box good">
+<h4>数据校验（新浪 vs 腾讯，逐只比对）</h4>
+<p>AI 产业链 <b>81</b> 只标的中，<b>81/81</b> 只的新浪收盘涨跌幅与腾讯日K结算价涨跌幅<b>偏差小于 0.05 个百分点</b>，最大偏差 <b>0.0005 个百分点</b>——零系统性误差。
+三大指数新浪与腾讯实时接口<b>完全一致</b>（恒指 22,697.41 / 恒科 3,621.78 / 国企 7,748.94）。
+资金流字段满足 <b>main == big + xl</b> 恒等式校验，覆盖 77 只（其中 AI 链 47 只）。
+<b>今日腾讯实时行情接口（qt.gtimg.cn）对部分个股返回滞后值，已弃用为基准源</b>，改以腾讯日K结算价交叉验证，全链条数据可信。</p>
+</div>
+</div>
+<div class="section">
+<div class="stitle g">十二、后市观察清单（节后首日重点）</div>
+<div class="split">
+<div class="box warn">
+<h4>风险信号</h4>
+<ul>
+<li><b>半日市的量能陷阱</b>：今日 {A['mkt_amt']:,.0f} 亿成交不可与全日市直接比较；节后首日若成交不能回到 1500 亿以上，指数的低开高走形态需重新评估</li>
+<li><b>机器人涨幅与资金结构的背离</b>：凯乐士科技 +32.55% 但主力净额 -0.08 亿、云迹 +9.22%、深演智能 +6.67% 均无主力净买入——<b>纯情绪驱动的涨幅最脆弱</b></li>
+<li><b>互联网平台是否继续失血</b>：平台细分已连续独弱，腾讯成交 36.22 亿仍收跌；若平台权重破位，恒指将失去最主要的稳定器</li>
+<li><b>半导体链的滞后</b>：中芯国际 -0.94%、澜起科技 -2.96%、芯碁微装 -2.86%，成交加权为负——「硬件不涨」是当前反弹最不稳固的一环</li>
+<li><b>南向资金方向</b>：12/23 已净流出 11.85 亿、12/22 净流出 51.15 亿；若节后继续大额净流出，AI 链的持续性存疑</li>
+<li><b>特朗普对芯片法案的最终决定</b>：今日表态倾向否决，但正式签署与否仍是全球 AI 硬件估值的关键变量</li>
+</ul>
+</div>
+<div class="box good">
+<h4>支撑信号</h4>
+<ul>
+<li><b>资金结构从派发转向净流入</b>：主力 +{CH['main']:.2f} 亿、散户 +{CH['retail']:.2f} 亿双向净买入，是本轮调整以来首次——若节后延续，说明有真实增量资金</li>
+<li><b>AI 链成交加权 {CH['w']:+.2f}% 跑赢对照组</b>：权重股（MINIMAX、智谱）获得真金白银的配置盘，而非小票情绪</li>
+<li><b>政策面最大压制项解除</b>：特朗普倾向否决芯片管制法案 + 中方外交部表态，国产替代逻辑重新获得支撑</li>
+<li><b>需求端叙事持续</b>：SpaceX 2500 亿美元英伟达订单、SK 海力士 100 亿美元 AI 基金、高盛「AI 通胀」提价预警——算力与存储的需求侧叙事在加强</li>
+<li><b>机器人产业催化密集</b>：工信部九部门标准体系指南、Figure 400 台机器人强化学习设施、英伟达 SuperSONIC 人形基础模型——主线催化尚未出尽</li>
+<li><b>估值仍在低位</b>：恒指年内 {IDX['HSI']['ytd']:+.1f}%、恒生科技 {IDX['HSTECH']['ytd']:+.1f}%，恒指距 52 周高 {IDX['HSI']['from_52h']:+.1f}%，公募普遍判断 2027 年港股具备估值修复空间</li>
+</ul>
+</div>
+</div>
+</div>
+<hr class="hr">
+<div class="foot">
+港股收盘总结 · AI产业链深度版 ｜ 2026年12月24日（周四）· 平安夜半日市<br>
+数据源：新浪财经 rt_hk（收市竞价后结算价）· 腾讯 hkfqkline 日K · 东方财富 push2 fflow · 新浪 A 股实时 · Yahoo Finance ｜ 生成于 2026-12-24<br>
+<a href="https://reports.dns-cloudflare.com/20261224-hk.html">https://reports.dns-cloudflare.com/20261224-hk.html</a><br>
+本文为数据驱动的市场复盘，不构成任何投资建议。行情数据以交易所结算价为准。
+</div>
+</body>
+</html>
